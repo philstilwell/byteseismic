@@ -1,0 +1,80 @@
+{
+  "pagePath": "/miscellany/cross-culture-emotional-dispositions/",
+  "sourceSha256": "5906f0accde4efdff15751c17f367db9c1b959256b61570f92ead8fdada81ed8",
+  "originalPrompts": 8,
+  "curatorProsePrompts": 1,
+  "originalHeadings": 7,
+  "sourceColumns": 21,
+  "modelResponses": 21,
+  "blocksRetainedVerbatim": 93,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 153,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-1": [
+      10,
+      10
+    ],
+    "quiz-2": [
+      10,
+      10
+    ],
+    "quiz-3": [
+      10,
+      10
+    ],
+    "discussion-1": [
+      15
+    ],
+    "discussion-2": [
+      15
+    ],
+    "discussion-3": [
+      15
+    ]
+  },
+  "sha256": "6f4af0847e5bb34f60589d8f4ce79f547999dc3c51d356c5a62015a7f9fd3a9b",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Cross-Culture Emotional Dispositions",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "curator dispute",
+    "citation followup",
+    "source correction",
+    "quiz answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 32,
+    "ranges": [
+      [
+        1,
+        9
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        20,
+        32
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/cross-culture-emotional-dispositions-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 37144,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/cross-culture-emotional-dispositions-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

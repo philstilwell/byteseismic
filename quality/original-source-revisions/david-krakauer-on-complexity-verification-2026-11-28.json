@@ -1,0 +1,65 @@
+{
+  "pagePath": "/miscellany/david-krakauer-on-complexity/",
+  "sourceSha256": "e8b755ef844fec1596f7769b1a27353c95270d1ec477240848782044a9dc7f7c",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 6,
+  "modelResponses": 6,
+  "blocksRetainedVerbatim": 120,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "terms": [
+      12
+    ],
+    "quiz": [
+      10,
+      10
+    ],
+    "discussions": [
+      20
+    ]
+  },
+  "sha256": "810a41907a545fec695343c0ac866315b01a51437f132f9353af7198ce79600a",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "David Krakauer on Complexity",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "term",
+    "premise",
+    "quiz answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 19,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        19
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/david-krakauer-on-complexity-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 31775,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/david-krakauer-on-complexity-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

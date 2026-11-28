@@ -1,0 +1,65 @@
+{
+  "pagePath": "/metaphysics/stuart-kauffman-on-emergence/",
+  "sourceSha256": "de131f9d0e9c024abbaf81a6e491a203ec44bcd497382310772a0edf23292602",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 6,
+  "modelResponses": 6,
+  "blocksRetainedVerbatim": 119,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "terms": [
+      13
+    ],
+    "quiz": [
+      10,
+      10
+    ],
+    "discussions": [
+      20
+    ]
+  },
+  "sha256": "c980149783b81ccce452a7427ca262902b7c563bf99786faf8917f17c0f43c92",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Stuart Kauffman on Emergence",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "term",
+    "argument premise",
+    "quiz answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 22,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        22
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/stuart-kauffman-on-emergence-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 31174,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/stuart-kauffman-on-emergence-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

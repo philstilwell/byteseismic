@@ -1,0 +1,94 @@
+{
+  "pagePath": "/metaphysics/explanations/",
+  "sourceSha256": "9a8e22a5df54158a834a969cbba188568d0dfbe04aa18a823c6472ced08394d6",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 19,
+  "modelResponses": 19,
+  "blocksRetainedVerbatim": 238,
+  "tableCellsExplicitlyRevised": 10,
+  "blocksExplicitlyRevised": 82,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-1-1": [
+      10
+    ],
+    "quiz-1-2": [
+      10
+    ],
+    "quiz-2-1": [
+      10
+    ],
+    "quiz-2-2": [
+      10
+    ],
+    "quiz-3-1": [
+      10
+    ],
+    "quiz-3-2": [
+      10
+    ],
+    "discussion-1": [
+      30
+    ],
+    "discussion-2": [
+      15
+    ],
+    "discussion-3": [
+      15
+    ]
+  },
+  "sha256": "33bfed0de0d9fdfe88093597d9cdc0cddb425b9cb86490e4d632401fbbbea800",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Explanations",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "table cell",
+    "quiz answer",
+    "discussion",
+    "curator list"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 43,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        30
+      ],
+      [
+        31,
+        40
+      ],
+      [
+        41,
+        43
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/explanations-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 39956,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/explanations-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

@@ -1,0 +1,58 @@
+{
+  "pagePath": "/introduction/studying-philosophy-resources/",
+  "sourceSha256": "56f54ff3e06d928527a60412b2e40f03915bf678e017b7b8012617b96c9807e4",
+  "originalPrompts": 4,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 4,
+  "sourceColumns": 8,
+  "modelResponses": 8,
+  "blocksRetainedVerbatim": 143,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 48,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {},
+  "sha256": "ed9698c81eda37d749882f642de80a3a00136972515625457476787d1c83e98b",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Studying Philosophy: Resources",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "schedule"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 195,
+    "ranges": [
+      [
+        1,
+        100
+      ],
+      [
+        101,
+        195
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/studying-philosophy-resources-reading-index-2026-11-28.txt",
+    "complete": true,
+    "additionalFramingRead": "Complete source including opening quotations and duplicate navigation read; four original prompts, eight model responses, nested schedule heading. No requested quiz or dialogue."
+  },
+  "currentReadingCoverage": {
+    "lines": 455,
+    "ranges": [
+      [
+        1,
+        455
+      ]
+    ],
+    "snapshot": "quality/original-source-revisions/studying-philosophy-resources-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

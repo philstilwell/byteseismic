@@ -1,0 +1,80 @@
+{
+  "pagePath": "/metaphysics/the-principle-of-sufficient-reason/",
+  "sourceSha256": "9cf466719d21a0770d18117b15a957826b9215ae4c7dc9992e9024214e93dc34",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 221,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 71,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-1": [
+      10,
+      10
+    ],
+    "quiz-2": [
+      10,
+      10
+    ],
+    "quiz-3": [
+      10,
+      10
+    ],
+    "discussion-1": [
+      15
+    ],
+    "discussion-2": [
+      15
+    ],
+    "discussion-3": [
+      15
+    ]
+  },
+  "sha256": "cc55048d37b8993502889c1636aa1182ec0473801016a954734a8d8e911692cd",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "The Principle of Sufficient Reason",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "curator challenge",
+    "definition",
+    "application",
+    "quiz answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 31,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        31
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-principle-of-sufficient-reason-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 36997,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/the-principle-of-sufficient-reason-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

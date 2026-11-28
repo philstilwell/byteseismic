@@ -1,0 +1,77 @@
+{
+  "pagePath": "/metaphysics/emergence/",
+  "sourceSha256": "ba19023d84fd28834cd37b68c3f5940d9be4ca119dfd148b1acd980a74c61548",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 184,
+  "tableCellsExplicitlyRevised": 15,
+  "blocksExplicitlyRevised": 52,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "three table bodies; Gemini header retained inside body": [
+      7,
+      8,
+      7
+    ],
+    "three ten-question quizzes and keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "three fifteen-question discussions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "6e578991871e248e5b4266b3eafacad5aaad76823626f867634aa520f3c72735",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Emergence",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "table cell",
+    "quiz answer",
+    "discussion",
+    "curator list"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 34,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        22
+      ],
+      [
+        23,
+        34
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/emergence-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 43174,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/emergence-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

@@ -1,0 +1,1806 @@
+{
+  "date": "2026-11-28",
+  "status": "20/20 original/current-read, individually revised, fidelity-verified and isolated-build-verified",
+  "pages": [
+    {
+      "title": "Studying Philosophy: Resources",
+      "pagePath": "/introduction/studying-philosophy-resources/",
+      "source": "http://byteseismic.com/2024/02/09/studying-philosophy-resources/",
+      "wordpressId": 202,
+      "decisions": [
+        "Resources: restored both original lists; corrected Khan Academy request-versus-course error using its live community page, removed blanket free-access and moderation guarantees, distinguished commentary from scholarly reference and made resource choice task-specific.",
+        "Schedules: restored six months in both responses and the nested original heading; replaced implausible whole-book workloads with selected passages and weekly time budget, corrected Augustine period, qualified unverified course titles, distinguished Harari history from philosophy, added non-Western comparisons without replacing the original sequence.",
+        "Motivation: retained useful causes and strategies; made progress measurable through reconstruction and objection, clarified that reading can be active, and distinguished biography from historical fiction.",
+        "Disposition: retained openness, humility and curiosity; corrected respect-as-validity, added boundaries and explained that calmness is no evidence of correctness. All four prompts exact and in order; no source quizzes, tables or scripted dialogue requested."
+      ],
+      "verification": {
+        "pagePath": "/introduction/studying-philosophy-resources/",
+        "sourceSha256": "56f54ff3e06d928527a60412b2e40f03915bf678e017b7b8012617b96c9807e4",
+        "originalPrompts": 4,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 4,
+        "sourceColumns": 8,
+        "modelResponses": 8,
+        "blocksRetainedVerbatim": 143,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 48,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {},
+        "sha256": "ed9698c81eda37d749882f642de80a3a00136972515625457476787d1c83e98b",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Studying Philosophy: Resources",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "schedule"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 195,
+          "ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              195
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/studying-philosophy-resources-reading-index-2026-11-28.txt",
+          "complete": true,
+          "additionalFramingRead": "Complete source including opening quotations and duplicate navigation read; four original prompts, eight model responses, nested schedule heading. No requested quiz or dialogue."
+        },
+        "currentReadingCoverage": {
+          "lines": 455,
+          "ranges": [
+            [
+              1,
+              455
+            ]
+          ],
+          "snapshot": "quality/original-source-revisions/studying-philosophy-resources-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "remainingConcerns": [
+        "Individual commercial course availability and pricing not exhaustively verified; text now asks readers to check and makes no blanket promises."
+      ],
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "A Taxonomy of Impossibilities",
+      "pagePath": "/metaphysics/a-taxonomy-of-impossibilities/",
+      "source": "http://byteseismic.com/2024/05/23/a-taxonomy-of-impossibilities/",
+      "wordpressId": 9757,
+      "decisions": [
+        "First prompt: preserved exact ordered three-item curator list including source spelling; restored all three models. Reversed mistaken set nesting consistently, distinguished epistemic exclusion from ignorance and knowability, replaced ice-person and cloning examples, qualified essentialist water example.",
+        "Tables: restored three separate original tables, all 17 data rows; corrected 34 cells, preserving row/column structures and model placement. Physical and nomological terminology now consistent.",
+        "Facts: distinguished paraconsistency from true contradictions; qualified incompleteness, quantum uncertainty, theory change, multiverse and thermodynamic claims. Retained useful resource/technology and interpretive distinctions.",
+        "Confusions: repaired God/evil, consciousness, time travel, quantum logic, justice and colonial-space examples without claiming unresolved metaphysical possibilities are established.",
+        "Quizzes: all three 10-question and 10-answer sets restored; dependent keys corrected, including energy conservation, bacteria, extraterrestrial life and inclusion direction.",
+        "Discussions: all three 15-question lists retained in order, revising misleading presuppositions about physical laws, epistemic impossibility and consciousness versus intelligence."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/a-taxonomy-of-impossibilities/",
+        "sourceSha256": "fe2bd6e3667c990c1b4d14cf8310c677d036a9dc07b8956777bc23cce863dd4e",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 158,
+        "tableCellsExplicitlyRevised": 34,
+        "blocksExplicitlyRevised": 83,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "three ten-question quizzes and keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "three fifteen-question discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "a8264f8a3d4dc62f9b99850dc3566c574930322cc63b8290c44b1bc7ba9492da",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "A Taxonomy of Impossibilities",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "table cell",
+          "quiz answer",
+          "discussion",
+          "curator list"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 540,
+          "ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              235
+            ],
+            [
+              236,
+              390
+            ],
+            [
+              391,
+              540
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/a-taxonomy-of-impossibilities-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 39641,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/a-taxonomy-of-impossibilities-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "remainingConcerns": [
+        "Metaphysical inclusion and essentialist examples explicitly conditional; no claim that all theories agree."
+      ],
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Are Quantum Physics “Spiritual”?",
+      "pagePath": "/metaphysics/are-quantum-physics-spiritual/",
+      "source": "http://byteseismic.com/2024/05/16/are-quantum-physics-spiritual/",
+      "wordpressId": 9126,
+      "decisions": [
+        "Restored six exact original prompts and all three response tracks. Corrected physics versus materials science and avoided defining consciousness or metaphysics as automatically supernatural.",
+        "Corrected instant influence and linked-fate descriptions of entanglement, simple-disturbance descriptions of measurement, and claims that quantum effects are just randomness. Preserved distinct model explanations and original lists.",
+        "Resource list now flags incomplete or unverified citations, corrects Dummies attribution, links verified MIT/Theoretical Minimum courses and substitutes verified NOVA documentary while disclosing original title problem.",
+        "Soul argument now identifies missing inference and asks for discriminating evidence; distinguishes decoherence from complete measurement solution, state update from universal collapse, and definite eigenstate properties from blanket indefiniteness. Replaced misleading flag analogy with unattended detector recording.",
+        "All three 10-question quizzes/keys and three 15-question lists restored; repaired missing-choice questions as answerable open questions, updated resource keys and physics/entanglement/uncertainty/decoherence items."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/are-quantum-physics-spiritual/",
+        "sourceSha256": "ee58076e33b9c78f7f5ee5ca604cb2f01b7acb06af35aadc5db356c5e1a90023",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 224,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 83,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "three ten-question quizzes and answer keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "three fifteen-question discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "19d508b91207372361d4b5cb433ef1d1db08c3db55b0eacd8e59801c85f1c6b1",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Are Quantum Physics &#8220;Spiritual&#8221;?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 29,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              21,
+              29
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/are-quantum-physics-spiritual-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 36555,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/are-quantum-physics-spiritual-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "remainingConcerns": [
+        "Several original resource citations remain explicitly unverified; not represented as reliable recommendations."
+      ],
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Could Mind be Fundamental?",
+      "pagePath": "/metaphysics/could-mind-be-fundamental/",
+      "source": "http://byteseismic.com/2024/03/27/could-mind-be-fundamental/",
+      "wordpressId": 4676,
+      "decisions": [
+        "Restored all six exact original prompts and both model responses; kept the seven schools and original order, with two seven-row comparison tables. Qualified physicalism, idealism, panpsychism, strong/weak emergence and informational monism as overlapping positions.",
+        "Separated epistemic priority from ontological fundamentality throughout experience/introspection arguments; stated additional premises and retained genuine challenges rather than simply dismissing them. Repaired wetness analogy and quantum-observer inference.",
+        "Opposition now distinguishes causal dependence from identity, evolution from a completed account of experience, and parsimony from simply counting substances. Corrected zombie argument direction with scholarly source; retained the original slot as an explicit correction.",
+        "Revised table objections: idealism faces public-world explanation rather than dualist interaction; panpsychism faces combination, not an unsupported assertion that rocks think. All 14 data rows retained.",
+        "Restored two 10-question quizzes and answer sets plus two 15-question discussion lists; corrected dependent keys and loaded assumptions about evolution and zombies."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/could-mind-be-fundamental/",
+        "sourceSha256": "9d22c43c93735cd7038f6e4610317dee55c65a6253a78be3ea050f3e80aa05d6",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 107,
+        "tableCellsExplicitlyRevised": 16,
+        "blocksExplicitlyRevised": 49,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "two seven-school table bodies": [
+            7,
+            7
+          ],
+          "two ten-question quizzes and keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "two fifteen-question discussions": [
+            15,
+            15
+          ]
+        },
+        "sha256": "36c207481faec205bec88e5cb2b813530944a750092fbb74fa1d37f47a53fbe4",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Could Mind be Fundamental?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "table cell",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 18,
+          "ranges": [
+            [
+              1,
+              8
+            ],
+            [
+              9,
+              18
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/could-mind-be-fundamental-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 39638,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/could-mind-be-fundamental-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "remainingConcerns": [
+        "Metaphysical conclusions remain disputed; empirical dependence does not alone settle identity or fundamentality."
+      ],
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Emergence",
+      "pagePath": "/metaphysics/emergence/",
+      "source": "http://byteseismic.com/2024/05/20/emergence/",
+      "wordpressId": 9415,
+      "decisions": [
+        "Restored all six prompts, exact seven-item curator list and 18 model responses. Distinguished overlapping descriptive labels from standardized categories; clarified weak/strong dependence and irreducibility.",
+        "Restored three original tables and 21 data rows, retaining Claude two-column layout and Gemini header placement. Qualified consciousness/life examples, repaired independent-of-parts definition, water constituents and ecological balance claim.",
+        "Corrected Murray Gell-Mann name, removed mixed-script Chalmers corruption and current-affiliation overclaims. Three unsupported researcher identities explicitly flagged; search found no reliable matching scholarly contributions. No guessed substitution.",
+        "All original fictional debates restored in speaker order. Repaired consciousness-as-illusion, ant/watch/thermostat inferences and infinite-regress claim. Kept opposing positions while requiring each to distinguish genuine irreducibility from present ignorance.",
+        "All three 10-question quizzes/keys and three 15-question discussion lists restored; repaired unverified-name quiz, Moore view, water key and missing-options question.",
+        "Corrected a discussion question that attributed an information-integration claim to the fictional Nguyen without support in the dialogue."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/emergence/",
+        "sourceSha256": "ba19023d84fd28834cd37b68c3f5940d9be4ca119dfd148b1acd980a74c61548",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 184,
+        "tableCellsExplicitlyRevised": 15,
+        "blocksExplicitlyRevised": 52,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "three table bodies; Gemini header retained inside body": [
+            7,
+            8,
+            7
+          ],
+          "three ten-question quizzes and keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "three fifteen-question discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "6e578991871e248e5b4266b3eafacad5aaad76823626f867634aa520f3c72735",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Emergence",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "table cell",
+          "quiz answer",
+          "discussion",
+          "curator list"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 34,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              23,
+              34
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/emergence-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 43174,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/emergence-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "remainingConcerns": [
+        "Three source researcher identities remain unverified and are explicitly not retained as authorities; strong-emergence examples remain candidates."
+      ],
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Energy & Psychic Phenomena",
+      "pagePath": "/metaphysics/energy-psychic-phenomena/",
+      "source": "http://byteseismic.com/2024/05/24/energy-psychic-phenomena/",
+      "wordpressId": 9944,
+      "decisions": [
+        "Restored six main prompts and two exact embedded curator followups, 18 responses, all 30 quiz questions andkeys and 45 discussions.",
+        "Distinguished established brain metabolism, cultural concepts, psychological metaphor, disputed anomalies and a demonstrable physical field; corrected neuroscience-completeness, blanket placebo and unsourced industry-size claims.",
+        "Rebuilt visualization guidance around matched controls, preregistration, feasible assessor blinding, baseline versus mediation effects, uncertainty and independent replication. Performance benefits alone cannot show a psychic force.",
+        "Clarified conditional ontological implications: unfamiliar effects need not be nonphysical, observable effects remain testable, and a new cause does not settle free will or validate entire spiritual traditions.",
+        "Replaced unrelated Hume/Reid quiz and discussion material with specific questions about this thread, repaired missing-options questions, and qualified the twenty-claim list without stereotyping whole traditions."
+      ],
+      "remainingConcerns": [
+        "Psychic-energy proposals are heterogeneous; evidence assessments must remain claim-specific."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/energy-psychic-phenomena/",
+        "sourceSha256": "ea2924f03811fadd5f57182e75a6e6a2cd89cb564bf121d4383d1c2fdc1ff013",
+        "originalPrompts": 8,
+        "curatorProsePrompts": 2,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 284,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 85,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "5-1-1": [
+            10
+          ],
+          "5-1-2": [
+            10
+          ],
+          "5-2-1": [
+            10
+          ],
+          "5-2-2": [
+            10
+          ],
+          "5-3-1": [
+            10
+          ],
+          "5-3-2": [
+            10
+          ],
+          "6-1-1": [
+            15
+          ],
+          "6-2-1": [
+            15
+          ],
+          "6-3-1": [
+            15
+          ]
+        },
+        "sha256": "319bfbb75e530621c89eea4c65f759369bf6cb684b3b9f49c1a699c4fb9ac3e7",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Energy &amp; Psychic Phenomena",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "embedded prompt",
+          "quiz answer",
+          "discussion",
+          "related claims"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 38,
+          "ranges": [
+            [
+              1,
+              12
+            ],
+            [
+              13,
+              18
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              26,
+              32
+            ],
+            [
+              33,
+              38
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/energy-psychic-phenomena-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 35084,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/energy-psychic-phenomena-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Explanations",
+      "pagePath": "/metaphysics/explanations/",
+      "source": "http://byteseismic.com/2024/05/28/explanations/",
+      "wordpressId": 10604,
+      "decisions": [
+        "Restored six prompts, exact nine-item curator preamble, 18 initial responses and separate ChatGPT table followup. Source logos confirm Copilot third-column attribution.",
+        "Corrected invented smoking statistic, gas and rod boundary conditions, rain formation, wings-as-needs, oversimplified memory mechanism and Civil War narrative; all 27 worked examples retained.",
+        "Distinguished overlapping explanation models from philosophical interpretations; pragmatic contrast from simplified presentation, functions from origin stories, causes from justification, and prediction from explanation.",
+        "Repaired unsupported discipline rankings, epistemology/DN classification, quantum determinism claims, physical/nonliving teleology errors; updated nine-row comparison table consistently.",
+        "Preserved all 30 quiz questions andkeys; repaired mismatched causal/teleological answer and epistemology example. Preserved 60 discussion questions including explicitly labeled 15 extra ChatGPT questions."
+      ],
+      "remainingConcerns": [
+        "Disciplinary coverage remains representative, not exhaustive; explanation categories overlap."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/explanations/",
+        "sourceSha256": "9a8e22a5df54158a834a969cbba188568d0dfbe04aa18a823c6472ced08394d6",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 19,
+        "modelResponses": 19,
+        "blocksRetainedVerbatim": 238,
+        "tableCellsExplicitlyRevised": 10,
+        "blocksExplicitlyRevised": 82,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-1-1": [
+            10
+          ],
+          "quiz-1-2": [
+            10
+          ],
+          "quiz-2-1": [
+            10
+          ],
+          "quiz-2-2": [
+            10
+          ],
+          "quiz-3-1": [
+            10
+          ],
+          "quiz-3-2": [
+            10
+          ],
+          "discussion-1": [
+            30
+          ],
+          "discussion-2": [
+            15
+          ],
+          "discussion-3": [
+            15
+          ]
+        },
+        "sha256": "33bfed0de0d9fdfe88093597d9cdc0cddb425b9cb86490e4d632401fbbbea800",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Explanations",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "table cell",
+          "quiz answer",
+          "discussion",
+          "curator list"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 43,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              21,
+              30
+            ],
+            [
+              31,
+              40
+            ],
+            [
+              41,
+              43
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/explanations-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 39956,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/explanations-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Matthew Pirkowski on Emergence",
+      "pagePath": "/metaphysics/matthew-pirkowski-on-emergence/",
+      "source": "http://byteseismic.com/2024/05/25/matthew-pirkowski-on-emergence/",
+      "wordpressId": 10009,
+      "decisions": [
+        "Read complete original WordPress conversation and current page; restored six prompts and responses, 13 terms, four argument reconstructions with analogies and chains, 10 quiz answers and 15 discussions.",
+        "Repaired invalid or incomplete constraint and network syllogisms by exposing empirical premises; conclusions now remain conditional and do not infer beneficial order merely from restriction.",
+        "Distinguished isolated-parts analysis from reductionism with interactions, weak from strong emergence, energy source from constraints, physical analogy from social causal evidence.",
+        "Removed blanket factual-accuracy endorsement and current biography/follower claims; labeled unverified Medium/playlist references and replaced generic episode link with identified publisher transcript. Corrected Stengers coauthorship.",
+        "Source transcript supporting passages recovered through publisher indexed material: opening lines 13-58 plus long excerpts on chirality, constraints, networks, grammar and exact post-limit proposal. Live full transcript unavailable via DNS/502; no claim of full transcript reading. Assessment narrowed to original WP argument and explicitly available excerpts."
+      ],
+      "remainingConcerns": [
+        "Publisher transcript is rough/unrevised; only supporting excerpts were accessible. No blanket validation of all transcript claims. Medium/YouTube legacy resources unverified and labeled."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/matthew-pirkowski-on-emergence/",
+        "sourceSha256": "dcc1f09913e6957f033b0c295f84d00f4378afd176c0fabdb71d89558a7af002",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 114,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 70,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "terms": [
+            13
+          ],
+          "quiz": [
+            10,
+            10
+          ],
+          "discussion": [
+            15
+          ]
+        },
+        "sha256": "1c32afdf85a6c39ad4d078589688d84257f59b3b8cac61b976b8a03dae6c26c1",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Matthew Pirkowski on Emergence",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "causal chain",
+          "quiz answer",
+          "discussion",
+          "definition"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 18,
+          "ranges": [
+            [
+              1,
+              8
+            ],
+            [
+              9,
+              18
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/matthew-pirkowski-on-emergence-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 34425,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/matthew-pirkowski-on-emergence-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Metaphysics – Core Concepts",
+      "pagePath": "/metaphysics/metaphysics-core-concepts/",
+      "source": "http://byteseismic.com/2024/03/19/metaphysics-core-concepts/",
+      "wordpressId": 3913,
+      "decisions": [
+        "Restored six prompts and 12 responses, two 30-term glossaries, two 15-concept lists, both timelines, 20 quiz questions/keys and 30 discussions.",
+        "Corrected determinism/freewill conflation, possible worlds exclusion of actuality, nihilism, supervenience, substance versus essence and causal independence, necessity versus obligation, and domain-specific realism.",
+        "Qualified rationalism, panpsychism, idealism, materialism, truth theories and function explanation; definitions do not silently choose a disputed theory.",
+        "Corrected Augustine period, Kant placement, Hume objective-world denial, Quine meaning restriction, Leibniz force description, and Descartes inventor claim. Both timelines explicitly selective European histories.",
+        "Distinguished contemporary research from newly invented topics, expanded metaethical alternatives, corrected simulation quiz answer and missing-options item; distinguished ecosystem existence from value."
+      ],
+      "remainingConcerns": [
+        "Timelines remain selective and do not supply a global history; their scope is explicit."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/metaphysics-core-concepts/",
+        "sourceSha256": "a5e5b0c72127948e8e44617c8d13fe41a76d12dcbb79df4d5147d0c9b5c72a00",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 189,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 68,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "list-1-1": [
+            30
+          ],
+          "list-1-2": [
+            30
+          ],
+          "list-2-1": [
+            15
+          ],
+          "list-2-2": [
+            15
+          ],
+          "list-6-1": [
+            15
+          ],
+          "list-6-2": [
+            15
+          ],
+          "quiz-1": [
+            10,
+            10
+          ],
+          "quiz-2": [
+            10,
+            10
+          ]
+        },
+        "sha256": "665076a1d76e65ac9bdb5093a929cf6f1b5454f84fdbebf6115aef806332d1ad",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Metaphysics &#8211; Core Concepts",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "definition",
+          "quiz answer",
+          "discussion",
+          "concept"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 25,
+          "ranges": [
+            [
+              1,
+              9
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              19,
+              25
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/metaphysics-core-concepts-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 37821,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/metaphysics-core-concepts-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Ontological Domains",
+      "pagePath": "/metaphysics/ontological-domains/",
+      "source": "http://byteseismic.com/2024/03/19/ontological-domains/",
+      "wordpressId": 4030,
+      "decisions": [
+        "Preserved six original prompts, 12 responses, 20 quiz items and keys, 30 discussion questions.",
+        "Distinguished descriptive categories from separate realms; physical from tangible, materials from metaphysical substance, beliefs from propositions, and knowledge from merely justified true belief.",
+        "Separated causal, constitutive and epistemic dependencies; preserved skeptical curator focus without assuming mind-body reduction or supernatural referents.",
+        "Explained conditional parsimony, testability and entity-count tradeoffs; removed unsupported brainwave telepathy explanation; evidence, consensus and usefulness criteria qualified.",
+        "Repaired quiz assumptions and discussion false binaries."
+      ],
+      "remainingConcerns": [
+        "Domain classification is illustrative and is not an established hierarchy of reality."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/ontological-domains/",
+        "sourceSha256": "a6300f2feb53cd7f3127930859facdb25d4194c0c5d8c030823a36be6fd584d2",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 164,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 59,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-1": [
+            10,
+            10
+          ],
+          "quiz-2": [
+            10,
+            10
+          ],
+          "discussion-1": [
+            15
+          ],
+          "discussion-2": [
+            15
+          ]
+        },
+        "sha256": "7c6909db2025d15b2a71fb42592ce5f5bdd93135a90f1613ac88b2ca51c9d5e9",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Ontological Domains",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "definition",
+          "quiz answer",
+          "discussion",
+          "dependency"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 25,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              21,
+              25
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ontological-domains-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 36620,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/ontological-domains-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Stuart Kauffman on Emergence",
+      "pagePath": "/metaphysics/stuart-kauffman-on-emergence/",
+      "source": "http://byteseismic.com/2024/05/24/stuart-kauffman-on-emergence/",
+      "wordpressId": 9928,
+      "decisions": [
+        "Restored all six prompts and responses, 13 terms, four argument groups with premises/syllogisms/analogies/chains, 10 quiz answers and 20 discussions.",
+        "Repaired invalid deductions; distinguished graph thresholds, catalysis, persistent organization and complete life. Added material/energy supplies and explicit conditional empirical premises.",
+        "Separated determinism, predictability, model incompleteness and in-principle inability to prestate functions; set theory does not assume determinism. Targeted economic criticism at fixed-goods models.",
+        "Corrected mismatched RoyalSociety paper link to author preprint and Nature citation to unrelated stellar-lithium article; corrected MacArthur URL and dated biography; unverified video listings clearly marked.",
+        "Replaced blanket plausibility endorsements with differentiated assessment and experimental controls; proposed ecological experiment is not demonstrated abiogenesis; strong emergence not inferred from constraints."
+      ],
+      "remainingConcerns": [
+        "The full supporting publisher transcript could not be retrieved (HTTP 502/503). The complete WordPress original, a research abstract, and publisher episode description were read. Detailed transcript wording and the 70+70 species count remain explicitly unverified."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/stuart-kauffman-on-emergence/",
+        "sourceSha256": "de131f9d0e9c024abbaf81a6e491a203ec44bcd497382310772a0edf23292602",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 119,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "terms": [
+            13
+          ],
+          "quiz": [
+            10,
+            10
+          ],
+          "discussions": [
+            20
+          ]
+        },
+        "sha256": "c980149783b81ccce452a7427ca262902b7c563bf99786faf8917f17c0f43c92",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Stuart Kauffman on Emergence",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "term",
+          "argument premise",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 22,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              22
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/stuart-kauffman-on-emergence-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 31174,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/stuart-kauffman-on-emergence-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "The Principle of Sufficient Reason",
+      "pagePath": "/metaphysics/the-principle-of-sufficient-reason/",
+      "source": "http://byteseismic.com/2024/05/28/the-principle-of-sufficient-reason/",
+      "wordpressId": 10529,
+      "decisions": [
+        "Preserved six prompts, 18 responses, the exact skeptical curator challenge, two application instances per response, all research lists, 30 quiz answers and 45 discussion questions.",
+        "Separated metaphysical explanation, epistemic access and intersubjective acceptance; explained entailment is insufficient and contextual explanation need not be arbitrary.",
+        "Qualified PSR scope, noncausal and probabilistic explanations, regress and brute facts; corrected Wolff student claim and simplistic Leibniz/Kant attribution.",
+        "Reconstructed contingent-totality cosmological argument with explicit additional premises and necessary-being reply; no automatic inference to God or dismissal by who-caused-God. Multiverse alone does not answer ultimate explanation.",
+        "Corrected claim PSR predicted gravitational waves; actual theory and evidence do explanatory work. Repaired induction is–ought misdiagnosis and corresponding quiz answers; explanation distinct from moral justification."
+      ],
+      "remainingConcerns": [],
+      "verification": {
+        "pagePath": "/metaphysics/the-principle-of-sufficient-reason/",
+        "sourceSha256": "9cf466719d21a0770d18117b15a957826b9215ae4c7dc9992e9024214e93dc34",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 221,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 71,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-1": [
+            10,
+            10
+          ],
+          "quiz-2": [
+            10,
+            10
+          ],
+          "quiz-3": [
+            10,
+            10
+          ],
+          "discussion-1": [
+            15
+          ],
+          "discussion-2": [
+            15
+          ],
+          "discussion-3": [
+            15
+          ]
+        },
+        "sha256": "cc55048d37b8993502889c1636aa1182ec0473801016a954734a8d8e911692cd",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "The Principle of Sufficient Reason",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "curator challenge",
+          "definition",
+          "application",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 31,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              21,
+              31
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-principle-of-sufficient-reason-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 36997,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/the-principle-of-sufficient-reason-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Cross-Culture Emotional Dispositions",
+      "pagePath": "/miscellany/cross-culture-emotional-dispositions/",
+      "source": "http://byteseismic.com/2024/05/11/cross-culture-emotional-dispositions/",
+      "wordpressId": 8532,
+      "decisions": [
+        "Preserved seven main prompts and the exact embedded “Yes.” follow-up, 21 responses, 30 quiz items and answers, and 45 discussion questions.",
+        "Distinguished expressive suppression from invalidation, avoidance, emotional intensity, and awareness. Removed sweeping Japanese/Western stereotypes and corrected the kanji for honne.",
+        "Corrected the study populations and designs attributed to Krause, Eisenberg, and Morris. Removed unsupported claims that childhood suppression causes particular adult outcomes.",
+        "Replaced the fabricated safety-protocol refusal with an evidence-based answer. Corrected mismatched citations, checked the Ip and Matsumoto studies, and identified an unverified chapter as a research lead.",
+        "Revised the quiz and discussion premises to match the evidence while preserving the curator’s challenge and request for sources."
+      ],
+      "remainingConcerns": [
+        "No comprehensive systematic review or long-term causal estimate claimed; chapter citation remains an explicitly unverified lead."
+      ],
+      "verification": {
+        "pagePath": "/miscellany/cross-culture-emotional-dispositions/",
+        "sourceSha256": "5906f0accde4efdff15751c17f367db9c1b959256b61570f92ead8fdada81ed8",
+        "originalPrompts": 8,
+        "curatorProsePrompts": 1,
+        "originalHeadings": 7,
+        "sourceColumns": 21,
+        "modelResponses": 21,
+        "blocksRetainedVerbatim": 93,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 153,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-1": [
+            10,
+            10
+          ],
+          "quiz-2": [
+            10,
+            10
+          ],
+          "quiz-3": [
+            10,
+            10
+          ],
+          "discussion-1": [
+            15
+          ],
+          "discussion-2": [
+            15
+          ],
+          "discussion-3": [
+            15
+          ]
+        },
+        "sha256": "6f4af0847e5bb34f60589d8f4ce79f547999dc3c51d356c5a62015a7f9fd3a9b",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Cross-Culture Emotional Dispositions",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "curator dispute",
+          "citation followup",
+          "source correction",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 32,
+          "ranges": [
+            [
+              1,
+              9
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              20,
+              32
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/cross-culture-emotional-dispositions-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 37144,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/cross-culture-emotional-dispositions-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "David Krakauer on Complexity",
+      "pagePath": "/miscellany/david-krakauer-on-complexity/",
+      "source": "http://byteseismic.com/2024/05/26/david-krakauer-on-complexity/",
+      "wordpressId": 10163,
+      "decisions": [
+        "Preserved six prompts and responses, 12 terms, five argument groups, ten quiz answers, and twenty discussion questions. The actual discussion prompt requests twenty despite the old contents list saying fifteen.",
+        "Corrected AlphaFold’s scope: structure prediction is not a complete solution to protein folding, and the model incorporates physical and biological knowledge.",
+        "Rebuilt the historical and data-versus-theory arguments with explicit conditions. Distinguished a useful generative heuristic from proof that the simplest generating process is the best explanation.",
+        "Treated AI-risk claims as historical positions, separated opacity from overfitting, and removed inferences that historical regulation either eliminates risk or proves which new controls are needed.",
+        "Checked institutional roles and primary research; replaced unconfirmed profile links and identified the limits of the accessible transcript excerpts."
+      ],
+      "remainingConcerns": [
+        "The full supporting publisher transcript was unavailable (HTTP 502). A cached meta-Occam excerpt and publisher recording description were read alongside the complete WordPress original; detailed speaker wording is not certified."
+      ],
+      "verification": {
+        "pagePath": "/miscellany/david-krakauer-on-complexity/",
+        "sourceSha256": "e8b755ef844fec1596f7769b1a27353c95270d1ec477240848782044a9dc7f7c",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 120,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "terms": [
+            12
+          ],
+          "quiz": [
+            10,
+            10
+          ],
+          "discussions": [
+            20
+          ]
+        },
+        "sha256": "810a41907a545fec695343c0ac866315b01a51437f132f9353af7198ce79600a",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "David Krakauer on Complexity",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "term",
+          "premise",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 19,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              19
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/david-krakauer-on-complexity-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 31775,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/david-krakauer-on-complexity-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Flack & Mitchell on Complexity",
+      "pagePath": "/miscellany/flack-mitchell-on-complexity/",
+      "source": "http://byteseismic.com/2024/05/27/flack-mitchell-on-complexity/",
+      "wordpressId": 10422,
+      "decisions": [
+        "Preserved six prompts and responses, 13 terms, five argument groups, ten quiz answers, and twenty discussion questions.",
+        "Rebuilt conditional arguments and separated the possibility of coordination from evidence that an intervention works. Noise can help only under specified mechanisms and conditions; fat tails do not mean extreme events are common.",
+        "Corrected the caricature of conventional engineering and explained that nonlinear models and forecasts can still be useful. Biological analogies need validation before transfer to social systems.",
+        "Checked Mitchell’s career dates and current role, repaired Flack’s profile link, and labeled unauthenticated media and course references. Replaced a quiz answer unsupported by the preceding material."
+      ],
+      "remainingConcerns": [
+        "The full supporting publisher transcript was unavailable (HTTP 502). Publisher description, limited transcript excerpts, and passages of the authors’ essay were checked alongside the complete WordPress original."
+      ],
+      "verification": {
+        "pagePath": "/miscellany/flack-mitchell-on-complexity/",
+        "sourceSha256": "e45933509a8a6edaf35b46175ad2dea173fe50460e5fdbecf27c64e08117ac95",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 174,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 93,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "terms": [
+            13
+          ],
+          "quiz": [
+            10,
+            10
+          ],
+          "discussions": [
+            20
+          ]
+        },
+        "sha256": "e6ef9dcf4b2a068d13804c5cc1ccb65bc861d24a2e3b3087944e68153a171c5f",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Flack &amp; Mitchell on Complexity",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "term",
+          "premise",
+          "quiz answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 22,
+          "ranges": [
+            [
+              1,
+              6
+            ],
+            [
+              6,
+              13
+            ],
+            [
+              14,
+              22
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/flack-mitchell-on-complexity-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 33287,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/flack-mitchell-on-complexity-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Information Theory",
+      "pagePath": "/miscellany/information-theory/",
+      "source": "http://byteseismic.com/2024/06/05/information-theory/",
+      "wordpressId": 11281,
+      "decisions": [
+        "Preserved six prompts, 18 responses, three tables with 23 data rows, 30 quiz disclosures, 45 discussion questions, and 26 research directions.",
+        "Restored readable entropy and channel-capacity formulas with their assumptions. Distinguished arbitrarily small error in long codes from guaranteed zero error in finite transmissions, and a bit as a unit from a stored binary symbol.",
+        "Corrected the repeated confusion of entropy with truth and mutual information with causation. Explained why directional predictive information and dense network clusters do not automatically establish causal influence or echo chambers.",
+        "Distinguished compression, encryption, leakage, and security. Presented research directions as proposals and future-importance ratings as editorial judgments; checked Shannon, Stanford, and network-causal primary sources."
+      ],
+      "remainingConcerns": [],
+      "verification": {
+        "pagePath": "/miscellany/information-theory/",
+        "sourceSha256": "1bb45b0b1bdfbe159b86ff887d4c19ac5e4b947f65f008f86b21cee7d4f729fe",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 223,
+        "tableCellsExplicitlyRevised": 5,
+        "blocksExplicitlyRevised": 76,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "field tables": [
+            12,
+            5,
+            7
+          ],
+          "quiz prompts": [
+            20,
+            10,
+            20
+          ],
+          "discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "e6e664b2050ade64e9fba3eba4b7d5f5530c39cd917fc1281944732776cb21a0",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Information Theory",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "formula",
+          "table",
+          "answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 39,
+          "ranges": [
+            [
+              1,
+              13
+            ],
+            [
+              14,
+              26
+            ],
+            [
+              27,
+              39
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/information-theory-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 39187,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/information-theory-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Sara Walker on Life’s Emergence",
+      "pagePath": "/miscellany/sara-walker-on-lifes-emergence/",
+      "source": "http://byteseismic.com/2024/06/18/sara-walker-on-lifes-emergence/",
+      "wordpressId": 11876,
+      "decisions": [
+        "Preserved six prompts and responses, 18 terms, seven argument groups, 15 quiz disclosures, and twenty discussion questions.",
+        "Corrected the inference from fixed computational rules to inevitable model inadequacy. Distinguished a model from the world, and a representation from a cause; definitions and origin-of-life research can inform each other.",
+        "Defined assembly theory using assembly index and copy number, with collaborative attribution. Separated molecular evidence from consciousness proposals and linked the published methodological dispute.",
+        "Corrected the finite-explanations attribution to Fridman and acknowledged Walker’s account of Wolfram’s unification aim. Marked the original regulatory argument as an unverified editorial extension.",
+        "Corrected ASU roles and placeholder media links. The complete WordPress and previous site pages were read; selected publisher transcript passages were checked, without claiming a full-interview review."
+      ],
+      "remainingConcerns": [],
+      "verification": {
+        "pagePath": "/miscellany/sara-walker-on-lifes-emergence/",
+        "sourceSha256": "6e39b9d59cdb340359c9ce7f675f752b98e37e607694fe50a92883041853e236",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 143,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "terms": [
+            18
+          ],
+          "discussions": [
+            20
+          ]
+        },
+        "sha256": "46d1f32adc412ecc49da3c32b3c96f97cf31626c3938aecf0584de5545d7eaaa",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Sara Walker on Life&#8217;s Emergence",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "term",
+          "premise",
+          "answer",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 22,
+          "ranges": [
+            [
+              1,
+              11
+            ],
+            [
+              12,
+              22
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/sara-walker-on-lifes-emergence-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 35620,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/sara-walker-on-lifes-emergence-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "The Fantastical & Historical Truth",
+      "pagePath": "/miscellany/the-fantastical-historical-truth/",
+      "source": "http://byteseismic.com/2024/09/02/the-fantastical-historical-truth/",
+      "wordpressId": 13288,
+      "decisions": [
+        "Preserved six curator prompts and responses, ten historical accounts, ten hypothetical evidential elements, ten matching critiques, and twenty discussion questions.",
+        "Conceded that the original resurrection-versus-Flying-Dutchman confidence gap was unsupported. Distinguished cultural influence, symbolism, and sincerity from evidence that a literal event occurred.",
+        "Corrected the use of Tacitus and the disputed Josephus text; early Christian accounts are not automatically independent eyewitness testimony. Checked primary passages and textual scholarship.",
+        "Corrected the description of Lourdes medical review and the identification of Naaman’s ancient skin condition. Removed unsupported mass-hallucination and blanket naturalistic diagnoses.",
+        "Explained how testimony can be evidence without being decisive, and how a unique event can receive repeatable investigation. Preserved the curator’s proposed inverse correlation as a question requiring a dataset; reporting frequency, confirmation, selection, and amplification differ."
+      ],
+      "remainingConcerns": [],
+      "verification": {
+        "pagePath": "/miscellany/the-fantastical-historical-truth/",
+        "sourceSha256": "9585aa8938b2522d4e1287534f7304c8bf126fcf90879cea7139f44116542ad9",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 66,
+        "tableCellsExplicitlyRevised": 21,
+        "blocksExplicitlyRevised": 63,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "accounts": [
+            10
+          ],
+          "discussions": [
+            20
+          ]
+        },
+        "sha256": "7e0a5d2ce469a3887a57287ad5f8a7446adc7e293ca30fd0dd4a79d9ed17661e",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "The Fantastical &amp; Historical Truth",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "account",
+          "comparison",
+          "critique",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 30,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              21,
+              30
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-fantastical-historical-truth-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 52087,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/the-fantastical-historical-truth-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Zak Stein on Complexity",
+      "pagePath": "/miscellany/zak-stein-on-complexity/",
+      "source": "http://byteseismic.com/2024/05/27/zak-stein-on-complexity/",
+      "wordpressId": 10281,
+      "decisions": [
+        "Preserved six prompts and responses, fifteen terms, four argument groups plus Fischer/Commons, ten quiz items and answers, and twenty discussions.",
+        "Distinguished task complexity from whole-person rank and moral worth; shoe analogy requires actual coordination analysis.",
+        "Separated reliability, validity, cross-context generalization, and intervention effectiveness; Rasch use does not guarantee sound measurement.",
+        "Rebuilt conditional arguments and causal pathways; standardized and diagnostic are compatible, and scores do not automatically improve learning.",
+        "Checked author credentials and version-specific task orders against primary sources; replaced unverified media claims with explicit limits."
+      ],
+      "remainingConcerns": [
+        "Full supporting publisher transcript remained unavailable; complete original WordPress conversation reviewed, with selected independent primary-source checks."
+      ],
+      "verification": {
+        "pagePath": "/miscellany/zak-stein-on-complexity/",
+        "sourceSha256": "8e8a5831e03b1742a332753f8661057afe9c8d9a0c08e9ff70c5368c2f04f0c4",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 126,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "terms": [
+            15,
+            3
+          ],
+          "quiz": [
+            10,
+            10
+          ],
+          "discussion": [
+            20
+          ]
+        },
+        "sha256": "039de4bff0ce3c3a7f9d0bb1289bb0f1f689a6de8ecaa0c8cb46b2a471b4f750",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Zak Stein on Complexity",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "term",
+          "argument",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 20,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/zak-stein-on-complexity-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 34797,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/zak-stein-on-complexity-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    },
+    {
+      "title": "Appreciating our Insignificance",
+      "pagePath": "/philosophical-inquiry/appreciating-our-insignificance/",
+      "source": "http://byteseismic.com/2024/05/10/appreciating-our-insignificance/",
+      "wordpressId": 8418,
+      "decisions": [
+        "Restored six exact prompts and eighteen responses, all three dialogues, three accounts per response, thirty quiz items and forty-five discussion questions.",
+        "Separated physical smallness, public status, and moral value; preserved curator skepticism without claiming astronomy proves meaninglessness.",
+        "Replaced unsupported personal stories and fictional examples with three traceable accounts, explicitly repeated across responses; regret and ambivalence carefully qualified.",
+        "Removed unsubstantiated cosmic-insignificance therapy and sweeping psychological guarantees; corrected Stoic providence and evidential evaluation of recruitment promises.",
+        "Dialogue turns now distinguish emotional appeal from evidence, respect from agreement, and collective action from surrendering judgment; corrected quiz answer and unsupported metaphor question."
+      ],
+      "remainingConcerns": [
+        "Fame accounts show qualified disillusionment or ambivalence, not universal regret for entire careers; the original prompt’s stronger premise cannot honestly be assumed."
+      ],
+      "verification": {
+        "pagePath": "/philosophical-inquiry/appreciating-our-insignificance/",
+        "sourceSha256": "f64c57c80cfbdfdc9b03d790fb8343fb7d72b0f30281574ad3b16ce3ef35bf7c",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 161,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 70,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "real accounts list": [
+            3,
+            3
+          ],
+          "quizzes and answers": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "9c5ed8fbbdc3b5c751340a1a06af8eb8f0e32b88532230a0fe34faaf471e0915",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Appreciating our Insignificance ",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "account",
+          "dialogue",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 30,
+          "ranges": [
+            [
+              1,
+              10
+            ],
+            [
+              11,
+              20
+            ],
+            [
+              21,
+              30
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/appreciating-our-insignificance-full-reading-2026-11-28.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 35900,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/appreciating-our-insignificance-current-before-2026-11-28.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+      },
+      "visualReview": "Desktop screenshot and browser checks sampled Information Theory and Appreciating our Insignificance. No exhaustive visual or mobile review claimed."
+    }
+  ],
+  "progress": {
+    "completed": 289,
+    "total": 346,
+    "remaining": 57,
+    "currentBatchReviewed": 39,
+    "currentBatchPending": 11,
+    "nextPage": "/philosophical-inquiry/charitable-engagement/"
+  }
+}

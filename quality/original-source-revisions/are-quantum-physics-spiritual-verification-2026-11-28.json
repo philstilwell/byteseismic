@@ -1,0 +1,70 @@
+{
+  "pagePath": "/metaphysics/are-quantum-physics-spiritual/",
+  "sourceSha256": "ee58076e33b9c78f7f5ee5ca604cb2f01b7acb06af35aadc5db356c5e1a90023",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 224,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 83,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "three ten-question quizzes and answer keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "three fifteen-question discussions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "19d508b91207372361d4b5cb433ef1d1db08c3db55b0eacd8e59801c85f1c6b1",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Are Quantum Physics &#8220;Spiritual&#8221;?",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "quiz answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 29,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        29
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/are-quantum-physics-spiritual-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 36555,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/are-quantum-physics-spiritual-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

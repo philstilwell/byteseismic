@@ -1,0 +1,134 @@
+{
+  "pageFile": "metaphysics/could-mind-be-fundamental/index.html",
+  "wordpressId": 4676,
+  "snapshot": "could-mind-be-fundamental-wordpress-4676.html",
+  "sourceUrl": "http://byteseismic.com/2024/03/27/could-mind-be-fundamental/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-28",
+  "sourceSha256": "9d22c43c93735cd7038f6e4610317dee55c65a6253a78be3ea050f3e80aa05d6",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "headings": [
+    "Could mind or consciousness be more fundamental than what we perceive as the material?",
+    "Using the 7 schools of thought found in ChatGPT’s response, provide a table of these schools of thought, their general positions, and the common counter-arguments.",
+    "Expand on the most common arguments invoked in defense of the notion that mind is fundamental.",
+    "Expand on the most common arguments invoked in opposition to the notion that mind is fundamental.",
+    "Create a 10-item quiz on the discussion above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Could Mind be Fundamental?",
+  "intro": "Six original questions and both response tracks compare seven approaches to consciousness, arguments for and against fundamentality, and the limits of what those arguments establish.",
+  "description": "Compare seven approaches to mind and matter, distinguish evidence from metaphysical conclusions, and test arguments through quizzes and discussion.",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "“Fundamental” here means not dependent on something more basic, rather than simply important or first known. These seven original categories are a useful map, but overlap: some forms of emergentism, for example, are physicalist.",
+    "1.1.1": "<strong>Physicalism:</strong> Mental facts are physical or wholly depend on physical facts. Reductive versions seek identities or reductions; nonreductive versions do not promise that every mental description can be replaced by a simpler physical one. Physical includes fields and processes, not only solid matter.",
+    "1.1.2": "<strong>Idealism:</strong> Gives mind or experience ontological priority. Berkeley treats sensible objects as ideas perceived by minds, with God securing their order and continuity. This is not simply the claim that tables are unreal hallucinations or cease whenever one human looks away.",
+    "1.1.4": "<strong>Panpsychism:</strong> Holds that mentality is a basic and widespread feature of reality. Versions differ about the bearers of experience; it need not say every composite object, such as a rock, has a unified mind. Explaining how basic experiences relate to human consciousness is a central problem.",
+    "1.1.6": "<strong>Emergentism:</strong> Consciousness depends on organized systems. Weak emergence allows higher-level patterns to follow from lower-level processes; strong emergence proposes genuinely novel properties or powers. These are different claims about reduction, not one established mechanism.",
+    "1.1.7": "<strong>Informational monism:</strong> Retain this as the source’s umbrella label for information-first proposals, not a single settled school. One must define information, its bearer or structure, and why any particular processing should be experiential.",
+    "1.2.1": "<strong>Substance dualism:</strong> Distinguishes thinking and extended substances. Descartes’ certainty that he thinks does not alone prove two substances; the move from what is known first to what exists independently requires further argument.",
+    "1.2.2": "<strong>Physicalism:</strong> Treats the mental as physical or wholly physically dependent. Neuroscience supplies strong evidence of dependence, but its findings do not by themselves resolve every dispute about reduction or fundamentality.",
+    "1.2.3": "<strong>Idealism:</strong> Treats mind or experience as basic. It can preserve a stable public world while explaining its nature differently; calling that world an illusion is too crude, especially for Berkeley.",
+    "1.2.4": "<strong>Property dualism:</strong> Holds that mental properties are irreducible to physical properties without necessarily positing a separate mental substance. Some versions treat them as emergent, so they are not all fundamental in the same sense.",
+    "1.2.5": "<strong>Panpsychism:</strong> Attributes basic experiential features widely. This does not imply that particles think or that every collection of particles is one conscious subject; the <a href=\"https://plato.stanford.edu/entries/panpsychism/\">combination problem</a> concerns how such features relate to unified experience.",
+    "3.1.2": "<strong>Argument:</strong> All inquiry is conducted through experience; an idealist therefore proposes starting with experience rather than positing a wholly experience-independent basis. The inference from being first in knowledge to being first in reality needs an additional premise.",
+    "3.1.3": "<strong>Defense:</strong> The occurrence of present experience may resist doubt even when its interpretation is mistaken. That provides an epistemic starting point; it does not establish that a persisting mind or every introspective belief is infallible.",
+    "3.1.5": "<strong>Argument:</strong> First-person access to an experience differs from inspecting a brain. A defender argues that an adequate ontology must accommodate this perspective. Immediate access does not establish the absence of physical processes supporting it.",
+    "3.1.6": "<strong>Defense:</strong> Knowing what pain feels like differs from describing its neural correlates. The challenge is to show why that difference in access implies a difference in fundamental reality, rather than two ways of knowing one process.",
+    "3.1.8": "<strong>Argument:</strong> A full physical description appears not to entail what an experience feels like. If the gap is an in-principle failure of physical explanation, it challenges reduction; treating it as merely an unsolved scientific problem gives a different conclusion.",
+    "3.1.9": "<strong>Defense:</strong> The proponent must defend that stronger interpretation of the gap. Even irreducibility would not uniquely establish idealism: property dualism and strong emergence offer other responses.",
+    "3.1.11": "<strong>Argument:</strong> Idealists contend that the world’s order can be understood in terms of experience or mind, without a further mind-independent material substratum. “The world as experienced requires experience” is true but too weak by itself to establish this ontology.",
+    "3.1.12": "<strong>Defense:</strong> The serious task is to explain shared, stable experience and its constraints while arguing that positing mind-independent matter adds no explanatory gain. This remains an argument to assess, not a consequence of being unable to imagine without imagining.",
+    "3.1.14": "<strong>Argument:</strong> Some interpretations assign consciousness a special measurement role. To support fundamental mind, they need a reason that physical apparatus and ordinary quantum rules cannot provide the relevant account.",
+    "3.1.15": "<strong>Defense and limit:</strong> The label observer does not establish a conscious observer or a soul. Quantum predictions can be applied to automated records; interpreting the measurement problem remains distinct from demonstrating idealism.",
+    "3.1.17": "<strong>Argument:</strong> Panpsychists seek continuity between basic reality and conscious organisms, avoiding an unexplained transition from wholly nonexperiential ingredients to experience. Simply assuming that everything is conscious would restate the conclusion rather than support it.",
+    "3.1.18": "<strong>Defense:</strong> A proposal may treat experiential properties as the intrinsic nature of what physics describes structurally. It must still explain why and how basic experiential features yield a unified human perspective; widespread experience is not automatically one universal mind.",
+    "3.2.1": "<strong>1. Explanatory gap:</strong> A description of neural functions does not straightforwardly convey what an experience feels like. The argument for fundamental mind requires showing that this gap cannot be closed in principle, not merely that it remains open today.",
+    "3.2.3": "<strong>2. Analogy with basic quantities:</strong> A theory may take some features as primitive and explain relations among them. That makes fundamental experience an intelligible proposal, but does not demonstrate that experience belongs in the best theory’s primitive vocabulary.",
+    "3.2.4": "<strong>Limit of the wetness analogy:</strong> Bulk behavior can be explained through molecular interactions even when isolated constituents are not wet. This illustrates how a higher-level property can arise; it does not establish that consciousness is both emergent and fundamental in the same sense.",
+    "3.2.8": "<strong>Reasoning:</strong> Panpsychism aims to explain continuity of experience across levels of nature. Its plausibility depends on how it handles evidence and the combination problem, not on assuming a scale of consciousness for every object.",
+    "4.1.2": "<strong>Argument:</strong> Systematic relations between brain processes and experience, including changes following interventions, support dependence on physical organization. This is stronger than mere coincidence but is not a completed explanation of every observed event.",
+    "4.1.3": "<strong>Opposition:</strong> If physical effects have sufficient physical causes, an additional independent mental cause faces an exclusion or overdetermination problem. Causal closure is a premise needing defense, and this objection targets interacting dualism more directly than every mind-first view.",
+    "4.1.5": "<strong>Argument:</strong> Evolution explains the development of organisms and capacities associated with consciousness. This supports a biological account of human mental life, without by itself establishing exactly when or why subjective experience appears.",
+    "4.1.6": "<strong>Opposition:</strong> The human mind’s dependence on evolved organization challenges views that detach it from biology. A panpsychist can accept that history while proposing basic experience underneath it; an extra argument is needed to exclude that position.",
+    "4.1.9": "<strong>Opposition:</strong> Changes accompanying brain reorganization support dependence. Dependence does not deductively establish identity or nonfundamentality; alternative theories must explain the same specific relations rather than merely acknowledge them.",
+    "4.1.11": "<strong>Argument:</strong> Prefer fewer unsupported assumptions when theories explain the evidence comparably well. Physicalist explanations avoid adding an independent mental substance, but their explanatory adequacy remains part of the comparison.",
+    "4.1.12": "<strong>Opposition:</strong> Parsimony challenges an unnecessary addition; it does not automatically favor physicalism over idealism, which is also a monism. Compare what each theory assumes and explains rather than counting the words mind and matter.",
+    "4.1.14": "<strong>Argument:</strong> The evidence discussed here does not establish consciousness operating independently of physical processes. This is a challenge to disembodied-mind claims, not a refutation of all theories treating experiential properties as basic.",
+    "4.1.17": "<strong>Argument:</strong> Perception and action link experience tightly with physical conditions. The integration supports theories that explain these dependencies, but does not alone decide whether their ultimate basis is physical, mental, or neutral.",
+    "4.1.19": "These arguments support taking physical dependence seriously. Their force varies with the target: substance dualism, idealism, and panpsychism make different claims. No appeal to an unspecified consensus settles which metaphysical explanation is best.",
+    "4.2.4": "<strong>Reasoning:</strong> Reproducible dependence, especially under interventions, constrains theories of mind. Correlation alone does not prove identity, and alternative theories need to explain the pattern in detail.",
+    "4.2.5": "<strong>3. Parsimony:</strong> A physical account may explain mental capacities without a separate substance. Simplicity is valuable when explanatory success is comparable; idealism and neutral monism also posit a single basic reality.",
+    "4.2.6": "<strong>Claim:</strong> An extra entity needs explanatory work. Conversely, promising that physical science may eventually explain everything is not the same as already providing that explanation.",
+    "4.2.9": "<strong>5. Zombies—correcting the direction:</strong> The <a href=\"https://plato.stanford.edu/entries/zombies/\">standard zombie argument</a> usually challenges physicalism: if a complete physical duplicate could lack experience, physical facts would not necessitate conscious facts. Physicalists dispute the inference from conceivability to possibility or the supposed conceivability itself. It is not straightforward evidence against fundamental mind.",
+    "5.1.15": "Basic experiential features are widespread or fundamental; this need not make every composite object a unified conscious subject.",
+    "5.1.19": "If physical effects have sufficient physical causes, an additional independent mental cause faces an explanatory challenge. The premise is not a demonstration that every event has already been explained.",
+    "5.1.20": "It explains the evolution of organisms and associated capacities; the ultimate nature of subjective experience remains a further question.",
+    "5.2.18": "First-person access motivates the argument, but an additional premise is needed to infer ontological fundamentality from epistemic priority.",
+    "5.2.21": "Prefer fewer unsupported assumptions where explanatory success is comparable. This challenges unnecessary dual substances, but does not automatically refute idealism or establish complete physical explanation.",
+    "6.1.9": "Which versions of fundamental-mind theories conflict with evolutionary explanations, and which could accept evolved human cognition?",
+    "6.2.4": "Does panpsychism require every composite object to be a conscious subject? How does the combination problem bear on the difference between human experience and a rock?",
+    "6.2.6": "If philosophical zombies were metaphysically possible, what would that imply for physicalism? Why does imagining one not settle its possibility?"
+  },
+  "countChecks": [
+    {
+      "name": "two seven-school table bodies",
+      "selector": "#prompt-2 table tbody",
+      "child": "tr",
+      "expected": [
+        7,
+        7
+      ]
+    },
+    {
+      "name": "two ten-question quizzes and keys",
+      "selector": "#prompt-5 .original-response > ol",
+      "child": "li",
+      "expected": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "name": "two fifteen-question discussions",
+      "selector": "#prompt-6 .original-response > ol",
+      "child": "li",
+      "expected": [
+        15,
+        15
+      ]
+    }
+  ],
+  "embeddedResponseHeadings": {
+    "2.2": [
+      "Schools of Thought on Consciousness"
+    ]
+  },
+  "tableCellReplacements": {
+    "2.1.table0.2.1": "Mind or experience is basic; a stable public world need not be dismissed as illusion.",
+    "2.1.table0.2.2": "How does the view explain shared experience, regularity, and constraints without independent matter?",
+    "2.1.table0.4.1": "Basic experiential features are widespread; not every composite object need be one subject.",
+    "2.1.table0.4.2": "How do basic experiences relate to unified human consciousness—the combination problem?",
+    "2.1.table0.6.1": "Consciousness depends on organized systems; weak and strong versions differ about reduction.",
+    "2.1.table0.6.2": "What explains the emergence, and does the proposal introduce new fundamental properties or powers?",
+    "2.1.table0.7.1": "An umbrella for proposals treating information as basic, not one settled doctrine.",
+    "2.1.table0.7.2": "What is information here, what supports it, and why should it involve experience?",
+    "2.2.table0.2.1": "Mind or experience is basic; a stable public world need not be dismissed as illusion.",
+    "2.2.table0.2.2": "How does the view explain shared experience, regularity, and constraints without independent matter?",
+    "2.2.table0.4.1": "Basic experiential features are widespread; not every composite object need be one subject.",
+    "2.2.table0.4.2": "How do basic experiences relate to unified human consciousness—the combination problem?",
+    "2.2.table0.6.1": "Consciousness depends on organized systems; weak and strong versions differ about reduction.",
+    "2.2.table0.6.2": "What explains the emergence, and does the proposal introduce new fundamental properties or powers?",
+    "2.2.table0.7.1": "An umbrella for information-first accounts; a specific theory must define its terms.",
+    "2.2.table0.7.2": "Why should the relevant organization or processing be experiential?"
+  },
+  "siblingColumnHeadingIndexes": [
+    1
+  ]
+}

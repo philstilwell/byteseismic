@@ -1,0 +1,85 @@
+{
+  "pagePath": "/metaphysics/metaphysics-core-concepts/",
+  "sourceSha256": "a5e5b0c72127948e8e44617c8d13fe41a76d12dcbb79df4d5147d0c9b5c72a00",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 189,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 68,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "list-1-1": [
+      30
+    ],
+    "list-1-2": [
+      30
+    ],
+    "list-2-1": [
+      15
+    ],
+    "list-2-2": [
+      15
+    ],
+    "list-6-1": [
+      15
+    ],
+    "list-6-2": [
+      15
+    ],
+    "quiz-1": [
+      10,
+      10
+    ],
+    "quiz-2": [
+      10,
+      10
+    ]
+  },
+  "sha256": "665076a1d76e65ac9bdb5093a929cf6f1b5454f84fdbebf6115aef806332d1ad",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Metaphysics &#8211; Core Concepts",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "definition",
+    "quiz answer",
+    "discussion",
+    "concept"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 25,
+    "ranges": [
+      [
+        1,
+        9
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        19,
+        25
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/metaphysics-core-concepts-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 37821,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/metaphysics-core-concepts-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

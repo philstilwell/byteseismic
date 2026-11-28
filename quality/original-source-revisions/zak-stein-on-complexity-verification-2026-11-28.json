@@ -1,0 +1,66 @@
+{
+  "pagePath": "/miscellany/zak-stein-on-complexity/",
+  "sourceSha256": "8e8a5831e03b1742a332753f8661057afe9c8d9a0c08e9ff70c5368c2f04f0c4",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 6,
+  "modelResponses": 6,
+  "blocksRetainedVerbatim": 126,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "terms": [
+      15,
+      3
+    ],
+    "quiz": [
+      10,
+      10
+    ],
+    "discussion": [
+      20
+    ]
+  },
+  "sha256": "039de4bff0ce3c3a7f9d0bb1289bb0f1f689a6de8ecaa0c8cb46b2a471b4f750",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Zak Stein on Complexity",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "term",
+    "argument",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 20,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/zak-stein-on-complexity-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 34797,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/zak-stein-on-complexity-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

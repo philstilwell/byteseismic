@@ -1,0 +1,61 @@
+{
+  "pagePath": "/miscellany/sara-walker-on-lifes-emergence/",
+  "sourceSha256": "6e39b9d59cdb340359c9ce7f675f752b98e37e607694fe50a92883041853e236",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 6,
+  "modelResponses": 6,
+  "blocksRetainedVerbatim": 143,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "terms": [
+      18
+    ],
+    "discussions": [
+      20
+    ]
+  },
+  "sha256": "46d1f32adc412ecc49da3c32b3c96f97cf31626c3938aecf0584de5545d7eaaa",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Sara Walker on Life&#8217;s Emergence",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "term",
+    "premise",
+    "answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 22,
+    "ranges": [
+      [
+        1,
+        11
+      ],
+      [
+        12,
+        22
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/sara-walker-on-lifes-emergence-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 35620,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/sara-walker-on-lifes-emergence-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

@@ -1,0 +1,94 @@
+{
+  "pagePath": "/metaphysics/energy-psychic-phenomena/",
+  "sourceSha256": "ea2924f03811fadd5f57182e75a6e6a2cd89cb564bf121d4383d1c2fdc1ff013",
+  "originalPrompts": 8,
+  "curatorProsePrompts": 2,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 284,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 85,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "5-1-1": [
+      10
+    ],
+    "5-1-2": [
+      10
+    ],
+    "5-2-1": [
+      10
+    ],
+    "5-2-2": [
+      10
+    ],
+    "5-3-1": [
+      10
+    ],
+    "5-3-2": [
+      10
+    ],
+    "6-1-1": [
+      15
+    ],
+    "6-2-1": [
+      15
+    ],
+    "6-3-1": [
+      15
+    ]
+  },
+  "sha256": "319bfbb75e530621c89eea4c65f759369bf6cb684b3b9f49c1a699c4fb9ac3e7",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Energy &amp; Psychic Phenomena",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "embedded prompt",
+    "quiz answer",
+    "discussion",
+    "related claims"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 38,
+    "ranges": [
+      [
+        1,
+        12
+      ],
+      [
+        13,
+        18
+      ],
+      [
+        19,
+        25
+      ],
+      [
+        26,
+        32
+      ],
+      [
+        33,
+        38
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/energy-psychic-phenomena-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 35084,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/energy-psychic-phenomena-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

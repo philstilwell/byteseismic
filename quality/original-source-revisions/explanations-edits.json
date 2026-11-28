@@ -1,0 +1,217 @@
+{
+  "pageFile": "metaphysics/explanations/index.html",
+  "wordpressId": 10604,
+  "snapshot": "explanations-wordpress-10604.html",
+  "sourceUrl": "http://byteseismic.com/2024/05/28/explanations/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-28",
+  "sourceSha256": "9a8e22a5df54158a834a969cbba188568d0dfbe04aa18a823c6472ced08394d6",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Copilot"
+  ],
+  "headings": [
+    "What common categories and definitions of “explanation” have philosophers introduced?",
+    "For each of the following types of explanation, provide a paragraph exemplifying the explanation type in action.",
+    "For each major branch of philosophy and science, comment on which notions of explanation are most employed and any associated conceptual problems.",
+    "Write a short essay on the muddled notion of explanation.",
+    "Create a 10-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "What makes an explanation explanatory?",
+  "intro": "These exchanges compare causal, law-based, statistical, functional, and other explanations, test them through examples, and ask why a satisfying answer may still fail to identify what makes a phenomenon occur.",
+  "description": "Compare kinds of explanation, worked examples, disciplinary uses, and the difference between prediction, causes, functions, and justification.",
+  "highlights": [],
+  "replacements": {
+    "1.1.1": "The following categories overlap. Some concern what makes an explanation work; others concern its form, level, or audience. They are useful comparisons, not an exhaustive classification with one correct type for every discipline.",
+    "1.1.4": "<strong>Definition:</strong> Hempel’s inductive-statistical model explains an event by showing it was highly probable given relevant statistical laws and conditions. Statistical explanation is broader than this model: some accounts explain even unlikely outcomes by identifying relevant probability-changing factors. A population association alone does not establish an individual cause.",
+    "1.1.5": "<strong>Definition:</strong> Teleological explanations appeal to goals or ends. An intentional action may be explained by a person’s aim; a bird’s migration may be described by its survival or reproductive function without implying foresight or conscious planning.",
+    "1.1.6": "<strong>Definition:</strong> Functional explanation identifies a contribution to a system or an effect for which a trait was selected. Pumping blood explains the heart’s role; explaining why hearts evolved also requires evidence of evolutionary history, not just present usefulness.",
+    "1.1.8": "<strong>Definition:</strong> Pragmatic approaches consider which question is being asked, its contrast, and the audience’s background. “Why did this window break rather than the next one?” may call for a different answer from “Why did it break rather than bend?” This goes beyond merely simplifying the same explanation for children.",
+    "1.2.2": "<strong>Law-based explanation:</strong> A deductive-nomological account derives an outcome from laws and specified conditions. For a falling object, a gravitational model, initial position, and initial velocity can yield its subsequent position. Merely citing falling objects would not explain why a particular window shattered.",
+    "1.2.3": "<strong>Functional explanation:</strong> Pumping blood identifies the heart’s contribution to circulation. It does not replace a physiological explanation of what causes each heartbeat or a historical explanation of how hearts evolved.",
+    "1.3.0": "This list mixes explanatory models with philosophical interpretations and research approaches. Those are different levels of classification, so they should not be treated as mutually exclusive kinds of answer.",
+    "1.3.2": "<strong>Deductive-nomological explanation:</strong> The outcome follows from relevant laws and initial conditions. For an ideal gas with a fixed amount at constant pressure, raising absolute temperature increases volume according to PV = nRT. Without the constant-pressure condition, heating need not produce expansion.",
+    "1.3.3": "<strong>Statistical explanation:</strong> Relevant probabilistic information can explain a pattern or change in risk without making an outcome certain. For example, a specified model might predict that 80% of components from a hypothetical defective batch fail a test. This is an invented teaching example, not a medical statistic; the source’s tobacco claim was unsupported.",
+    "1.3.5": "<strong>Epistemic interpretation:</strong> Some accounts emphasize how explanations organize knowledge or make phenomena understandable. That emphasis does not by itself deny the reality of the entities involved; instrumentalism is a further position about how to interpret theories.",
+    "1.3.7": "<strong>Cognitive approaches:</strong> Researchers investigate the mental representations and reasoning involved in producing or understanding explanations. Studying that activity does not show that an explanation is purely subjective or that external causal relationships are irrelevant.",
+    "1.3.8": "These approaches address different questions about explanation. The source’s isolated numbered references do not identify a usable bibliography. For a developed primary discussion, see Wesley Salmon’s <a href=\"https://philsci-archive.pitt.edu/27190/1/Scientific%20Explanation%20v13.pdf\">Four Decades of Scientific Explanation</a>.",
+    "2.1.2": "Suppose a rod is free to expand, remains in one material phase, and has a positive approximately constant expansion coefficient α over a small temperature interval. The model ΔL = αL₀ΔT then yields positive expansion when ΔT is positive. The outcome follows from the law-like model together with these conditions; “metals expand when heated” alone omits conditions on restraint and material behavior.",
+    "2.1.3": "Imagine a hypothetical outbreak model assigning a 60% illness probability to a precisely defined exposed group. Membership in that group makes illness more likely than not under the model, without entailing that this person became ill or establishing a specific transmission route. The number is illustrative, and the choice of reference group matters: a broad crowd-attendance statistic may not adequately characterize the individual’s exposure.",
+    "2.1.4": "For a migratory species, moving between seasonal habitats can improve access to food or breeding opportunities. Describing migration in terms of those effects gives a goal-directed or teleological account, but does not imply that birds consciously plan evolutionary success. The historical claim that selection favored a migration pattern requires evidence; the behavior does not guarantee survival.",
+    "2.1.5": "Chlorophyll’s light absorption contributes to the reactions that support photosynthesis. This identifies what chlorophyll does within the plant. To explain why a lineage has chlorophyll, the functional account must connect that contribution to inheritance and evolutionary history; a present benefit alone is not a complete origin story.",
+    "2.1.7": "Suppose one reader asks why a camouflage trait spread rather than disappeared, while another asks why it spread in one habitat rather than another. Selection may be relevant to both, but the second question requires the environmental contrast. A pragmatic account makes the question and audience explicit while preserving the same evidential standards.",
+    "2.2.1": "<strong>Causal explanation:</strong> In this illustrative storm, rising air cools, water condenses, and droplets or ice particles grow through microphysical processes. Particles fall when their downward motion exceeds the supporting updraft; whether they reach the ground depends partly on evaporation. Clouds are not containers that suddenly become unable to hold water.",
+    "2.2.2": "<strong>Deductive-nomological explanation:</strong> For an idealized car braking on level ground with constant deceleration a, the relation v² = v₀² − 2ad gives stopping distance d = v₀²/(2a). The prediction follows from a model plus specified initial speed and deceleration. Worn pads alone would be a proposed cause, not a complete deduction of brake failure.",
+    "2.2.3": "<strong>Statistical explanation:</strong> A traffic model could relate collision frequency to exposure, weather, speed, and congestion. It must distinguish total collisions from risk per journey or mile: more vehicles may increase the count without increasing every driver’s risk. A fitted association also requires further evidence before receiving a causal interpretation.",
+    "2.2.4": "<strong>Teleological explanation:</strong> Flight contributes to feeding, escape, or migration in many birds. Such benefits can figure in an evolutionary account of wings when linked to selection on heritable variation. Need alone does not cause wings to arise, and not every bird uses its wings for flight.",
+    "2.2.7": "<strong>Pragmatic explanation:</strong> To a child, explain that plants use light energy to help make sugars from water and carbon dioxide. To a biochemist, discuss the reactions. The audience changes relevant detail, but sunlight is energy rather than the material “food” plants eat; accessibility should not introduce that misconception.",
+    "2.2.8": "<strong>Mechanistic explanation:</strong> Some forms of learning involve activity-dependent changes in synaptic strength, together with changes across neural circuits. Explaining a particular memory requires identifying the relevant components and their organized activity. “Connections get stronger” sketches one mechanism; it is not a complete account of all learning and memory.",
+    "2.2.9": "<strong>Narrative explanation:</strong> An account of the American Civil War connects conflict over slavery and its expansion, Lincoln’s election, secession, and the outbreak of fighting. “States’ rights” must specify which rights and policies were contested. The <a href=\"https://www.nps.gov/liho/learn/historyculture/slavery-cause-civil-war.htm\">National Park Service’s account and secession-document evidence</a> identify slavery’s central role; a coherent narrative must remain answerable to such evidence.",
+    "2.3.1": "<strong>Causal explanation:</strong> Wind flexes a branch and detaches an apple’s weakened stalk. Once support is removed, gravity accelerates the apple downward. The apple does not “lose its grip”; the explanation identifies physical conditions and their interaction.",
+    "2.3.2": "<strong>Deductive-nomological explanation:</strong> In an idealized uniform gravitational field, neglecting air resistance and mutual interactions, two test bodies released from rest at the same height have acceleration g and displacement gt²/2. A feather and hammer therefore fall together under those conditions. The relevant conditions are part of the explanation.",
+    "2.3.3": "<strong>Statistical explanation:</strong> Suppose, purely for illustration, that 80% of components produced under a known faulty setting fail inspection, compared with 2% under the normal setting. The manufacturing history makes a particular failure less surprising, though it does not deductively entail it. The source’s claim that 80% of smokers develop lung cancer was unsupported and has been replaced, not presented as medical fact.",
+    "2.3.4": "<strong>Teleological explanation:</strong> Wings enable flight in many birds, and flight can contribute to reproductive success. Connecting that function to the origin or persistence of wings requires evidence about selection and ancestry. A future need does not reach backward to create an organ.",
+    "2.3.5": "<strong>Functional explanation:</strong> Pumping blood is the heart’s contribution to circulation, which transports oxygen and nutrients. This answers what the organ does. Its development and evolutionary history require additional explanations, so usefulness alone does not establish why it exists.",
+    "2.3.6": "<strong>Explanatory unification:</strong> Natural selection can connect antibiotic resistance and changes in beak traits through heritable variation and differential reproduction. Migration also involves demographic, geographic, and sometimes cultural processes; it should not simply be assigned to selection without evidence.",
+    "3.1.3": "Grounding and dependence: asking what makes a fact obtain, which need not be a prior cause",
+    "3.1.7": "<strong>Grounding:</strong> Explaining what a fact depends on differs from citing a temporal cause. A deductive derivation alone may not establish the direction of metaphysical dependence.",
+    "3.1.13": "<strong>Causes and reasons:</strong> Explaining why someone formed a belief differs from explaining why it is justified or counts as knowledge. Causes may be relevant without settling justification.",
+    "3.1.14": "<strong>Pragmatic context:</strong> Different questions can require different explanations, but audience satisfaction does not by itself establish truth or epistemic justification.",
+    "3.1.19": "<strong>Goals and justification:</strong> An agent’s goal may explain an action without justifying it. A moral explanation must connect relevant reasons, principles, or consequences to the evaluative conclusion.",
+    "3.1.20": "<strong>Context:</strong> Communicating moral reasons to different audiences does not entail that moral truth varies with their preferences. Relativism requires a separate argument.",
+    "3.1.36": "<strong>Teleology:</strong> Function language need not imply conscious design. The difficulty is distinguishing supported selection histories or organized goal-directed processes from unsupported stories of what would be useful.",
+    "3.1.44": "<strong>Deduction and probability:</strong> A probabilistic theory may support deductions about outcome distributions without entailing an individual measurement result. Quantum theory also contains deterministic dynamics in standard formulations; complexity alone is not the central objection to deductive explanation.",
+    "3.3.1": "<strong>Metaphysics:</strong> Causal, grounding, and unificatory accounts ask different questions. A regress threatens a proposed complete explanation only under additional assumptions about what requires explanation and what counts as a satisfactory stopping point.",
+    "3.3.2": "<strong>Epistemology:</strong> Explaining the origin of a belief differs from explaining its justification or knowledge status. Causal reliability, evidence, and reasons are central approaches; epistemology is not generally characterized by deductive-nomological explanation.",
+    "3.3.3": "<strong>Ethics:</strong> Goals can explain motives, while principles, reasons, and consequences may explain moral judgments. Audience context affects presentation; it does not automatically make moral standards subjective.",
+    "3.3.5": "<strong>Biology:</strong> Mechanistic, evolutionary, functional, and causal explanations often complement one another. Function language is defensible without conscious intent when its biological interpretation is explicit and supported.",
+    "3.3.8": "<strong>Computer science:</strong> Proofs can explain why an algorithm is correct or has a complexity bound; accounts of execution explain a particular output or failure. Abstract models, implementation details, and resource assumptions must be distinguished. Unification is one possible aim, not the discipline’s single dominant form.",
+    "4.1.2": "An explanation can answer several different questions. What caused a fire, why it spread through this forest rather than another, and what mechanism sustained combustion need not receive identical answers. The categories overlap because one account can identify a cause, trace a mechanism, and address a contrast at the same time.",
+    "4.1.3": "Deductive derivability is also not sufficient for explanation. Geometry can recover a flagpole’s height from its shadow, yet the shadow does not explain why the pole has that height. Probabilistic explanations raise a related issue: high likelihood can make an event unsurprising without identifying the factors that explain it.",
+    "4.1.4": "Function and purpose introduce another distinction. Pumping blood describes a heart’s contribution; explaining its evolution requires a history of inherited variation and selection. An intended goal can explain deliberate action, but nature need not intend the effects for which biological traits were selected.",
+    "4.1.5": "Context determines which contrast an explanation should address, not whether any pleasing story is true. “Why this forest?” calls for differences between forests; “why fire rather than no fire?” may call for ignition and fuel. Accuracy, relevance, and evidence remain constraints in either context.",
+    "4.2.2": "Causal explanation need not trace every cause to the beginning of the universe. It identifies factors relevant to the question under suitable background conditions. Law-based deduction likewise needs those conditions, and successful prediction is not automatically explanation: a symptom can predict a disease without causing it.",
+    "4.2.3": "Biological functions concern the physical world. Calling wings useful for flight does not explain their origin unless the account connects that effect to development or evolutionary history. Artifacts also admit purpose explanations: a thermostat was designed to regulate temperature. The problem is unsupported purpose attribution, not merely whether something is alive.",
+    "4.2.6": "Plurality becomes muddle when an answer changes questions without notice: an origin story is offered as a justification, or a prediction as a mechanism. The remedy is to specify the question, the relevant contrast, and the evidence that makes the answer explanatory. Different forms can then complement one another without being interchangeable.",
+    "4.3.2": "Philosophy distinguishes causal history, logical derivation, justification, and metaphysical dependence. A local causal explanation need not explain every earlier cause. Nor are unobservable entities automatically disqualifying: the issue is whether a theory’s claims are adequately supported and relevant to the outcome.",
+    "4.3.3": "Scientific explanations may use mechanisms, statistical models, functions, or mathematical constraints. Biological functions need not imply intention, and designed nonliving systems can have purposes. What matters is which relation the explanation asserts and whether evidence supports that relation.",
+    "5.1.1": "Name three approaches to explanation relevant to metaphysics without claiming they form a measured ranking.",
+    "5.1.12": "Causal explanation, grounding or dependence explanation, and explanatory unification.",
+    "5.1.13": "It identifies the question and relevant context. In epistemology, why a belief arose is a different question from why it is justified, even when the same belief is being discussed.",
+    "5.1.14": "It derives an outcome from laws and conditions. A probabilistic quantum theory can yield distributions without entailing a particular result; quantum theory is not simply devoid of deterministic laws.",
+    "5.1.15": "Seasonal migration can contribute to food access or reproduction; this need not involve foresight and does not guarantee survival.",
+    "5.1.16": "An account of what caused an action does not by itself show that the action was morally justified.",
+    "5.3.3": "Why does explaining the cause of a belief not by itself establish its justification?",
+    "3.1.1": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.9": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.15": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.21": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.29": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.39": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.47": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.57": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.1.63": "Common approaches discussed here (not a ranked or exhaustive survey):",
+    "3.2.4": "<strong>Problems:</strong> Law-based derivation can miss causal direction; a mechanism may answer how a system operates without explaining why it evolved or was designed. Unification must retain empirical accuracy.",
+    "3.2.7": "<strong>Problems:</strong> Classical mechanical pictures may fail in quantum settings, while mathematical and probabilistic accounts remain explanatory. Complex systems also require careful approximations and stated boundary conditions.",
+    "5.3.15": "Unobservability alone is not a defect; the explanation needs adequate evidence, relevance, and a clear connection to what is observed.",
+    "5.3.18": "Biological function should not be confused with conscious intention. Nonliving artifacts can have intended purposes, so being nonliving is not itself the objection.",
+    "6.3.3": "Under what assumptions would an explanatory regress be a problem, and why need a local causal explanation not settle the entire regress?",
+    "6.3.4": "Why is referring to an unobservable entity not automatically a defect in an explanation?",
+    "6.3.7": "How do designed artifacts show that purpose explanations can apply to nonliving systems?",
+    "5.3.14": "A cause may produce a false or poorly supported belief; justification concerns whether the belief has adequate support.",
+    "5.3.4": "Why is referring to an unobservable entity not automatically a defect in an explanation?",
+    "5.3.16": "The question and audience can change which reasons need explaining, without making moral truth depend on audience preference.",
+    "5.3.10": "What distinction matters when explaining an algorithm in computer science?",
+    "5.3.21": "A proof about an abstract algorithm differs from an account of its implementation or execution under particular resource constraints.",
+    "6.1.0": "Discussion Questions · fifteen requested, plus fifteen further questions retained from the original response"
+  },
+  "countChecks": [
+    {
+      "name": "quiz-1-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "quiz-1-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol:nth-of-type(2)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "quiz-2-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "quiz-2-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol:nth-of-type(2)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "quiz-3-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"3\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "quiz-3-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"3\"] ol:nth-of-type(2)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "discussion-1",
+      "selector": "#prompt-6 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        30
+      ]
+    },
+    {
+      "name": "discussion-2",
+      "selector": "#prompt-6 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "discussion-3",
+      "selector": "#prompt-6 .original-response[data-source-column=\"3\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "preambleHeadingIndexes": [
+    1
+  ],
+  "trailingResponseSiblingRanges": {
+    "2": [
+      {
+        "start": 2,
+        "endExclusive": 6,
+        "sha256": "07c8d5492e3ab5747c4e7821bbc863a4f6ca690d2af369a0e5f2b9c2c223baea"
+      }
+    ]
+  },
+  "sectionModelLabels": {
+    "3": [
+      "ChatGPT",
+      "Gemini",
+      "Copilot",
+      "ChatGPT · table follow-up"
+    ]
+  },
+  "tableCellReplacements": {
+    "3.4.table0.1.1": "Causal explanation; grounding and dependence; explanatory unification",
+    "3.4.table0.1.2": "Causes explain events; grounding asks what makes a fact obtain; unification relates diverse claims under a framework.",
+    "3.4.table0.1.3": "Distinguishing temporal causation, derivability, and metaphysical dependence; avoiding unsupported stopping points.",
+    "3.4.table0.2.2": "Explain how a belief arose, why its evidence supports it, or why a process is reliable; these are distinct questions.",
+    "3.4.table0.2.3": "A causal history need not justify a belief; context does not make every satisfying answer epistemically adequate.",
+    "3.4.table0.3.1": "Reasons and principles; consequences; goals and motives; contextual explanation",
+    "3.4.table0.3.2": "Explain why an agent acted, and separately whether the action was justified by relevant moral reasons.",
+    "3.4.table0.3.3": "Motivation differs from justification; audience variation does not entail moral relativism.",
+    "3.4.table0.5.3": "Multiple interacting causes; unsupported adaptation stories; distinguishing function from intention; identifying mechanisms at relevant levels.",
+    "3.4.table0.6.3": "Deducing probability distributions differs from explaining individual outcomes; interpretation and theory unification remain contested."
+  }
+}

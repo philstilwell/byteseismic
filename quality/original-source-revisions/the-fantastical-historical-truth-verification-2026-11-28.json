@@ -1,0 +1,65 @@
+{
+  "pagePath": "/miscellany/the-fantastical-historical-truth/",
+  "sourceSha256": "9585aa8938b2522d4e1287534f7304c8bf126fcf90879cea7139f44116542ad9",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 6,
+  "modelResponses": 6,
+  "blocksRetainedVerbatim": 66,
+  "tableCellsExplicitlyRevised": 21,
+  "blocksExplicitlyRevised": 63,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "accounts": [
+      10
+    ],
+    "discussions": [
+      20
+    ]
+  },
+  "sha256": "7e0a5d2ce469a3887a57287ad5f8a7446adc7e293ca30fd0dd4a79d9ed17661e",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "The Fantastical &amp; Historical Truth",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "account",
+    "comparison",
+    "critique",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 30,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        30
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-fantastical-historical-truth-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 52087,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/the-fantastical-historical-truth-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

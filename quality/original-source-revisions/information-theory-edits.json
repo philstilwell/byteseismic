@@ -1,0 +1,152 @@
+{
+  "pageFile": "miscellany/information-theory/index.html",
+  "wordpressId": 11281,
+  "snapshot": "information-theory-wordpress-11281.html",
+  "sourceUrl": "http://byteseismic.com/2024/06/05/information-theory/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-28",
+  "sourceSha256": "1bb45b0b1bdfbe159b86ff887d4c19ac5e4b947f65f008f86b21cee7d4f729fe",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+  ],
+  "headings": [
+    "Provide an in-depth description of information theory.",
+    "Create a table showing the fields in which information theory is essential, explain its importance to the field, and indicate the degree of future importance to the field.",
+    "Provide a list of promising research projects in information theory. ",
+    "Let’s focus on how information theory is used in exploring social networks. Write a short, informative essay on this.",
+    "Quizzes",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Measuring uncertainty without confusing it with meaning",
+  "intro": "Information theory gives precise limits for representation and communication. Its use in social networks requires extra care: statistical dependence is not causal influence, and uncertainty is not a measure of truth.",
+  "description": "Entropy, compression, channel capacity, research directions, and social networks: information measures quantify uncertainty, not truth or causal influence.",
+  "highlights": [],
+  "replacements": {
+    "1.1.3": "For an event with probability p, its self-information is −log₂(p) bits. An unlikely outcome carries more self-information than a likely one under that model. This measures surprise, not importance, truth, or semantic meaning.",
+    "1.1.4": "A bit is the unit obtained with logarithms to base 2. A fair binary outcome has entropy one bit; an unequal binary choice has less than one bit of entropy even though it can still occupy one storage bit.",
+    "1.1.7": "For a discrete variable X, <strong>H(X) = −Σᵢ p(xᵢ) log₂ p(xᵢ)</strong>, with 0 log₂ 0 treated as 0. Here p(xᵢ) is the probability of outcome xᵢ. This readable formula replaces the original equation image and corrupted notation.",
+    "1.1.9": "Redundancy is structure beyond the information needed to distinguish source outcomes. Compression exploits predictable structure; error-control coding deliberately adds structured redundancy. Literal repetition is only one example.",
+    "1.1.11": "Lossless compression allows exact recovery. Lossy compression permits distortion under a chosen criterion; the lost detail is not necessarily insignificant to every user or application.",
+    "1.1.13": "Channel capacity is the supremum of rates permitting arbitrarily small decoding error under the channel model as block length grows. It is not generally a promise of exactly zero error in a finite transmission.",
+    "1.1.14": "For a band-limited additive white Gaussian noise channel with an average-power constraint, <strong>C = B log₂(1 + S/N)</strong> bits per second. B is bandwidth in hertz, S is signal power, and N is noise power in that bandwidth. This Shannon–Hartley formula is not the capacity formula for every channel.",
+    "1.1.16": "Parity checks and checksums can detect specified classes of error; detection alone does not correct an error. Error-correcting codes add enough structure to recover from errors within their designed limits.",
+    "1.1.18": "Information theory supplies performance limits and coding principles for efficient, reliable transmission. Actual reliability depends on the code, hardware, channel, and operating conditions.",
+    "1.1.22": "Information theory defines leakage and information-theoretic secrecy under explicit assumptions. Many practical cryptographic systems instead rely on computational hardness; neither security nor privacy follows from using entropy alone.",
+    "1.1.30": "For the standard memoryless-channel setting, rates below capacity can achieve arbitrarily small error with suitable sufficiently long codes. Rates above capacity cannot do so. This asymptotic statement does not guarantee a practical code at the boundary.",
+    "1.1.32": "For an independent, identically distributed discrete source, optimal lossless block coding approaches H(X) bits per symbol on average as block length grows. Finite prefix codes generally require some overhead; sources with memory require an entropy-rate formulation.",
+    "1.1.38": "Hamming-family codes are used in some error-correcting memory designs. Their correction guarantees apply to specified error patterns, not every possible failure.",
+    "1.1.40": "The value of the theory lies in precise questions: which source, channel, error criterion, and resource constraint? A result about reliable bits does not automatically establish meaningful communication or secure implementation.",
+    "1.2.4": "<strong>Entropy:</strong> A fair coin has H = 1 bit per toss; a coin always landing heads has H = 0. This comparison uses the same two-outcome alphabet. Calling entropy “high” without specifying the outcomes and their probabilities can mislead.",
+    "1.2.5": "<strong>Learning and uncertainty:</strong> Mutual information measures the average reduction in uncertainty about one variable on observing another. An individual observation can increase uncertainty; the average result is the relevant theorem.",
+    "1.2.10": "<a href=\"https://reach.ieee.org/primary-sources/a-mathematical-theory-of-communication/\">Shannon’s 1948 paper, via IEEE’s primary-source collection</a>.",
+    "1.2.11": "The original Khan Academy link is a historical learning lead; availability of that particular unit has not been confirmed. Use the verified Stanford course resources below as a starting point.",
+    "1.2.12": "<a href=\"https://web.stanford.edu/class/ee276/\">Stanford EE 276: Information Theory</a>. The public page provides course information and learning-resource links; it is not a promise of open enrollment or access to every administrative resource.",
+    "1.3.3": "The source-coding theorem gives a limiting average rate for lossless representation. For independent discrete symbols with entropy H, block codes can approach H bits per symbol; a finite prefix code need not achieve equality. For dependent sequences the relevant quantity is generally an entropy rate.",
+    "1.3.5": "For a discrete memoryless channel, capacity per use is C = maxₚ₍ₓ₎ I(X;Y), subject to any input constraints. Reliable communication means error can be made arbitrarily small with increasing block length. Rates strictly below C are achievable in this sense; a blanket “if and only if below C” incorrectly settles all boundary cases.",
+    "1.3.7": "Mutual information I(X;Y) = H(X) − H(X|Y) quantifies average statistical dependence and is symmetric in X and Y. It does not by itself show which variable causes the other, or whether either causes the other.",
+    "2.1.1": "The ratings below are qualitative editorial expectations, not measured forecasts. Information theory is foundational in communication and coding; in other fields it is one useful framework among several.",
+    "2.2.0": "These selected applications do not establish that every part of each field depends on information theory. Future-importance labels are conditional judgments, not probabilities or guaranteed outcomes.",
+    "2.3.0": "Fields, applications, and qualitative expectations. The future column expresses a reasoned possibility rather than a measured forecast:",
+    "2.3.1": "Information theory travels across disciplines when the modeled variables and assumptions remain explicit. Similar formulas do not make biological function, human meaning, and communication capacity identical.",
+    "3.1.11": "<strong>Objective:</strong> Compare rate, reconstruction distortion, and leakage about a defined sensitive variable. Specify the adversary and side information before claiming privacy.",
+    "3.1.12": "<strong>Possible impact:</strong> A quantified tradeoff between utility and leakage. Ordinary compression is not encryption and does not ensure privacy.",
+    "3.1.17": "<strong>Objective:</strong> Prove secrecy under a stated threat model and resource assumptions, then test implementation leakage. Unconditional security does not mean assumption-free security.",
+    "3.1.18": "<strong>Possible impact:</strong> Stronger guarantees within the model; protection against every attack is not established by a theorem about the channel alone.",
+    "3.1.20": "<strong>Objective:</strong> Compare codes under explicit limits on latency, energy, block length, and error rate for a specified communication task. Generation labels such as 5G or 6G do not define the research question.",
+    "3.1.26": "<strong>Objective:</strong> Estimate predictive dependence between time-stamped user behaviors while testing whether shared interests, common news, or recommendation systems explain the association.",
+    "3.1.27": "<strong>Possible impact:</strong> Better-supported diffusion models. Truth labels require independent verification, and interventions require separate evaluation.",
+    "3.1.31": "These are proposed directions, not a verified ranking of the current research frontier. A tractable project needs a precise question, baseline, dataset or theorem, and criterion for success.",
+    "3.2.0": "Six research directions with example questions, rather than a ranking of currently active projects:",
+    "3.2.4": "<strong>High-dimensional data:</strong> Estimating entropy or mutual information from limited samples becomes difficult as dimension grows. Compare estimators on known distributions and realistic sample sizes; the difficulty concerns estimation, not a failure of the definitions.",
+    "3.2.6": "<strong>Thermodynamics of information:</strong> Study physical costs under explicit device and process assumptions. Logical information entropy and thermodynamic entropy are related in specified models, but they are not interchangeable without units and physical interpretation.",
+    "3.2.7": "Each direction needs a bounded question. For example, compare predictive performance at fixed compression, or test how information estimates change with sample size before interpreting them biologically.",
+    "3.3.40": "These areas differ in maturity and practical reach. Information-theoretic bounds, computational efficiency, and experimental feasibility should be evaluated separately; a possible connection is not yet a solved application.",
+    "4.1.2": "Social-network analysis begins by choosing variables: who shares a link, when, and after which exposure? Information theory quantifies uncertainty and dependence in those variables. It does not interpret the truth of the message or identify influence without additional assumptions.",
+    "4.1.4": "Mutual information can reveal dependence between users’ measured behaviors. Because it is symmetric, it cannot identify the direction of influence. Two people may post alike because both saw the same news or already shared interests, without either influencing the other.",
+    "4.1.5": "Candidate influential users should therefore be evaluated with time ordering, comparison groups, and a causal design where possible. <a href=\"https://arxiv.org/abs/1705.08527\">Ogburn and colleagues’ network-causal work</a> explicitly distinguishes transmission across ties from similarity among connected users.",
+    "4.1.7": "High entropy is not evidence of falsehood. A source covering many verified topics can have high entropy, while a repeated false slogan can have low entropy. Truth assessment requires content evidence and trustworthy labels, not merely a measure of unpredictability.",
+    "4.1.8": "Information measures can be features in a separately validated classifier or diffusion model. Evaluate false positives, changing topics, and missing observations. A successful prediction does not establish the claim’s truth or justify suppressing it.",
+    "4.1.10": "Community detection needs an explicit graph model or objective. Modularity compares observed links with a reference network and is not itself mutual information. Information-based methods can compare partitions or seek efficient descriptions of network movement; their assumptions matter.",
+    "4.1.11": "A dense cluster is not automatically an echo chamber. That interpretation requires evidence about content, exposure to contrary views, and user behavior, in addition to the connection pattern.",
+    "4.1.13": "Entropy-based features may help predict diffusion in a fitted model, but they do not determine virality. Evaluate forecasts on later data and under changed platform conditions, reporting uncertainty and comparison with simple baselines.",
+    "4.1.14": "Forecasting reach can inform communication planning; it cannot ensure that a campaign succeeds or averts a crisis. Prediction, intervention effectiveness, and acceptable use of personal data are separate questions.",
+    "4.1.16": "The practical contribution is a set of measurable variables and testable models. Interpret them alongside content verification, causal reasoning, and privacy protections. Neither a high information score nor a neat graph substitutes for those judgments.",
+    "4.2.2": "Entropy depends on the chosen distribution—for example topics, users, or link destinations. High topic entropy describes variety under that classification, not accuracy, quality, or social value. Community membership needs a separate network model.",
+    "4.2.3": "Mutual information measures statistical dependence between observed variables. It does not establish who influenced whom: shared exposure and selection into friendships can produce the same association.",
+    "4.2.5": "Finite samples, missing activity, changing behavior, and platform selection bias can distort estimates. Predicting later observations and checking alternative explanations are more useful goals than perfect reconstruction.",
+    "4.2.6": "Information measures help compare patterns and build forecasts, provided the variables and uncertainty are explicit. Claims about influence, truth, or welfare need evidence beyond the measure itself.",
+    "4.3.3": "A graph records selected relationships; entropy applies to a probability distribution defined on measured states or events. A static entropy value alone does not measure the direction or speed of information flow.",
+    "4.3.4": "Mutual information measures dependence. Transfer entropy measures how much one process’s past improves prediction of another’s next state, conditional on the latter’s past. This directional predictive quantity is not automatically a causal effect; common drivers and incomplete conditioning can mislead.",
+    "4.3.6": "Information-based methods can help compare network partitions and dependencies. Identifying a bottleneck or robustness property requires a specified flow or failure model; neither follows directly from high or low entropy.",
+    "4.3.7": "Temporal measurements should state the sampling interval and conditioning history. A lead–lag pattern may reflect delayed common input, so time ordering alone does not establish causal transmission.",
+    "4.3.9": "Applications include studying reach and diffusion under a model. Distinguish targeting someone likely to share from showing that targeting them changes the outcome. Misinformation labels must come from independent content assessment.",
+    "4.3.11": "A useful analysis reports its variables, estimator, sample limitations, and alternative explanations. Mathematical precision improves an argument only when the interpretation and data justify the conclusion.",
+    "5.1.5": "<details><summary>Answer:</summary>The bit, defined using base-2 logarithms. A fair binary outcome contains one bit of uncertainty; an unequal binary outcome contains less.</details>",
+    "5.1.7": "<details><summary>Answer:</summary>The limiting rate for arbitrarily reliable communication under a channel model as code length grows, not generally zero error in finite transmissions.</details>",
+    "5.1.9": "<details><summary>Answer:</summary>Communications uses capacity and coding limits; cryptography uses secrecy and leakage measures under explicit assumptions. Actual reliability and security need implementation checks.</details>",
+    "5.1.11": "<details><summary>Answer:</summary>Information measures can help model patterns, but entropy does not identify falsehood. A detection system needs independently verified labels and performance evaluation.</details>",
+    "5.1.13": "<details><summary>Answer:</summary>Predictable or deliberately added structure. Error-control codes use redundancy to detect or correct specified errors; repetition is only one form.</details>",
+    "5.1.17": "<details><summary>Answer:</summary>It measures statistical dependence between defined user variables. Shared exposure can produce dependence without direct influence.</details>",
+    "5.2.6": "4: What does mutual information measure about average uncertainty?",
+    "5.2.7": "The average reduction in uncertainty about one variable on observing another; an individual observation need not reduce it.",
+    "5.2.12": "7: Why does entropy alone not establish communities or echo chambers?",
+    "5.2.13": "It describes a chosen distribution; communities need a network model, and echo chambers additionally need evidence about content and exposure.",
+    "5.2.16": "9: Which research area studies the physical costs of information processing?",
+    "5.3.10": "#6: How do mutual information and transfer entropy differ, and what do neither automatically establish?",
+    "5.3.11": "<details><summary>Answer:</summary>Mutual information is symmetric dependence; transfer entropy is directional predictive dependence conditional on history. Neither alone establishes causation.</details>",
+    "5.3.12": "#7: Why is a static entropy value insufficient to describe information flow?",
+    "5.3.13": "<details><summary>Answer:</summary>It measures uncertainty in a distribution, without specifying the direction, time course, or mechanism of transmission.</details>",
+    "6.2.0": "What extra assumptions would connect Shannon information to meaning or importance, and how could those assumptions be tested?",
+    "6.2.10": "How can information measures contribute to evaluating recommendation systems, and why can they not by themselves ensure fairness or responsible communication?"
+  },
+  "countChecks": [
+    {
+      "name": "field tables",
+      "selector": "#prompt-2 table tbody",
+      "child": "tr",
+      "expected": [
+        12,
+        5,
+        7
+      ]
+    },
+    {
+      "name": "quiz prompts",
+      "selector": "#prompt-5 .original-response > div",
+      "child": "p",
+      "expected": [
+        20,
+        10,
+        20
+      ]
+    },
+    {
+      "name": "discussions",
+      "selector": "#prompt-6 ol",
+      "child": "li",
+      "expected": [
+        15,
+        15,
+        15
+      ]
+    }
+  ],
+  "siblingColumnHeadingIndexes": [
+    1
+  ],
+  "embeddedResponseHeadings": {
+    "2.2": [
+      "Information Theory’s Impact Across Fields"
+    ]
+  },
+  "tableCellReplacements": {
+    "2.1.table0.3.1": "Defines secrecy and leakage under explicit assumptions; practical security also depends on algorithms, keys, and implementation.",
+    "2.1.table0.8.1": "Helps analyze sequence variability and statistical dependencies in biological data; this is not a general solution to protein folding.",
+    "2.2.table0.1.1": "Compression and error-control coding use information limits. Cryptographic leakage is measurable under a model, but entropy alone does not prove security.",
+    "2.2.table0.3.1": "Entropy and mutual information describe distributions and dependencies. Information-based model selection can help control complexity, but does not automatically prevent overfitting.",
+    "2.3.table0.3.1": "Studies uncertainty, leakage, and secrecy under specified assumptions. Computational security and information-theoretic security are different guarantees."
+  }
+}

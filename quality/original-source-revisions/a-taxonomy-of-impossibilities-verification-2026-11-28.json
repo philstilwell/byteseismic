@@ -1,0 +1,76 @@
+{
+  "pagePath": "/metaphysics/a-taxonomy-of-impossibilities/",
+  "sourceSha256": "fe2bd6e3667c990c1b4d14cf8310c677d036a9dc07b8956777bc23cce863dd4e",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 158,
+  "tableCellsExplicitlyRevised": 34,
+  "blocksExplicitlyRevised": 83,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "three ten-question quizzes and keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "three fifteen-question discussions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "a8264f8a3d4dc62f9b99850dc3566c574930322cc63b8290c44b1bc7ba9492da",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "A Taxonomy of Impossibilities",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "table cell",
+    "quiz answer",
+    "discussion",
+    "curator list"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 540,
+    "ranges": [
+      [
+        1,
+        100
+      ],
+      [
+        101,
+        235
+      ],
+      [
+        236,
+        390
+      ],
+      [
+        391,
+        540
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/a-taxonomy-of-impossibilities-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 39641,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/a-taxonomy-of-impossibilities-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

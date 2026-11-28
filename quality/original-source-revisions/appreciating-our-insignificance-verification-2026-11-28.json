@@ -1,0 +1,76 @@
+{
+  "pagePath": "/philosophical-inquiry/appreciating-our-insignificance/",
+  "sourceSha256": "f64c57c80cfbdfdc9b03d790fb8343fb7d72b0f30281574ad3b16ce3ef35bf7c",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 161,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 70,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "real accounts list": [
+      3,
+      3
+    ],
+    "quizzes and answers": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "9c5ed8fbbdc3b5c751340a1a06af8eb8f0e32b88532230a0fe34faaf471e0915",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Appreciating our Insignificance ",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "account",
+    "dialogue",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 30,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        30
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/appreciating-our-insignificance-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 35900,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/appreciating-our-insignificance-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

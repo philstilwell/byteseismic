@@ -1,0 +1,65 @@
+{
+  "pagePath": "/metaphysics/matthew-pirkowski-on-emergence/",
+  "sourceSha256": "dcc1f09913e6957f033b0c295f84d00f4378afd176c0fabdb71d89558a7af002",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 6,
+  "modelResponses": 6,
+  "blocksRetainedVerbatim": 114,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 70,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "terms": [
+      13
+    ],
+    "quiz": [
+      10,
+      10
+    ],
+    "discussion": [
+      15
+    ]
+  },
+  "sha256": "1c32afdf85a6c39ad4d078589688d84257f59b3b8cac61b976b8a03dae6c26c1",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Matthew Pirkowski on Emergence",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "causal chain",
+    "quiz answer",
+    "discussion",
+    "definition"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 18,
+    "ranges": [
+      [
+        1,
+        8
+      ],
+      [
+        9,
+        18
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/matthew-pirkowski-on-emergence-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 34425,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/matthew-pirkowski-on-emergence-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

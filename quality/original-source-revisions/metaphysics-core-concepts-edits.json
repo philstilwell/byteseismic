@@ -1,0 +1,164 @@
+{
+  "pageFile": "metaphysics/metaphysics-core-concepts/index.html",
+  "wordpressId": 3913,
+  "snapshot": "metaphysics-core-concepts-wordpress-3913.html",
+  "sourceUrl": "http://byteseismic.com/2024/03/19/metaphysics-core-concepts/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-28",
+  "sourceSha256": "a5e5b0c72127948e8e44617c8d13fe41a76d12dcbb79df4d5147d0c9b5c72a00",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "headings": [
+    "List and define 30 key terms in metaphysics.",
+    "List and provide explanations of 15 key concepts in metaphysics.",
+    "Provide a timeline of the development of metaphysics. Include both the relevant thinkers and the concepts introduced.",
+    "List and describe new areas of interest in metaphysics.",
+    "Create a 10-item quiz on the discussion above.   ",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Metaphysical vocabulary and its disputed boundaries",
+  "intro": "Two thirty-term glossaries lead into two fifteen-concept explanations, historical timelines, and contemporary research questions. Definitions distinguish a topic from one contested answer to it.",
+  "description": "Metaphysical terms, key concepts, historical timelines, and contemporary questions about identity, possibility, causation, mind, and reality.",
+  "highlights": [],
+  "replacements": {
+    "1.1.3": "<strong>Substance:</strong> In many traditions, an entity that bears properties and has a kind of independence from other entities. The relevant independence varies by theory; it need not mean having no causes or dependencies whatsoever.",
+    "1.1.6": "<strong>Existence:</strong> Being, or there being something of a given kind. Existence does not require being alive, physically concrete, or independent of minds.",
+    "1.1.7": "<strong>Dualism:</strong> A view recognizing two fundamentally different kinds in a specified domain. Mind-body substance dualism distinguishes mental and physical substances; property dualism distinguishes kinds of properties. Neither requires the two to be morally opposed.",
+    "1.1.10": "<strong>Aristotelianism:</strong> Traditions drawing on Aristotle, including substance, form and matter, actuality and potentiality, and several kinds of explanation. It is broader than empirical classification.",
+    "1.1.12": "<strong>Determinism:</strong> Given the laws and a complete state of the world at a time, only one subsequent course is possible. This differs from merely saying that every event has some cause.",
+    "1.1.13": "<strong>Free will:</strong> The kind of control over action relevant to acting freely and, in many accounts, responsibility. Whether it requires alternatives under identical prior conditions is disputed; compatibilists defend freedom compatible with determinism.",
+    "1.1.14": "<strong>Necessity:</strong> Truth or occurrence in all relevant possibilities. Logical, metaphysical, and physical necessity use different constraints; a moral obligation is not automatically a claim that an action must occur.",
+    "1.1.18": "<strong>Space:</strong> The structure of spatial positions, distances, and relations. Its geometry, extent, and status are subjects of inquiry; a definition should not simply assume it is infinite Euclidean space.",
+    "1.1.19": "<strong>Possible worlds:</strong> Ways reality could be, used to analyze possibility and necessity. The actual world is included among possible worlds; theories disagree about whether other worlds are concrete, abstract, or representational.",
+    "1.1.21": "<strong>Teleology:</strong> Explanation in terms of an end, goal, or function. Such explanation can complement causal mechanisms, rather than exclude causes; biological function does not automatically imply conscious purpose.",
+    "1.1.24": "<strong>Rationalism:</strong> Views giving reason, intellectual insight, or innate structures a significant role in knowledge. Rationalists need not deny that experience provides knowledge.",
+    "1.1.25": "<strong>Materialism:</strong> Views making material reality fundamental. Contemporary physicalism is broader than a picture of solid matter and includes the entities and structures recognized by physical theory.",
+    "1.1.26": "<strong>Idealism:</strong> A family of views assigning fundamental status to mind, experience, or ideal structures. Merely accepting something immaterial, such as an abstract number, does not make a theory idealist.",
+    "1.1.27": "<strong>Panpsychism:</strong> Views on which mentality or experience is fundamental and widespread in nature. They do not automatically attribute human-like thought or a unified conscious mind to every composite object.",
+    "1.2.1": "Metaphysics studies the fundamental character and organization of reality. It intersects with questions about knowledge, but those questions belong primarily to epistemology. The following thirty terms include competing positions rather than settled answers.",
+    "1.2.3": "<strong>Substance:</strong> An entity with the kind of independence specified by a theory, often a bearer of properties. A table’s need for materials and physical support does not by itself settle whether it counts as a substance.",
+    "1.2.5": "<strong>Essential properties:</strong> Properties an entity could not lack while remaining that very entity. Which properties qualify is contested; rationality as a human essence is a traditional proposal, not an uncontested definition of every human individual.",
+    "1.2.10": "<strong>Qualities:</strong> Often nonrelational characteristics such as color or shape. Philosophers disagree about how perceptible qualities relate to dispositions, observers, and physical properties.",
+    "1.2.12": "<strong>Identity:</strong> Numerical sameness: being one and the same entity. Criteria for persistence or identifying a person concern when identity holds, not a different basic relation for each domain.",
+    "1.2.13": "<strong>Possible worlds:</strong> Ways reality could be, including the actual world. Their use does not require believing that every possibility is a concrete parallel universe.",
+    "1.2.16": "<strong>Laws of nature:</strong> Principles or generalizations with a lawlike role in nature. Whether they govern events, express powers, or belong to the best systematic description is debated; regularity alone does not distinguish laws from coincidences.",
+    "1.2.21": "<strong>Realism:</strong> A position about a specified domain, usually affirming its entities or facts and some relevant independence from our representations. Realism about the external world, universals, and morality are different commitments.",
+    "1.2.22": "<strong>Anti-realism:</strong> A family of challenges to realism in a specified domain. A view may deny the entities, make the facts depend on minds or practices, or dispute a realist account of truth; these options should not be conflated.",
+    "1.2.25": "<strong>Truth:</strong> What a true statement or proposition has. Correspondence with reality is one account of truth, alongside other theories; it should not be built into a neutral definition as the only option.",
+    "1.2.27": "<strong>Free will:</strong> Control sufficient for free agency under a particular account. Whether such control can exist in a deterministic world is disputed; <a href=\"https://plato.stanford.edu/entries/compatibilism/\">compatibilism</a> affirms that it can.",
+    "1.2.28": "<strong>Determinism:</strong> Laws and a complete prior state fix the later course of events. Whether this excludes free will is a further philosophical question, not part of the definition.",
+    "1.2.29": "<strong>Nihilism:</strong> A family of denials whose subject must be specified. Metaphysical nihilism commonly concerns the possibility of no concrete objects; mereological nihilism denies composite objects. Neither simply says that nothing actually exists.",
+    "1.2.30": "<strong>Supervenience:</strong> No difference in one set of properties without a difference in a specified base. If mental properties supervene on physical properties, physically identical cases cannot differ mentally within the relevant range. This alone does not specify causation, reduction, or explanation.",
+    "2.1.2": "<strong>Substance:</strong> A bearer of properties or relatively independent entity, depending on the theory. Substance is not simply essence: a horse is a candidate substance, while its essence concerns what it is to be that kind of thing.",
+    "2.1.14": "<strong>Realism and anti-realism:</strong> These debates must specify the domain and the kind of independence at issue. A theory of mind-dependent money need not deny physical reality, and disagreement about universals need not amount to skepticism about tables.",
+    "2.2.1": "<strong>Substance:</strong> What a theory treats as a primary bearer of properties or a relatively independent entity. Independence is not usually absolute causal self-sufficiency; minds count as substances only on some theories.",
+    "2.2.3": "<strong>Possible worlds:</strong> Ways reality could be, with the actual world included. A sentence is possible if true in at least one relevant possible world, and necessary if true in all. These formal uses leave the worlds’ ontological status open.",
+    "2.2.4": "<strong>Modality:</strong> Possibility, necessity, impossibility, and contingency. Contingent does not mean merely false: a contingent truth could have been false, and a contingent falsehood could have been true.",
+    "2.2.6": "<strong>Laws of nature:</strong> Lawlike principles differ from accidental regularities. For example, every coin currently in a particular pocket might be copper without a natural law requiring it. Whether laws themselves could have differed is disputed, so “could have been false” is not a sufficient test of accidentality.",
+    "2.2.9": "<strong>Identity:</strong> Being the same entity. Bodily continuity and psychological continuity are proposed criteria for personal persistence; they should not be presented as rival definitions of identity itself.",
+    "2.2.10": "<strong>Free will:</strong> The capacity for free agency, understood differently across theories. Compatibilists focus on forms of control compatible with determinism; incompatibilists deny that both can hold. Randomness alone does not establish freedom.",
+    "2.2.12": "<strong>Realism:</strong> A position about the existence and relevant independence of a domain’s entities or facts. Anti-realism has several forms, so rejecting universals does not entail rejecting a mind-independent physical world.",
+    "3.1.0": "This is a selective timeline of the mainly European tradition represented in the original conversation. Dates below are lifespans, not dates when every concept was introduced. Indian, Chinese, Islamic, Jewish, and other traditions also developed substantial metaphysical arguments; this selection is not a global history.",
+    "3.1.2": "<strong>Early Greek thinkers, sixth–fifth centuries BCE:</strong> Thales and Anaximander investigated underlying principles; Heraclitus explored change and order, while Parmenides challenged accounts of coming-to-be. Their views should not be compressed into one common doctrine.",
+    "3.1.5": "Late antiquity and medieval reception",
+    "3.1.6": "<strong>Augustine (354–430):</strong> A late-antique thinker whose engagement with Platonism shaped Christian accounts of creation, time, and the soul, and influenced medieval philosophy.",
+    "3.1.9": "<strong>Descartes (1596–1650):</strong> Developed an influential distinction between thinking and extended created substances. He did not invent every form of dualism, and God has a distinct status in his account of substance.",
+    "3.1.11": "<strong>Leibniz (1646–1716):</strong> Developed an account of simple, nonextended substances called monads, characterized by perception and appetition. They are not tiny physical particles or ordinary units of mechanical force.",
+    "3.1.17": "<strong>Wittgenstein (1889–1951):</strong> His early work examined logic and representation; his later work investigated language use and how philosophical puzzles can arise when language is detached from its ordinary roles.",
+    "3.2.1": "Early Greek thought, sixth–fifth centuries BCE:",
+    "3.2.5": "<strong>Heraclitus:</strong> Explored change together with order and unity. The familiar river formulation is a traditional paraphrase and should not be treated here as a securely transcribed direct quotation.",
+    "3.2.6": "<strong>Parmenides:</strong> Argued for demanding constraints on what can be and be thought, challenging change and plurality. “All is One” is an oversimplifying slogan, not a sufficient account of his argument.",
+    "3.2.13": "Late antiquity and medieval philosophy:",
+    "3.2.16": "<strong>Augustine:</strong> A late-antique source for medieval Christian thought, drawing on Platonism in discussing God, creation, the soul, and time.",
+    "3.2.23": "<strong>Leibniz:</strong> Proposed simple nonextended monads and pre-established harmony. Their lack of ordinary causal interaction does not mean absolute independence from God in his system.",
+    "3.2.24": "<strong>Locke:</strong> Developed an influential empiricist account of ideas and investigated substance and personal identity. Experience-based approaches long predate him.",
+    "3.2.26": "<strong>Hume:</strong> Examined the basis of causal inference and belief in enduring objects and selves. His skepticism about justification should not be compressed into a simple denial that an objective world exists.",
+    "3.2.27": "Late eighteenth and nineteenth centuries:",
+    "3.2.30": "<strong>Kant:</strong> His major critical works appeared in the late eighteenth century. He distinguished objects as experienced under our cognitive conditions from things considered independently of those conditions; noumena and things-in-themselves require more careful treatment than simple synonymy.",
+    "3.2.31": "<strong>Hegel:</strong> Developed absolute idealism through an account of the systematic relations among thought, nature, and spirit. It should not be reduced to the claim that everything is an idea inside one enormous personal mind.",
+    "3.2.37": "<strong>Quine:</strong> Connected philosophical inquiry with science and emphasized ontological commitment. This is not the claim that only scientific statements are meaningful.",
+    "3.2.40": "This selective European timeline leaves out major traditions and many debates. Its broad periods locate influences; they do not establish sole inventors of concepts or an inevitable progression toward one metaphysical system.",
+    "4.1.0": "The following are contemporary research directions, many with ancient roots. New scientific and technological contexts have sharpened their questions; listing them here does not imply that the underlying problems were recently invented.",
+    "4.2.0": "Here are eight active research directions or intersections with metaphysics. Several are renewed approaches to long-standing questions rather than wholly new fields:",
+    "4.2.3": "<strong>Metaphysics of time:</strong> Time has been central since antiquity, including in Aristotle and Augustine. Relativity and contemporary debates sharpen questions about temporal passage, simultaneity, and which times exist; the topic itself is not new.",
+    "4.2.8": "<strong>Metaethics and moral realism:</strong> Investigates moral truth, reasons, and the status of moral facts. Alternatives to robust realism include constructivism, expressivism, and error theory as well as relativism; “objective or relative” is not an exhaustive choice.",
+    "5.2.4": "Which area of metaphysics explores the philosophical underpinnings of scientific inquiry?",
+    "5.2.9": "Moral realism often affirms objective or __________ moral facts; relativism is only one alternative among several.",
+    "5.2.10": "Which thinker developed an account of monads as simple, nonextended substances?",
+    "5.2.11": "Why is it misleading to describe every area in the preceding list as entirely new?",
+    "5.2.16": "What is the ontological status of a simulated world, and how does it relate to the physical system running it?",
+    "5.2.22": "Many questions have long histories; contemporary work changes their methods, formulations, or scientific context.",
+    "6.1.9": "How does recognizing an ecosystem as a real entity differ from assigning it intrinsic value or moral standing? What further arguments connect the two?"
+  },
+  "countChecks": [
+    {
+      "name": "list-1-1",
+      "selector": "#prompt-1 .original-response[data-source-column=\"1\"] > ol",
+      "child": "li",
+      "expected": [
+        30
+      ]
+    },
+    {
+      "name": "list-1-2",
+      "selector": "#prompt-1 .original-response[data-source-column=\"2\"] > ol",
+      "child": "li",
+      "expected": [
+        30
+      ]
+    },
+    {
+      "name": "list-2-1",
+      "selector": "#prompt-2 .original-response[data-source-column=\"1\"] > ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "list-2-2",
+      "selector": "#prompt-2 .original-response[data-source-column=\"2\"] > ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "list-6-1",
+      "selector": "#prompt-6 .original-response[data-source-column=\"1\"] > ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "list-6-2",
+      "selector": "#prompt-6 .original-response[data-source-column=\"2\"] > ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "quiz-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "quiz-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    }
+  ]
+}

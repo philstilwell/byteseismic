@@ -1,0 +1,74 @@
+{
+  "pagePath": "/miscellany/information-theory/",
+  "sourceSha256": "1bb45b0b1bdfbe159b86ff887d4c19ac5e4b947f65f008f86b21cee7d4f729fe",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 223,
+  "tableCellsExplicitlyRevised": 5,
+  "blocksExplicitlyRevised": 76,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "field tables": [
+      12,
+      5,
+      7
+    ],
+    "quiz prompts": [
+      20,
+      10,
+      20
+    ],
+    "discussions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "e6e664b2050ade64e9fba3eba4b7d5f5530c39cd917fc1281944732776cb21a0",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Information Theory",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "formula",
+    "table",
+    "answer",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 39,
+    "ranges": [
+      [
+        1,
+        13
+      ],
+      [
+        14,
+        26
+      ],
+      [
+        27,
+        39
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/information-theory-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 39187,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/information-theory-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

@@ -1,0 +1,73 @@
+{
+  "pagePath": "/metaphysics/ontological-domains/",
+  "sourceSha256": "a6300f2feb53cd7f3127930859facdb25d4194c0c5d8c030823a36be6fd584d2",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 164,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 59,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-1": [
+      10,
+      10
+    ],
+    "quiz-2": [
+      10,
+      10
+    ],
+    "discussion-1": [
+      15
+    ],
+    "discussion-2": [
+      15
+    ]
+  },
+  "sha256": "7c6909db2025d15b2a71fb42592ce5f5bdd93135a90f1613ac88b2ca51c9d5e9",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Ontological Domains",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "definition",
+    "quiz answer",
+    "discussion",
+    "dependency"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 25,
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        20
+      ],
+      [
+        21,
+        25
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/ontological-domains-full-reading-2026-11-28.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "characters": 36620,
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/ontological-domains-current-before-2026-11-28.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-28T12:01:04.315918-05:00",
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-11-28.json"
+}

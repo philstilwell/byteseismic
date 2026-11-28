@@ -1,0 +1,192 @@
+{
+  "pageFile": "metaphysics/energy-psychic-phenomena/index.html",
+  "wordpressId": 9944,
+  "snapshot": "energy-psychic-phenomena-wordpress-9944.html",
+  "sourceUrl": "http://byteseismic.com/2024/05/24/energy-psychic-phenomena/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-28",
+  "sourceSha256": "ea2924f03811fadd5f57182e75a6e6a2cd89cb564bf121d4383d1c2fdc1ff013",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+  ],
+  "headings": [
+    "While brain cells require metabolic energy to function, there is another notion of energy that allegedly connects minds to deities, other minds, or truth. Comment on the evidence for this “psychic” energy. ",
+    "What are causes for the proliferation of the unsubstantiated notion that there is a psychic energy humans can access?",
+    "What would be a rigorous way to test whether merely visualizing success leads to success?",
+    "Discuss the ontological implications of positing a realm in which psychic energy operates.",
+    "Create a 10-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Energy, evidence, and psychic claims",
+  "intro": "The conversation distinguishes biological energy from proposed psychic forces, examines why such beliefs spread, designs a visualization experiment, and asks what a genuinely new causal realm would imply.",
+  "description": "Psychic energy claims, scientific evidence, visualization experiments, and the difference between an unexplained experience and a new force.",
+  "highlights": [],
+  "replacements": {
+    "1.1.3": "Prana, qi (chi), and mana are sometimes compared with modern psychic-energy claims, but they belong to different traditions and do not name one agreed physical quantity. Cultural comparison should not erase their different religious, philosophical, and social meanings.",
+    "1.1.5": "Jung used psychic energy in his psychological theory of libido. A model of mental motivation is not, by itself, a claim to have measured an energy field connecting minds or deities.",
+    "1.1.7": "A reproducible psychic energy field has not been established. Positive reports and disputed statistical findings exist, so “no evidence whatsoever” is too sweeping; the crucial question is whether reliable results discriminate a new force from chance, selective reporting, and ordinary information channels. For a specific energy claim, the <a href=\"https://www.nccih.nih.gov/health/reiki\">National Center for Complementary and Integrative Health</a> reports no scientific evidence for the field proposed in Reiki.",
+    "1.1.9": "Expectation, attention, suggestion, and changes in symptom reporting can contribute to some experiences attributed to psychic energy. These possibilities require investigation; “placebo” is not a diagnosis of every unusual experience, and a perceived benefit does not establish telepathy or a new energy field.",
+    "1.1.11": "Neuroscience relates many mental functions to neural activity and metabolic processes. That substantial explanatory success does not mean consciousness is completely understood. Conversely, an unresolved problem about consciousness is not positive evidence for psychic energy.",
+    "1.1.15": "Skeptical investigations consider chance, sensory leakage, selective memory, methodological error, and sometimes deception. These are competing explanations to test, not grounds for accusing every claimant of fraud.",
+    "1.1.21": "Psychic energy remains an unestablished explanation. A convincing case would specify what is transmitted, predict measurable outcomes, exclude ordinary channels, and survive independent replication. Cultural meaning and vivid experiences can be real without validating the proposed mechanism; unanswered neuroscience questions do not supply that missing validation.",
+    "1.2.0": "There is no established, independently reproducible demonstration of the psychic energy described in the prompt. Distinguish a claimed anomaly from evidence identifying its cause:",
+    "1.2.2": "<strong>Government research:</strong> The <a href=\"https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/\">CIA describes its remote-viewing program</a> as insufficiently reliable for intelligence use and says it did not restore it after the 1995 evaluation. That operational judgment should not be inflated into either proof of a psychic force or a disproof of every paranormal hypothesis.",
+    "1.2.8": "Psychic energy is not an established scientific explanation. Specify the claim, test it against alternatives, and distinguish uncertainty from support. Failure to rule out every imaginable possibility is not a reason to assign them equal credibility.",
+    "1.3.2": "<strong>Parapsychology studies.</strong> Researchers have reported statistical anomalies in tests of extrasensory perception, telepathy, and psychokinesis. Their interpretation and reproducibility are disputed. Even a robust anomaly would not alone identify an energy field: researchers would still need to exclude information leakage, analysis choices, and other explanations and establish the proposed mechanism.",
+    "1.3.3": "<strong>Subjective experiences.</strong> Feelings of connection and intuition do not measure an external force. Attention, expectation, memory, and ordinary perception are relevant alternatives. Their plausibility is a reason for controlled comparison, not a license to declare every report explained in advance.",
+    "2.1.3": "Ideas such as prana, qi, and mana have distinct histories and meanings. Familiar traditions may make a new psychic-energy claim feel credible, but resemblance in vocabulary is not evidence that the claims describe the same mechanism.",
+    "2.1.20": "Selling readings, courses, or energy-related products can create incentives to emphasize successes and omit failures. This incentive warrants scrutiny; it neither establishes fraud in a particular case nor supports the source’s unsourced industry-size figure.",
+    "2.2.5": "<strong>Expectation and confidence:</strong> Belief may change feelings or behavior. That is different from gaining hidden information or influencing a distant event without an ordinary causal pathway.",
+    "2.2.6": "<strong>Scientific limits:</strong> Unanswered questions make alternative hypotheses possible subjects of inquiry; they do not provide evidence favoring psychic energy over other explanations.",
+    "2.2.14": "<strong>Intuition and premonitions:</strong> Some intuitions reflect learned patterns; apparent predictions also require comparison with forgotten misses and chance expectations. A particular unexplained report does not establish a new channel of information.",
+    "2.3.3": "<strong>Expectation and perceived benefits.</strong> Belief, attention, and the context of an encounter can influence subjective experiences. Such effects may help explain some reports, but their contribution must be tested; they do not establish a psychic mechanism or explain every case automatically.",
+    "2.3.9": "Here are twenty examples of claims requiring separate evidential assessment. They are not equally plausible or equally testable, and naming a cultural practice does not invalidate every use or meaning of that practice:",
+    "2.3.13": "Tarot as supernatural prediction, rather than play or reflection",
+    "2.3.17": "Crystal healing through a special energy field",
+    "2.3.21": "Faith healing as a reliably demonstrated supernatural cure",
+    "2.3.29": "Claims of supernatural harm through curses; these should not be used to caricature Vodou or another religion",
+    "2.3.30": "Assess each specific claim: some conflict with extensive observations, some lack reliable support, and some are too vague to test. The existence of cards, rituals, or sincere experiences is separate from the claimed supernatural effect.",
+    "3.1.1": "First distinguish two hypotheses: visualization may improve performance through attention, practice, or motivation; or thoughts may affect an outcome without those pathways. A performance trial can test the first. It cannot establish the second merely by finding an improvement.",
+    "3.1.3": "<strong>Alternative hypothesis:</strong> The specified visualization protocol changes the prespecified outcome relative to the control. Use a two-sided test unless a directional test has been justified and registered in advance; visualization could also impair performance.",
+    "3.1.5": "Randomly assign participants to the interventions, conceal allocation until enrollment, and register the primary outcome, sample size, exclusions, and analysis before results are known. Random assignment reduces systematic bias; it does not guarantee identical groups.",
+    "3.1.7": "<strong>Sampling:</strong> Define the target population and recruitment method. Random sampling helps generalization but is different from random assignment, which supports the treatment comparison. Describe limitations if recruitment uses volunteers.",
+    "3.1.10": "<strong>Control group:</strong> Use a credible neutral imagery exercise matched for time, attention, and expectations. A no-intervention group may be added to estimate the effect of participating in any exercise.",
+    "3.1.11": "<strong>Experimental group:</strong> Use a fixed success-visualization exercise. Do not silently combine imagining the outcome with process rehearsal or action planning; those are distinct interventions requiring separate comparisons.",
+    "3.1.30": "Prespecify adjustment for relevant baseline measurements. Measure subsequent effort and practice, but do not automatically adjust away changes caused by visualization: those may be mechanisms of its total effect. A separate analysis is needed to investigate mediation.",
+    "3.1.32": "Report the effect size and uncertainty interval alongside significance, and compare them with a prespecified practically meaningful difference.",
+    "3.1.34": "Interpret the estimated effect within the tested population and protocol. A nonsignificant result does not prove zero effect; a significant result does not prove a psychic mechanism.",
+    "3.1.40": "This design estimates the total effect of a specified visualization practice under stated conditions. To test a direct psychic claim, use a separately preregistered task with an independently generated hidden target, no ordinary route for participants to affect the result, automatic scoring, secure records, and independent replication. Neither design guarantees a conclusion merely by being randomized.",
+    "3.2.4": "<strong>Randomization:</strong> Assign groups by chance with concealed allocation. This balances pre-existing differences in expectation, not necessarily perfectly in the realized sample; baseline measurements remain useful.",
+    "3.2.6": "<strong>Experimental group:</strong> Specify whether participants imagine the desired outcome or rehearse the actions needed to achieve it. Keep those conditions separate if the question concerns merely imagining success.",
+    "3.2.8": "<strong>4. Blinding:</strong> Participants usually know which mental exercise they perform, so full double blinding is generally infeasible. Give equally credible explanations of both exercises and keep outcome assessors and, where possible, analysts unaware of allocation.",
+    "3.2.10": "<strong>6. Analysis:</strong> Follow the registered comparison, report effect sizes and uncertainty, account for missing observations and multiple outcomes, and analyze participants as randomized. A small p-value measures how unusual the data are under a specified null model; it is not the probability that the finding is due to chance.",
+    "3.2.12": "<strong>Expectations:</strong> Participants may expect one exercise to work better. Measure credibility and expectancy; use a matched comparison rather than assuming participants can be unaware of visualizing.",
+    "3.3.8": "Use a standardized outcome-imagery exercise. If process rehearsal is also studied, assign it a separate group so that “merely visualizing success” is not conflated with practicing a skill mentally.",
+    "3.3.9": "Use a neutral imagery task matched for duration, attention, and credibility; an additional no-exercise group can distinguish general participation effects.",
+    "3.3.16": "Blind assessors and analysts where feasible. Participants cannot normally be blinded to the exercise they perform; acknowledge that limit and measure their expectations.",
+    "3.3.17": "Prespecify baseline adjustments and record practice and motivation. Distinguish baseline confounders from changes caused by the intervention; the latter may explain its effect rather than invalidate it.",
+    "3.3.22": "A well-conducted randomized trial can estimate whether assignment to visualization changes performance. It does not by itself show independence from practice or motivation, since visualization may change those behaviors. A psychic claim requires a different test that blocks ordinary causal and information pathways.",
+    "4.1.3": "<strong>Dualism:</strong> A fundamentally nonphysical causal reality would challenge physicalism. But a new region, field, or “realm” need not be a second substance. “Metaphysical” also does not simply mean nonphysical.",
+    "4.1.4": "<strong>Monism:</strong> A new field might fit an expanded physical theory, while idealist or neutral-monist theories would interpret it differently. Discovery of an anomaly would not choose among these accounts without further argument.",
+    "4.1.6": "A realm with observable effects can be investigated through those effects, even if its proposed cause is called nonphysical. A realm defined as making no observable difference cannot explain experimentally detectable psychic success. Clarify which claim is being made.",
+    "4.1.8": "Reliable telepathy, if demonstrated, would suggest an additional information channel. Its reliability and interpretation would still require observation and reasoning; merely positing a realm establishes no new source of knowledge.",
+    "4.1.18": "A confirmed new causal phenomenon would require some revision of our account of reality, but not necessarily a nonphysical category. First establish the phenomenon; then ask which theory best explains it.",
+    "4.1.20": "A confirmed phenomenon might illuminate some spiritual claims while contradicting others. It would not automatically validate mystical traditions as a whole or show that science and mysticism form a single coherent account.",
+    "4.1.22": "These are conditional implications, not discoveries. The decisive work is to specify a phenomenon, show it reliably, and compare explanations. A new name or realm adds no explanatory power unless it constrains what should happen and why.",
+    "4.2.8": "<strong>Mental causation:</strong> Intentions already affect behavior through familiar bodily pathways. The controversial claim is an additional effect without those pathways; its theory must specify the interaction rather than treat every thought-caused action as paranormal.",
+    "4.2.15": "<strong>Evidence:</strong> No reproducibly established psychic realm has been identified. Reports of unusual experiences and disputed experimental results do not yet identify such a realm as their cause.",
+    "4.3.2": "<strong>Dualism and physicalism.</strong> An irreducibly nonphysical cause would conflict with physicalism, but a newly discovered field need not be nonphysical. A separate domain is not automatically a separate kind of substance.",
+    "4.3.3": "<strong>Ontological categories.</strong> New observations may require new entities, revised laws, or a better account within existing categories. Do not infer a consciousness field merely from unexplained performance.",
+    "4.3.4": "<strong>Physical constraints.</strong> Specify the proposed mechanism before claiming a violation of conservation or causality. Some advertised claims conflict with established constraints; others are too vague to assess. An energy-transfer claim must give an energy budget, while an information claim must specify a channel and exclude ordinary communication.",
+    "5.1.1": "Which three traditional concepts were compared with psychic energy, and why should they not be treated as interchangeable?",
+    "5.1.11": "Prana, qi, and mana; they have distinct cultural meanings and do not identify one measured physical energy.",
+    "5.1.9": "Would confirming one psychic phenomenon automatically reconcile science with mystical traditions?",
+    "5.1.19": "No. Its implications depend on what is established and which particular claims it supports or contradicts.",
+    "5.2.1": "What distinguishes metabolic brain energy from a claimed psychic energy field?",
+    "5.2.12": "Metabolic energy is part of measured biological processes; the proposed psychic field has not been reproducibly established.",
+    "5.2.2": "Why does an unexplained experience not establish psychic energy?",
+    "5.2.13": "Failure to identify a cause does not select one proposed cause over competing explanations.",
+    "5.2.3": "Why is a matched active control useful in a visualization study?",
+    "5.2.14": "It helps distinguish the specific visualization exercise from time, attention, and expectations shared by both groups.",
+    "5.2.4": "Why would improved performance after visualization not demonstrate a psychic force?",
+    "5.2.15": "Visualization might change practice, motivation, or attention through ordinary pathways.",
+    "5.2.7": "What study design can estimate a visualization intervention’s causal effect on performance?",
+    "5.2.9": "Under what additional assumption would a psychic realm imply substance dualism?",
+    "5.2.20": "It must be a fundamentally distinct nonphysical substance, not merely a newly discovered physical domain.",
+    "5.3.0": "Why do disputed positive findings not yet establish a psychic energy field?",
+    "5.3.11": "They must be independently replicated, tested against alternatives, and connected to the proposed mechanism; a statistical anomaly alone is insufficient.",
+    "5.3.1": "What investigative practice could help distinguish reliable effects from selective reports?",
+    "5.3.12": "Preregistered controlled testing with transparent reporting and independent replication.",
+    "5.3.3": "Why should tarot used for reflection be distinguished from tarot claimed to predict events supernaturally?",
+    "5.3.14": "The second makes a specific evidential claim that the first need not make.",
+    "5.3.6": "Would discovery of an unfamiliar causal effect necessarily require a nonphysical category?",
+    "5.3.17": "No; that depends on the best-supported theory of the effect, not its initial unfamiliarity.",
+    "5.3.7": "A fundamentally nonphysical causal realm would conflict with which position?",
+    "6.2.1": "Evidence and reasoning: What observations and inferences would be needed to distinguish psychic information from ordinary communication?",
+    "6.2.2": "Limits of skepticism: How can an investigator remain open to a reproducible anomaly without treating every unsupported explanation as equally credible?",
+    "6.2.4": "Self and identity: Would a new information channel settle whether consciousness survives the body, or would that require separate evidence?",
+    "6.2.7": "Intuition and precognition: How would you distinguish learned pattern recognition, coincidence, selective memory, and a genuinely new information channel?",
+    "6.2.12": "Free will and determinism: Why would a new psychic cause not automatically establish freedom from causal determination?"
+  },
+  "countChecks": [
+    {
+      "name": "5-1-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "5-1-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol:nth-of-type(2)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "5-2-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "5-2-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol:nth-of-type(2)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "5-3-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"3\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "5-3-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"3\"] ol:nth-of-type(2)",
+      "child": "li",
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "6-1-1",
+      "selector": "#prompt-6 .original-response[data-source-column=\"1\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "6-2-1",
+      "selector": "#prompt-6 .original-response[data-source-column=\"2\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "6-3-1",
+      "selector": "#prompt-6 .original-response[data-source-column=\"3\"] ol:nth-of-type(1)",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "curatorPromptNodes": {
+    "2.2.9": "Elaborate on how the limits of science lead to the promotion of notions of psychic energy.",
+    "2.3.8": "Provide a simple list of other similar unsubstantiated notions common in cultures."
+  }
+}

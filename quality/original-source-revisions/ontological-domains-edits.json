@@ -1,0 +1,125 @@
+{
+  "pageFile": "metaphysics/ontological-domains/index.html",
+  "wordpressId": 4030,
+  "snapshot": "ontological-domains-wordpress-4030.html",
+  "sourceUrl": "http://byteseismic.com/2024/03/19/ontological-domains/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-28",
+  "sourceSha256": "a6300f2feb53cd7f3127930859facdb25d4194c0c5d8c030823a36be6fd584d2",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "headings": [
+    "Provide a list of proposed ontological domains.",
+    "Elaborate on any dependencies among these ontological domains.",
+    "How does parsimony allow us to avoid a bloated (and likely false) ontology?",
+    "What questions should we ask before admitting any domain to our ontology?",
+    "Create a 10-item quiz on the discussion above.  ",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Kinds of things, levels of explanation, and proposed realms",
+  "intro": "The conversation compares proposed domains and their dependencies, then asks what evidence and explanatory work justify admitting them. A useful category does not by itself establish a separate realm of existence.",
+  "description": "Proposed ontological domains, their dependencies, and how evidence, explanatory power, and parsimony guide claims about what exists.",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "These proposed domains organize different subjects of inquiry. Some classify established phenomena; others concern disputed entities or interpretations. The order below is a teaching arrangement, not an established hierarchy of fundamental realities.",
+    "1.1.2": "The physical domain includes matter, fields, spacetime, and physical processes. Physical entities need not be tangible or directly visible: scientific evidence often depends on instruments and well-tested inferences. Whether all reality is physical is a further philosophical claim.",
+    "1.1.4": "The biological domain concerns living systems and their processes. Known organisms are physical systems, but biological descriptions identify organization and functions that a list of constituent particles would not adequately explain. This does not establish a separate substance or a position “above” physics.",
+    "1.1.6": "The psychological domain concerns thought, emotion, perception, and experience. Human mental activity depends closely on brain and bodily activity. Whether that dependence establishes identity, reduction, or some other mind-body relation remains disputed.",
+    "1.1.8": "The social or cultural domain includes institutions, languages, shared practices, and relationships. These require agents and interactions, but their analysis also involves rules and histories: an individual belief alone does not create a functioning legal system.",
+    "1.1.12": "Spiritual practices, experiences, and beliefs are subjects of psychological, cultural, and philosophical inquiry. Claims about souls or transcendent beings require additional justification; having a spiritual experience does not by itself establish its proposed supernatural object.",
+    "1.1.14": "Magic can be studied as belief, practice, folklore, or fictional world-building without affirming magical forces. A proposed real power requires evidence of its effects and an account distinguishing it from ordinary causes. A concept’s cultural importance does not establish its referent.",
+    "1.1.20": "Logic and mathematics study inferential relations and abstract structures. Their usefulness throughout inquiry does not settle whether numbers and logical objects exist independently of minds; realist, nominalist, and other accounts differ.",
+    "1.1.21": "These categories overlap. The social existence of money, the physical properties of coins, and numerical descriptions of prices answer different questions. Neither overlap nor a convenient ordering proves that each category names an independent realm.",
+    "1.2.0": "Here is another classification of proposed domains. It is not a neutral proof of a hierarchy: classifications must distinguish objects, practices, descriptions, and disputed ontological claims.",
+    "1.2.1": "1. Material or Physical Domain: Physical entities, processes, and relations. Physicalism treats the physical as fundamental to everything else; listing a physical domain does not by itself establish that thesis.",
+    "1.2.2": "<strong>Objects:</strong> Individuated entities such as chairs, planets, and people. Their being objects does not imply complete independence from environments, constituents, or other entities.",
+    "1.2.3": "<strong>Materials:</strong> Wood, water, and air are examples of materials. “Substance” also has a technical philosophical use concerning primary bearers of properties; that use should not be confused with a material ingredient.",
+    "1.2.12": "3. Mental Domain: Thought, feeling, and experience. Human mental activity is closely dependent on brains and bodies; saying it is wholly implemented by the physical brain already takes a position in the mind-body debate.",
+    "1.2.14": "<strong>Propositions:</strong> Contents that can be true or false, such as what is expressed by “The Earth is approximately spherical.” A proposition is distinguished from the sentence used to express it.",
+    "1.2.15": "<strong>Beliefs:</strong> Attitudes of accepting propositions as true. The attitude and its propositional content are different things.",
+    "1.2.16": "<strong>Knowledge:</strong> A central epistemic status. Justified true belief is a historically influential analysis, but <a href=\"https://plato.stanford.edu/entries/knowledge-analysis/\">Gettier cases</a> challenge its sufficiency by introducing truth reached through epistemic luck.",
+    "1.2.20": "6. Spiritual Domain: A proposed category for souls, transcendent realities, and related experiences. Beliefs and practices demonstrably occur; the existence of their alleged supernatural objects is a separate question. Common concepts include:",
+    "1.2.22": "<strong>Afterlife:</strong> Proposed existence after bodily death. A description of this belief does not establish its truth.",
+    "1.2.24": "7. Magical Domain: A category for alleged extraordinary powers or for elements of stories. Its usefulness in analyzing fiction and folklore does not establish a real domain beyond physical law. Relevant sources of concepts include:",
+    "1.2.28": "Dependencies are disputed and must be specified. Brain dependence is evidence about human minds; social influence on moral judgments is evidence about their formation. Neither observation alone settles the ultimate nature of mind or the truth of moral claims.",
+    "2.1.0": "Dependence can mean causal influence, material realization, social constitution, or reliance in an explanation. These are different relations; a circular pattern of influence is not automatically a circular account of what makes something exist.",
+    "2.1.2": "<strong>Physical and biological:</strong> Known life consists of organized physical and chemical processes. Water and energy are relevant conditions for familiar life, but their availability is not sufficient to produce it. A complete account of life’s origin cannot be inferred from listing those ingredients.",
+    "2.1.4": "<strong>Biological and psychological:</strong> Changes to human brains and bodies can alter perception, memory, emotion, and consciousness. This supports substantial dependence in known human cases. It does not alone prove a particular reduction of all possible mentality to biology.",
+    "2.1.6": "<strong>Psychological and social:</strong> Human institutions require capacities for interaction, learning, and coordination. Shared rules, material records, and historical practices also matter. Institutions shape individual thought in return; the relationship is not simply a one-way construction from isolated minds.",
+    "2.1.10": "<strong>Spiritual and moral beliefs:</strong> Psychological and social processes influence how people acquire these beliefs and organize practices. Their origins do not by themselves establish or refute supernatural referents or objective moral truths. Those are separate evidential and philosophical questions.",
+    "2.1.14": "<strong>Logical and mathematical methods:</strong> These organize reasoning and models across the sciences. Methodological reliance is different from ontological dependence: using equations to describe a river does not establish that the river is made of independently existing mathematical objects.",
+    "2.2.1": "1. Physical dependence: Known organisms and human institutions depend on physical processes. Whether every possible domain ultimately depends on the physical is a stronger metaphysical thesis.",
+    "2.2.3": "<strong>Mental domain:</strong> Human mental processes depend closely on brain and bodily activity. The precise metaphysical interpretation of that dependence remains contested.",
+    "2.2.10": "4. Epistemic access and other domains: Knowledge helps us understand and act within a domain. A mountain need not depend on anyone knowing it exists; dependence of our understanding must not be confused with dependence of the object.",
+    "2.2.12": "<strong>Spiritual beliefs:</strong> Traditions and personal experiences transmit beliefs and interpretations. Calling them knowledge requires assessing their truth and warrant, rather than assuming both from their longevity or sincerity.",
+    "2.2.13": "5. The proposed magical domain: First distinguish a fictional system, an actual cultural practice, and a claim about real extraordinary causes.",
+    "2.2.15": "<strong>Fiction and reality:</strong> A story can stipulate departures from familiar physical laws. This describes the story’s rules, not an independently existing realm. An alleged real effect would require evidence and testing; defining it as magical cannot establish its existence or independence.",
+    "3.1.0": "Parsimony advises avoiding unnecessary commitments when rival explanations otherwise perform comparably. Ontological parsimony concerns postulated entities or kinds; simplicity of equations, assumptions, and adjustable parameters is related but distinct. These measures can pull in different directions: see <a href=\"https://plato.stanford.edu/entries/simplicity/\">Simplicity</a>.",
+    "3.1.4": "<strong>Testability:</strong> Fewer adjustable assumptions can make a theory less able to accommodate any outcome after the fact. But a simple claim can still be untestable, and a complex theory can make precise predictions. Testability must be demonstrated, not inferred from a low entity count.",
+    "3.2.0": "Parsimony favors fewer unnecessary commitments when evidence and explanatory performance are comparable. It is not a rule that whichever inventory contains the fewest categories must be true.",
+    "3.2.2": "<strong>Avoiding ad hoc explanations:</strong> Before proposing a psychic realm to explain an apparent information transfer, investigate ordinary communication, chance, and errors under controlled conditions. Calling it a brainwave effect would merely introduce another unsupported explanation. A robust anomaly would justify further investigation, not automatically a new realm.",
+    "3.2.3": "<strong>Predictive power:</strong> Compare what rival theories predict before seeing the outcome, how precisely they predict it, and how many adjustable assumptions they use. Simplicity alone neither supplies predictions nor guarantees easy testing.",
+    "3.2.9": "If the separate dream world adds no independently supported explanation or distinct predictions, it is an unnecessary commitment in this comparison. This conditional preference does not prove that every conceivable dream-world theory is false.",
+    "4.1.2": "What evidence supports the proposed entities? For empirical claims, ask about reliable observations and competing explanations. For mathematical or other abstract objects, specify the philosophical argument rather than demanding direct sensory detection as the only possible warrant.",
+    "4.1.14": "What does the proposal explain that existing accounts cannot? A narrow but well-supported contribution may justify inclusion; breadth alone is not a requirement or a substitute for accuracy.",
+    "4.1.20": "Which arguments and evidence explain agreement or disagreement among relevant specialists? Consensus can be informative, but neither its presence nor its absence settles the issue by itself.",
+    "4.1.22": "Does the category help communication, education, or practical work? Distinguish usefulness as a classification from evidence that its proposed entities exist independently.",
+    "4.2.9": "<strong>Evidence:</strong> What reliable observations or arguments support the claim? Anecdotes may suggest questions, but require checks for error, selective reporting, and ordinary explanations. Assess evidence quality, not merely whether some testimony exists.",
+    "5.1.1": "What principle discourages unnecessary commitments when explanations otherwise fit the evidence comparably?",
+    "5.1.3": "Which domain includes matter, fields, and physical processes, whether or not directly visible?",
+    "5.1.4": "Which domain supplies the brain and bodily processes on which known human psychology closely depends?",
+    "5.1.8": "Why does fewer assumptions not automatically make an ontology testable?",
+    "5.1.19": "Testability requires observable consequences that could distinguish the proposal from alternatives; a simple claim can lack such consequences.",
+    "5.1.20": "Known organisms consist of organized physical and chemical processes. That does not mean that merely supplying water and energy is sufficient for life.",
+    "5.2.16": "The mental account is preferred if the extra dream world adds no evidential or explanatory advantage. The comparison depends on performance as well as entity count.",
+    "5.2.19": "Reliable observations and arguments appropriate to the claim. Anecdotes require scrutiny and are not interchangeable with independently replicated evidence.",
+    "6.1.11": "How should expert disagreement affect confidence in a proposed domain? When might waiting for consensus prevent a justified discovery?",
+    "6.2.6": "Distinguish moral realism, constructivism, expressivism, and error theory. Why is “independent reality or personal preference” an incomplete classification?",
+    "6.2.7": "What would distinguish evidence for a spiritual experience from evidence for the transcendent reality it is taken to reveal?",
+    "6.2.8": "How does including magic in an ontology of fictional stories differ from affirming actual magical causes? What standards apply in each case?"
+  },
+  "countChecks": [
+    {
+      "name": "quiz-1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "quiz-2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "discussion-1",
+      "selector": "#prompt-6 .original-response[data-source-column=\"1\"] > ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "discussion-2",
+      "selector": "#prompt-6 .original-response[data-source-column=\"2\"] > ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "leadingTextReplacements": {
+    "1.1.19": "Logical or Mathematical Domain",
+    "4.1.19": "What is the state of expert assessment?",
+    "4.1.21": "Are there pragmatic considerations?"
+  }
+}
