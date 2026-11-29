@@ -1,0 +1,67 @@
+{
+  "pagePath": "/philosophy-of-language/the-power-of-analogy/",
+  "sourceSha256": "30a5fe60de2dd47eccc3c76b9cd86666703b27790009078919bfefb43e0e4a33",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 214,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-disclosures": [
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "160fc0498afbd64ed1c7b9a5aadab5363ced4fab31f037cd1860296e1d1bd0a2",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "The Power of Analogy",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "discussion",
+    "quiz-disclosure"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 5,
+    "ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-power-of-analogy-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-power-of-analogy-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/the-power-of-analogy-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T15:06:07.756446+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

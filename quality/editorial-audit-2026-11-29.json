@@ -1,0 +1,1763 @@
+{
+  "date": "2026-11-29",
+  "status": "All twenty assigned pages fully source-read, individually revised, fidelity-verified and isolated-build-verified; publication checked separately by the daily gate.",
+  "pages": [
+    {
+      "title": "Charitable Engagement",
+      "pagePath": "/philosophical-inquiry/charitable-engagement/",
+      "source": "http://byteseismic.com/2024/05/18/charitable-engagement/",
+      "wordpressId": 9303,
+      "decisions": [
+        "Restored all six prompts, opening highlights, curator three-part instruction, eighteen separate model responses, three ten-item quizzes/keys and three fifteen-question lists. Current composite omitted much of this material.",
+        "Distinguished faithful reconstruction from inventing a stronger position, provisional good faith from ignoring contrary evidence, and questions from interrogation; repaired arts-funding example.",
+        "Retained all three fictional dialogues and speaker order; made remote-work ambiguity explicit, removed stray Bold token, and distinguished moral value from an exceptionless prohibition.",
+        "Corrected Cuban messages versus private Turkey assurance; qualified Berlin attribution and Antietam intelligence/authentication. Supplied Pueblo as third positive case in ChatGPT while retaining Antietam as a contrast. Replaced unsupported Gemini Jenkins/Nightrunners examples and Claude failed-disaster case with supported examples; source snapshots preserve originals.",
+        "Repaired dependent quiz history and ambiguous options. Qualified emotional safety and persuasive benefits; retained effective discussion questions, revising question-heavy absolutism and incomplete-understanding strategy."
+      ],
+      "verification": {
+        "pagePath": "/philosophical-inquiry/charitable-engagement/",
+        "sourceSha256": "1630eebb76dcb198d5ec3c9546d383178ab388dca77e828946fb0b5104103904",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 218,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 57,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quizzes-and-keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "f84c9bf7bd7119978449cf32854596a1101734af98db172a010834926d493551",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Charitable Engagement",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "dialogue",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/charitable-engagement-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "characters": 37866,
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/charitable-engagement-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:02:15.588934+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "remainingConcerns": [
+        "Negotiated outcomes do not prove war would otherwise have occurred; explicit limitation retained."
+      ],
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six exact prompts, eighteen separate responses, initial curator scripture quotation, source highlights, all discussion lists and complete three-disclosure religious appendix. Preserve curator challenge to unearned intellectual status while distinguishing equality of dignity/opportunity from equal ability and test criticism from inversion.",
+        "Separated schooling, knowledge, measured cognitive skills and domain accuracy; removed unsupported investment superiority and causal forecasting claims. Cited education meta-analysis, forecasting experiment and later challenge, and literacy/polarization study. Repeated source response retained separately with tailored explanations.",
+        "Made self-education concrete through foundational exercises, feedback, error logs, and selective scrutiny; corrected practice-as-proof and newer-as-truer assumptions.",
+        "Corrected quiz keys and ambiguous historical/theological scope. Original Gemini quiz has nine items: explicitly supplied tenth question/answer. Preserved all three fifteen-question discussion lists, with two premise corrections. Appendix preserved verbatim with explicit translation/interpretive limits and warning that Dhammapada is named without an excerpt."
+      ],
+      "remainingConcerns": [
+        "Original scripture appendix translations and interpretive generalizations are preserved as source material, with explicit caveat; no independent translation authentication claimed.",
+        "No universal truth-proximity correlation claimed. Added quiz completion and appendix note are transparently recorded structural additions."
+      ],
+      "title": "Dangers: Anti-Intellectualism",
+      "pagePath": "/philosophical-inquiry/dangers-anti-intellectualism/",
+      "source": "http://byteseismic.com/2024/05/07/dangers-anti-intellectualism/",
+      "wordpressId": 8210,
+      "verification": {
+        "pagePath": "/philosophical-inquiry/dangers-anti-intellectualism/",
+        "sourceSha256": "6677b662789e17d8783eca123dc844e70b9e9d4b426c70c43b5ac488aa98de92",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 156,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 72,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": false,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [
+          "5.2",
+          "6.3"
+        ],
+        "formatChecks": {
+          "original-quiz-lists": [
+            10,
+            10,
+            9,
+            9,
+            10,
+            10
+          ],
+          "added-tenth-question": [
+            1
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "733bcb3998e82b2903ce3ec665bdef662f413726620204d921f9ce58a477ce50",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Dangers: Anti-Intellectualism",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion",
+          "appendix"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 5,
+          "ranges": [
+            [
+              1,
+              5
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-anti-intellectualism-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-anti-intellectualism-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/dangers-anti-intellectualism-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:06:22.848497+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six exact prompts and twelve ChatGPT/Claude responses, both ten-question quizzes and keys, thirty discussion questions, and original highlights. Removed unrelated current Consciousness framing while retaining its useful rival-ideology reversal test within the relevant original response.",
+        "Qualified conversion frequency and psychological explanations as possibilities; corrected accusation-as-evidence, cognitive-dissonance certainty, and the inference from failed healing to deficient faith. Distinguished consistency from confirmation and unfalsifiability from falsity.",
+        "Distinguished gaslighting patterns from disagreement, using specialist source guidance. Made records, independent support and boundaries concrete; removed promises of unbiased therapists, meditation-based immunity, and consequence-free doubt. Kept critique of coercive theology without blaming those affected.",
+        "Retained all seven Claude persuasion steps in their source paragraph and order, improving readability and requiring observable correction. Preserved autonomy to leave rather than making stronger faith the desired outcome. Corrected swapped quiz answers and reflection-as-conviction advice."
+      ],
+      "remainingConcerns": [
+        "No empirical conversion-frequency estimate is available in the original; the revision explicitly makes no such claim.",
+        "Psychological explanations do not diagnose individual believers or establish hidden motives."
+      ],
+      "title": "Dangers: Gaslighting",
+      "pagePath": "/philosophical-inquiry/dangers-gaslighting/",
+      "source": "http://byteseismic.com/2024/04/20/dangers-gaslighting/",
+      "wordpressId": 6770,
+      "verification": {
+        "pagePath": "/philosophical-inquiry/dangers-gaslighting/",
+        "sourceSha256": "94ca2c7dfffd5d1e17c370213508485e99a6c74f1191861de2b70ae3928e1b37",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 129,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 46,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quizzes-and-keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "0f90578be03bcf3dd4a78eabb7c1cd656952b790055e1abd7532f5491f547737",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Dangers: Gaslighting",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-gaslighting-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-gaslighting-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/dangers-gaslighting-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:09:08.295888+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Native Chrome desktop screenshot confirmed readable heading, complete prompt navigation and intro; accessibility tree confirmed restored responses, quizzes and discussions. No exhaustive visual or mobile verification. Extension debugger unavailable; native fallback succeeded."
+    },
+    {
+      "decisions": [
+        "Restored six exact prompts, eighteen model responses, all six curator examples and their attribution note, and exact audience preface. Preserved original source highlights and thirty quiz questions/answers plus forty-five discussions.",
+        "Distinguished forbidding a contrary conclusion from hoping inquiry strengthens belief, limiting an investigation by time/scope, using working assumptions, or seeking emotional relief. Preserved curator objection to protected conclusions while qualifying unsupported diagnoses of quoted speakers.",
+        "Corrected overbroad labels: false dichotomy requires excluding alternatives; emotional language alone is not an appeal-to-emotion fallacy; theological language is question-begging only when used to establish a disputed theological premise. Technical epistemic closure distinguished from shutting down inquiry.",
+        "Distinguished uncertainty, felt unease, inquiry and practical decision. Confidence can be warranted; equal skepticism and constant foundational doubt are not obligations. Replaced treatment example with weather decision, made reassessment concrete, and retained useful original lists.",
+        "Corrected Claude ninth answer from C to A and made Gemini circularity question conditional. Source quote attributions retained as curator reports without claiming independent episode authentication."
+      ],
+      "remainingConcerns": [
+        "Original reported podcast quotations have no episode identifiers; attribution is preserved as the curator’s report, not independently verified quotations."
+      ],
+      "title": "Dangers: Limits on Doubt",
+      "pagePath": "/philosophical-inquiry/dangers-limits-on-doubt/",
+      "source": "http://byteseismic.com/2024/05/24/dangers-limits-on-doubt/",
+      "wordpressId": 9868,
+      "verification": {
+        "pagePath": "/philosophical-inquiry/dangers-limits-on-doubt/",
+        "sourceSha256": "a11a4434a704b5782e0838e6cddba415461ddce3c80330c8f39e07e338b920ea",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 263,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 50,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quizzes-and-keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "066eb7699bcee1bb4f28095df6e2f1ebd7b3e9528b4058404fc3e21547afc466",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Dangers: Limits on Doubt",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 5,
+          "ranges": [
+            [
+              1,
+              5
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-limits-on-doubt-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-limits-on-doubt-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/dangers-limits-on-doubt-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:14:03.680066+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six original prompts, including the nested Gemini correction, ten response columns, two ten-item quizzes with keys, and thirty discussion questions; removed duplicated generic composite framing.",
+        "Separated psychological appeal, practical participation, and evidential confidence; qualified agency-detection and evolutionary explanations as hypotheses rather than demonstrated diagnoses.",
+        "Retained the mistaken friend analogy as an explicitly identified earlier mistake so the curator’s objection remains intelligible; expanded the concession to domain-specific accuracy, access, incentives, and independent corroboration.",
+        "Preserved the three curator premises while rejecting their asserted necessity for all successful ideologies; distinguished revisable adaptation from retrospective insulation and updated dependent quizzes."
+      ],
+      "remainingConcerns": [
+        "This conceptual discussion supplies no comparative data establishing the prevalence or relative causal importance of the proposed mechanisms. Model-response count tracks ten source columns; the second Gemini column also contains the separate curator correction and reply."
+      ],
+      "title": "Dangers: Removing the Impossible",
+      "pagePath": "/philosophical-inquiry/dangers-removing-the-impossible/",
+      "source": "http://byteseismic.com/2024/04/06/dangers-removing-the-impossible/",
+      "wordpressId": 5412,
+      "verification": {
+        "pagePath": "/philosophical-inquiry/dangers-removing-the-impossible/",
+        "sourceSha256": "ed27a78b3b5bbaee1d036652954764774a7a8746d63417f8ad70d842b49d9c3b",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 125,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 43,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-and-keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "ab18b98c6b2f53857e3f0c33aa54f0ccb0f3842086826518d842879171c2a5d1",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Dangers: Removing the Impossible",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-removing-the-impossible-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/dangers-removing-the-impossible-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/dangers-removing-the-impossible-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:18:42.033324+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored the complete published 2023 exchange verbatim, its six curator follow-ups, dated 2024 Rand explanation, sixteen hypothetical refusal reasons, all twenty thinker examples, complete essay and fifteen discussion questions.",
+        "Separated observed refusal from unverified causal or policy explanations, and historical case evidence from a hypothetical blanket ban.",
+        "Reconstructed Rand’s disputed move from life requirements to moral authority, clarified altruism and missing virtue-list context, checked her primary essay, and corrected Sartre’s responsibility claim with his lecture.",
+        "Distinguished exposition, endorsement, deceptive impersonation and targeted propaganda; replaced claims that AI is inherently neutral or reliably prevents misinformation."
+      ],
+      "remainingConcerns": [
+        "The WordPress account is the available baseline, not an independently authenticated raw chat export; one 2023 answer is summarized rather than quoted in that baseline. The internal cause of the refusal is unknown."
+      ],
+      "title": "AI Censorship Case",
+      "pagePath": "/philosophy-of-ai/ai-censorship-case/",
+      "source": "http://byteseismic.com/2024/10/23/ai-censorship-case/",
+      "wordpressId": 14114,
+      "verification": {
+        "pagePath": "/philosophy-of-ai/ai-censorship-case/",
+        "sourceSha256": "f8d4c44b4ead3213ab256a3c199b7b45c85c0a3fdda6c15c41fd576ff07bfeb7",
+        "originalPrompts": 10,
+        "curatorProsePrompts": 6,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 5,
+        "blocksRetainedVerbatim": 129,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 38,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "speculative-reasons": [
+            16
+          ],
+          "thinker-examples": [
+            20
+          ],
+          "discussion": [
+            15
+          ]
+        },
+        "sha256": "95a46e594a9caf5b4039c7225348e5ebdd7513acc1248034dffe58c0312d9bb1",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "AI Censorship Case",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ai-censorship-case-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ai-censorship-case-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/ai-censorship-case-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:20:49.983005+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored all six prompts, twelve model responses, linked Quiet-STaR preamble, twenty quiz questions and keys, and thirty discussion questions; separated Gemini’s accidentally merged eighth and ninth discussion items.",
+        "Checked Quiet-STaR’s original benchmark figures and narrowed claims from consciousness/general reasoning to measured intermediate-rationale performance; separated readable explanations from faithful process accounts.",
+        "Rejected automatic objectivity, creativity limits and irreconcilable differences inferred from impassivity or implementation; clarified training versus contextual adaptation.",
+        "Anchored Neuralink examples to the dated assistive cursor-control report and marked brain-reading/visual-overlay claims speculative; separated task competence, normative authority, meaningful oversight and appeal.",
+        "Corrected quiz keys that equated BCI with Neuralink and treated lack of emotions as the main limitation of generated reasoning."
+      ],
+      "remainingConcerns": [
+        "Future BCI scenarios remain speculative. The historical prompts and source highlight quotations remain unchanged; revised responses qualify their broad claims. No claim is made about present-day product capabilities."
+      ],
+      "title": "AI Meta-Post &#8211; Inner Monologues",
+      "pagePath": "/philosophy-of-ai/ai-meta-post-inner-monologues/",
+      "source": "http://byteseismic.com/2024/03/25/ai-meta-post-inner-monologues/",
+      "wordpressId": 4383,
+      "verification": {
+        "pagePath": "/philosophy-of-ai/ai-meta-post-inner-monologues/",
+        "sourceSha256": "2731befec2c95d0ef49aee69b6ea7e664a187c09a345c872b9656dd1ed2030b5",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 109,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 67,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": false,
+        "explicitListItemSplits": [
+          "6.2.8"
+        ],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-and-keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "44f1cb31723f85bb6a154956e4da9830f6b1192ba5365c923113a95007d175b7",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "AI Meta-Post &#8211; Inner Monologues",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ai-meta-post-inner-monologues-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ai-meta-post-inner-monologues-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/ai-meta-post-inner-monologues-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:23:29.469051+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored the complete first prompt continuation, seven curator prompts including the nested Gemini follow-up, eighteen response columns, three seven-item quizzes and all forty-five discussion questions.",
+        "Corrected unsupported technical self-reports: attention does not search original training documents, activation functions are not balance filters, and contextual corrections do not establish immediate parameter updates.",
+        "Distinguished narrow exposition from biased intent, relevant correction from reflexive caveats, and legitimate sensitive-topic analysis from harmful application.",
+        "Preserved Gemini’s initial evasive generic response as evidence while refusing to infer hidden policy from it; corrected false equivalence on genocide recognition using USHMM and Tiananmen evidence using the State Department.",
+        "Rewrote dependent quiz questions and answers that previously required memorizing unsupported implementation claims."
+      ],
+      "remainingConcerns": [
+        "The historical model comparisons are curator observations, not controlled performance measurements or present-day product descriptions. Source highlight quotations retain original wording; revised answers explain their limitations."
+      ],
+      "title": "AI Meta-Post &#8211; Overreach",
+      "pagePath": "/philosophy-of-ai/ai-meta-post-overreach/",
+      "source": "http://byteseismic.com/2024/04/30/ai-meta-post-overreach/",
+      "wordpressId": 7585,
+      "verification": {
+        "pagePath": "/philosophy-of-ai/ai-meta-post-overreach/",
+        "sourceSha256": "81500bd35711e91e262bf569888def9787ee618df39500924c0ce28a6514a9c0",
+        "originalPrompts": 7,
+        "curatorProsePrompts": 1,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 148,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 70,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quizzes-and-keys": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "0b6b7d1a6401d8aa7306ed724cf878e0bd8d7893214566c69433e4d81cfae168",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "AI Meta-Post &#8211; Overreach",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ai-meta-post-overreach-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/ai-meta-post-overreach-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/ai-meta-post-overreach-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:25:36.883042+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored all five curator prompts plus the separate Quizzes heading, eighteen response columns correctly attributed to ChatGPT/Gemini/Copilot, thirty working answer disclosures and forty-five discussion questions.",
+        "Corrected reversed bias/variance definitions, U-curve misdescription, interpolation versus harmful overfitting, and raw parameter count versus effective capacity.",
+        "Separated model-wise, sample-wise and epoch-wise comparisons using original research; rejected universal bigger-is-better, huge-data, fine-tuning and local-minima explanations.",
+        "Repaired circle, toolbox, guitar, basketball, puzzle and traffic analogies so they do not confuse training time, capacity, congestion or ordinary skill improvement with double descent.",
+        "Marked brain parallels as hypotheses needing controlled evidence, completed Gemini’s fragmentary ninth quiz answer, and revised nine Copilot disclosure answers plus dependent questions."
+      ],
+      "remainingConcerns": [
+        "No biological double-descent experiment is supplied by the source. Analogies remain pedagogical, not demonstrations of mechanism. Original highlight quotations are retained and qualified by the revised body."
+      ],
+      "title": "The Double Descent Phenomenon",
+      "pagePath": "/philosophy-of-ai/the-double-descent-phenomenon/",
+      "source": "http://byteseismic.com/2024/06/06/the-double-descent-phenomenon/",
+      "wordpressId": 11400,
+      "verification": {
+        "pagePath": "/philosophy-of-ai/the-double-descent-phenomenon/",
+        "sourceSha256": "1215e8377e5f093327cb85cc375c1a1f0808f4bd99043e23c5ca41435d749c62",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 192,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 99,
+        "bareAnswersExplicitlyRevised": 9,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-disclosures": [
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "a664e64a78115bc5fed8677af1c1ae73673f994e10d45438d09f54011886fa27",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "The Double Descent Phenomenon",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "discussion",
+          "quiz-disclosure"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 6,
+          "ranges": [
+            [
+              1,
+              6
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-double-descent-phenomenon-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-double-descent-phenomenon-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/the-double-descent-phenomenon-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:29:45.240991+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six prompts, twelve model responses, twenty quiz questions with keys, and thirty discussion questions; retained nested examples and options.",
+        "Separated word/sense decline, regional and specialist survival, semantic extension, stylistic alternatives and new referents; repaired unsupported telephone/fax, bureau/desk, hound, cleave and ice-worm examples.",
+        "Replaced unmeasured claims about sanction’s decline and sense frequency with a corpus-based test; removed a universal simplification story and age stereotypes.",
+        "Anchored jive history to Calloway’s documented 1944 glossary, distinguished slang repertoire from African American English, and qualified unsupported military diffusion and precise decline chronology.",
+        "Repaired ambiguous generational and ether quiz questions, Gemini’s unsupported multiple-choice premise, and its incorrect final answer key."
+      ],
+      "remainingConcerns": [
+        "No historical frequency series or present-day speech survey was supplied. Claims of degree, prevalence, and causal priority remain explicitly unmeasured; source highlight quotations retain original wording."
+      ],
+      "title": "Abandoned Words",
+      "pagePath": "/philosophy-of-language/abandoned-words/",
+      "source": "http://byteseismic.com/2024/04/15/abandoned-words/",
+      "wordpressId": 6275,
+      "verification": {
+        "pagePath": "/philosophy-of-language/abandoned-words/",
+        "sourceSha256": "2960243c013714bb1034f0bb278ef5b5ccf7c09264f2b93500fde1d304504f35",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 171,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 87,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-and-keys": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "e4a1cebcf61dcb45496d1b7d4fb35ad2878a4e37df4c18ae5240061239703d24",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Abandoned Words",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/abandoned-words-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/abandoned-words-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/abandoned-words-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:32:46.547070+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Preserved all six original prompts, twelve responses, both proposed courses, twenty quiz questions, and thirty discussion questions.",
+        "Replaced five unsourced historical assertions with dated source examples and an explicit NASA counterexample; distinguished documented framing from unproved deliberate interlocutor substitution.",
+        "Separated emotional associations from factual category changes and strict logical equivocation; repaired courtroom role reversal and misleading protest/riot, runaway/missing, disclosure, and climate examples.",
+        "Made responses evidence-based and proportionate without prescribing emotions or pretending to know motives; retained relevant harm rather than hiding it behind neutral wording.",
+        "Turned generic course promises into assessable proposals, corrected the short-course duration from 120 to 150 minutes, and added a rubric and before/after exercise.",
+        "Repaired invalid quiz alternatives and supplied Gemini’s missing answer key as an explicitly labeled editorial addition."
+      ],
+      "remainingConcerns": [
+        "The source request for five proven historical interlocutor substitutions is not fully met by the available evidence; the response explicitly distinguishes documented framing, illustrative contrasts, and a counterexample. No deceptive intent is invented.",
+        "Adding the missing Gemini answer key changes the source list inventory; it is recorded as a response appendix rather than claimed as original."
+      ],
+      "title": "Connotative Equivocation",
+      "pagePath": "/philosophy-of-language/connotative-equivocation/",
+      "source": "http://byteseismic.com/2024/03/25/connotative-equivocation/",
+      "wordpressId": 4482,
+      "verification": {
+        "pagePath": "/philosophy-of-language/connotative-equivocation/",
+        "sourceSha256": "557102672a38b2345a26d7ff8669e45a0fd6b3a7f65deafa54cb7db69b351651",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 135,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 86,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": false,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [
+          "5.2"
+        ],
+        "formatChecks": {
+          "quiz-questions-and-keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "7f71ec1713108442642ec6dd1323e35db3aa0de6663334f9b61035462c812450",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Connotative Equivocation",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/connotative-equivocation-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/connotative-equivocation-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/connotative-equivocation-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:38:13.318404+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six exact original prompts, twelve separate model responses, both source tables with all seventeen data rows, twenty quiz items/keys and thirty discussions. The second table is in a separate sibling source group, explicitly included.",
+        "Replaced one-area/one-function assertions with task-specific network contributions; distinguished arousal from attention, language from speech, memory systems, sensory pathways and movement planning.",
+        "Corrected Broca muscle-control, Wernicke decoder, parietal taste/smell, mandatory reading-to-sound and acquisition/literacy claims; explained lesion/stimulation versus imaging evidence.",
+        "Repaired false disorder equivalences: disorganized speech/dysarthria, naming/alexia, word salad/paraphasia, and apraxia/conduction aphasia; separated shared terms, symptoms, syndromes and anatomy.",
+        "Qualified unknown-function claims, established cerebellar speech contributions, FOXP2 and right-hemisphere metaphor claims; updated dependent quizzes and discussion assumptions."
+      ],
+      "remainingConcerns": [
+        "Selective educational overview, not exhaustive neuroanatomy or a diagnostic tool. Causal mechanisms and boundaries of functional networks remain active research questions. Original highlighted quotations retain historical wording; revised responses correct their overlocalization."
+      ],
+      "title": "Language &amp; the Brain",
+      "pagePath": "/philosophy-of-language/language-the-brain/",
+      "source": "http://byteseismic.com/2024/04/04/language-the-brain/",
+      "wordpressId": 5172,
+      "verification": {
+        "pagePath": "/philosophy-of-language/language-the-brain/",
+        "sourceSha256": "900b560e1102038aee09002752019b8af8d8a3d16bda76389eae97ea7a85530a",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 90,
+        "tableCellsExplicitlyRevised": 62,
+        "blocksExplicitlyRevised": 84,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "tables": [
+            8,
+            11
+          ],
+          "quiz-and-keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "63eaf6a875c9c65339a8f6e7d5818661ca984fb64b4ddb8b8c00834ac08bf1a4",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Language &amp; the Brain",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/language-the-brain-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/language-the-brain-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/language-the-brain-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:49:50.617048+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored all six exact prompts and twelve model responses, including first responses hidden after empty layout columns and the self-assessment prompt separated by a rule. Retained twenty quiz items/keys and two twelve-question discussion lists.",
+        "Distinguished responsive temporary assistance from prerequisite knowledge and curriculum sequencing; retained all original domains/examples while rejecting universal necessity claims.",
+        "Corrected literacy/language conflation, phonemic-awareness/letter-order claim, fixed developmental ladder and sentence-as-final-stage assumptions.",
+        "Replaced unsupported learning-style matching with task, access and performance evidence, linked the Pashler review, and distinguished fading prompts from withdrawing accommodations.",
+        "Added concrete assisted/unaided/new-task and delayed checks, calibrated self-assessment, and avoided diagnosing a learner from frustration or repeated rereading.",
+        "Corrected ChatGPT’s syntax quiz key and Gemini’s ill-posed stage question, learning-style items and corresponding discussion premises."
+      ],
+      "remainingConcerns": [
+        "Illustrative teaching proposals, not a quantitative effectiveness review or an exhaustive account of language acquisition. Source highlighted quotations retain historical wording; revised responses qualify their claims."
+      ],
+      "title": "Linguistic Scaffolding",
+      "pagePath": "/philosophy-of-language/linguistic-scaffolding/",
+      "source": "http://byteseismic.com/2024/03/08/linguistic-scaffolding/",
+      "wordpressId": 2761,
+      "verification": {
+        "pagePath": "/philosophy-of-language/linguistic-scaffolding/",
+        "sourceSha256": "784c1870a0ca4a78c9e6f8f4c4011c5d3e6ee3910122ad0d68107f301dda8192",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 111,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 63,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "answer-keys-and-Gemini-quiz": [
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            12,
+            12
+          ]
+        },
+        "sha256": "ec5b41239f067e82f3559d5ab43fdf97d869da2710147dd52ef7b31be8eb720e",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Linguistic Scaffolding",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/linguistic-scaffolding-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/linguistic-scaffolding-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/linguistic-scaffolding-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:52:38.002056+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six exact prompts, twelve ChatGPT/Gemini responses, twenty quiz questions and answer keys, thirty discussion questions.",
+        "Reworked all first-answer domain examples into concrete glosses with limits; no longer treats a field description as proof of intrinsic simplicity. Marked Gemini emotion/time/hierarchy examples as counterexamples rather than documented linguistic inflation.",
+        "Corrected color/wavelength, temperature/particle-motion and evolution-before-Darwin errors; distinguished useful precision, unexplained terminology and unproved gatekeeping motives.",
+        "Added practical comprehension and transfer checks, analogy limits, multimedia and passive-voice qualifications. Clarified clinical, legal, monetary, AI and cybersecurity terms with primary institutional sources where consequential.",
+        "Fixed blockchain quiz category, ambiguous immune-system alternatives, universal comprehension claim, multiple-valid-answer visual question, invented FLUFFY reference, misleading photosynthesis analogy and unintroduced Form 10-Q item. Retained quiz answer positions."
+      ],
+      "remainingConcerns": [
+        "Illustrative conceptual examples, not a historical study proving that each term caused public misunderstanding. Practical glosses do not replace technical, clinical, or jurisdiction-specific definitions."
+      ],
+      "title": "Needless Semantic Complexity",
+      "pagePath": "/philosophy-of-language/needless-semantic-complexity/",
+      "source": "http://byteseismic.com/2024/03/11/needless-semantic-complexity/",
+      "wordpressId": 2991,
+      "verification": {
+        "pagePath": "/philosophy-of-language/needless-semantic-complexity/",
+        "sourceSha256": "b1eb8654b307ec3cc472e4905838d7cc091a234a6a3ea6272963c9c35a485bb4",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 127,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 67,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "answer-keys-and-Gemini-quiz": [
+            10,
+            10,
+            10
+          ],
+          "discussions": [
+            15,
+            15
+          ]
+        },
+        "sha256": "30aeef2e4fd7680b7bf86528b7c9e241f7641f85806306d76e9c3d1c552fe0c5",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Needless Semantic Complexity",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/needless-semantic-complexity-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/needless-semantic-complexity-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/needless-semantic-complexity-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T14:57:56.495698+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored five exact prompts plus original Quizzes section, eighteen model responses, three ten-item usage lists, all twenty-nine original quiz disclosures and forty-five discussion questions. Quizzes prompt sets no required item count; Gemini’s original nine are retained honestly.",
+        "Defined nomological density as a proposed framework without a validated numerical threshold; distinguished frequency, productivity, distribution, acceptance and institutional codification with concrete measurement proposals.",
+        "Corrected inevitable simplification/efficiency assumptions, lexical borrowing versus syntax, analogy versus sound reduction, regional-status requirements, and stigma/obsolescence conflation.",
+        "Retained all original usage examples with scope limits: negative concord is one negation, collective agreement varies by variety, coordinated pronouns depend on function, passive voice is not a newly grammatical construction, impact verb predates noun.",
+        "Rewrote three historical essays in place: contested Latin-origin story and unsupported Jespersen causal attribution qualified; negative concord’s persistent grammar distinguished from emphasis and social stigma; generic versus specific singular they and dated institutional policies separated.",
+        "Corrected dependent quiz answers and discussion premises, including institutionalization-as-required-final-stage, prescriptive-rule versus construction decline, and frequency/acceptance circularity."
+      ],
+      "remainingConcerns": [
+        "No empirical corpus analysis or calibrated density measure claimed. Original lists contain lexical/style examples and dialect-specific cases, so their uniform ten newly accepted structures premise is explicitly qualified. Perales-Escudero abstract and institutional sources checked; no claim to read paywalled full paper."
+      ],
+      "title": "Nomological Density of Grammar",
+      "pagePath": "/philosophy-of-language/nomological-density-of-grammar/",
+      "source": "http://byteseismic.com/2024/06/02/nomological-density-of-grammar/",
+      "wordpressId": 11120,
+      "verification": {
+        "pagePath": "/philosophy-of-language/nomological-density-of-grammar/",
+        "sourceSha256": "15180853050f96b9be7fd8a7b6d9855571c95d9c938429eabe4a3b1e7e8b8a81",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 177,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 123,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-disclosures": [
+            10,
+            9,
+            10
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "f7c83f5e1a46695369c049e52d2a4d9e46eb0236c0656c7f69639c4b678de8b5",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Nomological Density of Grammar",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "discussion",
+          "quiz-disclosure"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 5,
+          "ranges": [
+            [
+              1,
+              5
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/nomological-density-of-grammar-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/nomological-density-of-grammar-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/nomological-density-of-grammar-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T15:02:03.519232+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored five exact prompts plus Quizzes, eighteen model responses, each original five-example set, thirty quiz disclosures and forty-five discussions.",
+        "Made source/target relation, intended inference, disanalogy and independent evidence explicit; corrected the view that an analogy fails merely because it is incomplete. Fixed nesting-doll recursion and unsupported cosmic-scale comparison.",
+        "Preserved historical slots with honest provenance: Freud iceberg is later attribution; Einstein rubber sheet origin unestablished; Erasmus mirror and Wilson web claims remain unverified, visibly labeled; Lincoln did not predict the house would fall; Sieyes contrast is not a full analogy.",
+        "Qualified planetary atoms, Locke sensation plus reflection, Smith unintended consequences, and James phenomenology; removed invented exact-quotation framing.",
+        "Added distinct limits to life metaphors, including agency under constraints, non-universal life stages, and adversity that can harm rather than strengthen.",
+        "Reworked every flawed-analogy group around specific mistaken inferences; corrected addiction/cancer false contrast, linear-computer claim, simplistic house/software and business/machine contrast, chocolates incompleteness and fixed-pie overextension. Updated dependent quiz keys and discussion prompts."
+      ],
+      "remainingConcerns": [
+        "Erasmus and Wilson attribution slots remain unverified historical examples; preserved and clearly flagged rather than invented replacements. Freud study abstract, museum account and selected primary/institutional passages checked; no exhaustive history of each analogy’s influence claimed."
+      ],
+      "title": "The Power of Analogy",
+      "pagePath": "/philosophy-of-language/the-power-of-analogy/",
+      "source": "http://byteseismic.com/2024/05/31/the-power-of-analogy/",
+      "wordpressId": 11005,
+      "verification": {
+        "pagePath": "/philosophy-of-language/the-power-of-analogy/",
+        "sourceSha256": "30a5fe60de2dd47eccc3c76b9cd86666703b27790009078919bfefb43e0e4a33",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 214,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-disclosures": [
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "160fc0498afbd64ed1c7b9a5aadab5363ced4fab31f037cd1860296e1d1bd0a2",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "The Power of Analogy",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "discussion",
+          "quiz-disclosure"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 5,
+          "ranges": [
+            [
+              1,
+              5
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-power-of-analogy-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-power-of-analogy-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/the-power-of-analogy-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T15:06:07.756446+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored five full exact prompts plus Quiz, six ChatGPT responses, ten original answer disclosures, twenty discussion questions and exact pre-conversation podcast blockquote/link.",
+        "Read complete WordPress/current baselines and relevant publisher transcript section Thinking and language (1:17–1:30); separated Gibson self-report from population estimates and claims about all covert processing.",
+        "Corrected blanket nonoverlap, universal cognition preservation, inference from fMRI to causal necessity, and language versus thought false dichotomy. Added specific neuropsychological and interference tests.",
+        "Rebuilt three premise/conclusion arguments and original causal-chain positions: limited counterexample to universal dependence; communication compatible with cognitive uses; developmental plasticity not proof of separate phylogeny.",
+        "Removed claims that Piraha/Chimane languages are generally less sophisticated, distinguished exact matching from memory tasks, and corrected downstream quiz/discussion premises.",
+        "Verified current MIT position and dated CV: PhD Computational Linguistics1991, BCSpostdoc1991–92. Added actual interview/transcript/lab/research/media links, clearly labeling June/August2024 sources as later supplements.",
+        "Qualified Fodor modularity, unnamed Kuhl evidence, visual-word-area learning versus preexisting connectivity, and legalese magic-spell analogy; retained source theoretical references without pretending citation proves the argument."
+      ],
+      "remainingConcerns": [
+        "Publisher interview transcript checked only in relevant section, not a full podcast listen. Study abstracts and selected institutional reports checked; no full-paper systematic review claimed. Some original highlighted wording was outside response structure; revised responses govern factual assessment."
+      ],
+      "title": "Thought = Language?",
+      "pagePath": "/philosophy-of-language/thought-language/",
+      "source": "http://byteseismic.com/2024/05/30/thought-language/",
+      "wordpressId": 10749,
+      "verification": {
+        "pagePath": "/philosophy-of-language/thought-language/",
+        "sourceSha256": "5df588d79d39efbee881e27187907b0ee51e6f4c8b811df80ea2c7e6057a7bd5",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 6,
+        "modelResponses": 6,
+        "blocksRetainedVerbatim": 89,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 86,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-disclosures": [
+            10
+          ],
+          "discussion": [
+            20
+          ]
+        },
+        "sha256": "f9e710a8009ca1507d4e17168bcc5e200a10b843bb64f949fec9bf696420e669",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Thought = Language?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "discussion",
+          "quiz-disclosure",
+          "podcast-frame"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/thought-language-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/thought-language-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/thought-language-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T15:09:41.767576+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Restored six main prompts, exact continuation and quoted critique, two nested curator follow-ups, twelve model responses, twenty quiz questions/answers and thirty discussion questions.",
+        "Distinguished psychological egoism, pleasure/pain hedonism, ethical egoism and egotism; preserved curator broad pleasure definition while testing its explanatory rather than merely definitional force.",
+        "Corrected possibility-to-likelihood and reward-to-motive inferences; preserved anonymous donation, sacrifice, firefighter, volunteer and bystander examples as candidates rather than proved pure altruism or universal egoism.",
+        "Separated evolutionary fitness explanations from motives; removed unsupported universal dopamine/pleasure inference and unspecified causal longevity claim.",
+        "Addressed both curator corrections directly, retaining earlier off-topic Moving Forward as an explicitly corrected error, and revised quizzes/discussion to test arguments rather than prescribe prosocial behavior."
+      ],
+      "remainingConcerns": [
+        "No empirical study establishes each hypothetical actor’s motive; the page presents competing explanations and evidence requirements, not a resolution of universal psychological egoism."
+      ],
+      "title": "Are there Selfless Acts?",
+      "pagePath": "/philosophy-of-mind/are-there-selfless-acts/",
+      "source": "http://byteseismic.com/2024/04/25/are-there-selfless-acts/",
+      "wordpressId": 7125,
+      "verification": {
+        "pagePath": "/philosophy-of-mind/are-there-selfless-acts/",
+        "sourceSha256": "e2841ad742ba409bf3b56c8224457a03cf5f2bd4b8ae940457697df0443ad09d",
+        "originalPrompts": 8,
+        "curatorProsePrompts": 2,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 102,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 81,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz-and-answers": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "0049f8691036a93a3f64433ce0c45026267d9ac8997956115bb8c7d57b78e033",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Are there Selfless Acts?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion",
+          "nested-curator",
+          "quoted-curator-framing"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 3,
+          "ranges": [
+            [
+              1,
+              3
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/are-there-selfless-acts-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/are-there-selfless-acts-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/are-there-selfless-acts-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T15:15:23.481979+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Read full original/current page; restored five curator prompts plus Quiz, six main ChatGPT responses plus its original symbolic supplement, twelve original answer disclosures and eighteen discussion questions.",
+        "Preserved complete original symbolic disclosure including nineteen formula images/alt text; added readable variable/equation transcription and explicit proof that the forward chain does not yield a biconditional.",
+        "Replaced purported universal necessary/sufficient conditions with defined rights and contingent institutional supports; distinguished communal tenure from open access, mobility from propertylessness, recognition from unanimous consent, enforcement from legitimacy.",
+        "Corrected Mesopotamian legal chronology, Meiji stages, prior Indigenous rights and colonial dispossession, collective versus household rights in China, Soviet 1917 versus later collectivization, Ethiopia rural-law scope, and East German expropriation scope.",
+        "Corrected Norse Greenland arrival/abandonment centuries and single-cause explanation; explicitly leaves voluntary legal relinquishment unverified instead of inventing a qualifying example.",
+        "Withdrew unsupported numerical-strength language, defined competing ownership/economic measures, distinguished specific Rwanda investment findings from national productivity/correlation, and corrected all downstream quiz premises."
+      ],
+      "remainingConcerns": [
+        "Original symbolic source remains verbatim as explicitly corrected historical material; its remote formula images are supplemented by readable text rather than requiring image service availability.",
+        "No quantitative cross-country economic estimate or exhaustive historical review claimed. Greenland does not supply a verified voluntary relinquishment case; that original request remains evidentially unmet."
+      ],
+      "title": "Land Ownership",
+      "pagePath": "/philosophy-of-mind/land-ownership/",
+      "source": "http://byteseismic.com/2024/11/01/land-ownership/",
+      "wordpressId": 14707,
+      "verification": {
+        "pagePath": "/philosophy-of-mind/land-ownership/",
+        "sourceSha256": "0ea2876e01a5420bbcb24737df5412736caab8fe4cb6531ffd4a760144a20da4",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 7,
+        "modelResponses": 7,
+        "blocksRetainedVerbatim": 220,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 97,
+        "bareAnswersExplicitlyRevised": 12,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": false,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [
+          "1.1"
+        ],
+        "formatChecks": {
+          "quiz-disclosures": [
+            12
+          ],
+          "discussion": [
+            18
+          ]
+        },
+        "sha256": "5de461d755cdde577de8453d41e0ce4f568089cad19845d196b9a6477446916b",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Land Ownership",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "discussion",
+          "quiz-disclosure",
+          "symbolic-supplement"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/land-ownership-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/land-ownership-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/land-ownership-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T15:19:44.680048+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    },
+    {
+      "decisions": [
+        "Read complete original/current baselines; restored six prompts, twelve ChatGPT/Gemini responses, both glossaries, both timelines, twenty quiz answers and thirty discussions.",
+        "Completed truncated qualitative-state definition and explicitly added access consciousness as missing thirtieth ChatGPT item; Gemini invalid compatibilist libertarianism explicitly corrected to incompatibilism.",
+        "Corrected neutral free-will definition, determinism versus causation/fatalism, identity versus correlation, physicalism versus identity theory, substance/property dualism, anomalous monism, and epistemic/metaphysical solipsism.",
+        "Separated methodological/philosophical behaviorism and removed unsupported clinical treatment recommendation; clarified intentionality includes absent/fictional objects, emergence strengths, and Chinese Room target.",
+        "Corrected Kant1781/1787, Reid eighteenth-century, Nietzsche later nineteenth-century, Ryle1949, Chalmers1995, Freud/behaviorism distinctions, and Dennett/Lewis/Churchland attributions; marked selective European/analytic scope.",
+        "Separated embodied influence from extended constitution, higher-order consciousness from metacognition/theory of mind, panpsychism from IIT, and ordinary quantum dependence from speculative consciousness mechanisms; corrected linked quizzes/discussions."
+      ],
+      "remainingConcerns": [
+        "Selective introductory survey, not a global history or exhaustive November2026 frontier assessment. Original 2024 research-area framing is explicitly dated; contested theories are not presented as settled findings."
+      ],
+      "title": "Philosophy of Mind — Core Concepts",
+      "pagePath": "/philosophy-of-mind/philosophy-of-mind-core-concepts/",
+      "source": "http://byteseismic.com/2024/03/11/philosophy-of-mind-core-concepts/",
+      "wordpressId": 3032,
+      "verification": {
+        "pagePath": "/philosophy-of-mind/philosophy-of-mind-core-concepts/",
+        "sourceSha256": "9f7e808b3f113d37df2a85f32bc5ddee89b7f93ec658a9ecb540a9da78eaf170",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 154,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 91,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": false,
+        "explicitListItemSplits": [
+          "1.1.29"
+        ],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "glossary": [
+            30,
+            30
+          ],
+          "quiz-and-answers": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "discussion": [
+            15,
+            15
+          ]
+        },
+        "sha256": "ec4bfd858c4b4e9e0109071467a2ce7747073728d09196743673d305ff80b252",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Philosophy of Mind — Core Concepts",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion",
+          "added-thirtieth-term"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/philosophy-of-mind-core-concepts-source-full-reading-2026-11-29.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 4,
+          "ranges": [
+            [
+              1,
+              4
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/philosophy-of-mind-core-concepts-current-full-reading-2026-11-29.txt",
+          "complete": true,
+          "snapshot": "quality/original-source-revisions/philosophy-of-mind-core-concepts-current-before-2026-11-29.html"
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-29T15:22:48.641555+00:00",
+        "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+      },
+      "visualReview": "Not sampled in browser; source fidelity and structural checks passed. No full visual or mobile verification claimed."
+    }
+  ],
+  "visualReview": {
+    "pages": [
+      "/philosophical-inquiry/dangers-gaslighting/"
+    ],
+    "scope": "Native Chrome desktop screenshot confirmed readable heading, complete prompt navigation and intro; accessibility tree confirmed restored responses, quizzes and discussions. No exhaustive visual or mobile verification. Extension debugger unavailable; native fallback succeeded.",
+    "temporaryTabClosed": true,
+    "temporaryGroupDeleted": true,
+    "previewServerStopped": true
+  },
+  "batchAdvancement": {
+    "completedPathsExact": true,
+    "completedPageCount": 50,
+    "fromIndex": 250,
+    "toIndex": 300,
+    "nextBatchPageCount": 46,
+    "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29-first-batch.json"
+  },
+  "progress": {
+    "completed": 309,
+    "total": 346,
+    "remaining": 37,
+    "currentBatchReviewed": 9,
+    "currentBatchPending": 37,
+    "nextPage": "/philosophy-of-mind/preferences-pleasures/"
+  },
+  "verificationSummary": {
+    "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json",
+    "generated": 723,
+    "audited": 840,
+    "reviewedHashesPreserved": 309,
+    "regression": {
+      "conversation": 271,
+      "empiricists": 1,
+      "legacyAnnotationParity": 2,
+      "siteNative": 35
+    },
+    "unrelatedInheritedFilesUnchanged": 417,
+    "negativeVariantsRejected": 85
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "pagePath": "/philosophical-inquiry/dangers-anti-intellectualism/",
+  "sourceSha256": "6677b662789e17d8783eca123dc844e70b9e9d4b426c70c43b5ac488aa98de92",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 156,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 72,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": false,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [
+    "5.2",
+    "6.3"
+  ],
+  "formatChecks": {
+    "original-quiz-lists": [
+      10,
+      10,
+      9,
+      9,
+      10,
+      10
+    ],
+    "added-tenth-question": [
+      1
+    ],
+    "discussion": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "733bcb3998e82b2903ce3ec665bdef662f413726620204d921f9ce58a477ce50",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Dangers: Anti-Intellectualism",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion",
+    "appendix"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 5,
+    "ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/dangers-anti-intellectualism-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/dangers-anti-intellectualism-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/dangers-anti-intellectualism-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:06:22.848497+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

@@ -1,0 +1,74 @@
+{
+  "pagePath": "/philosophy-of-mind/philosophy-of-mind-core-concepts/",
+  "sourceSha256": "9f7e808b3f113d37df2a85f32bc5ddee89b7f93ec658a9ecb540a9da78eaf170",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 154,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 91,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": false,
+  "explicitListItemSplits": [
+    "1.1.29"
+  ],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "glossary": [
+      30,
+      30
+    ],
+    "quiz-and-answers": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15
+    ]
+  },
+  "sha256": "ec4bfd858c4b4e9e0109071467a2ce7747073728d09196743673d305ff80b252",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Philosophy of Mind \u2014 Core Concepts",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion",
+    "added-thirtieth-term"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/philosophy-of-mind-core-concepts-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/philosophy-of-mind-core-concepts-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/philosophy-of-mind-core-concepts-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T15:22:48.641555+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

@@ -1,0 +1,66 @@
+{
+  "pagePath": "/philosophy-of-mind/land-ownership/",
+  "sourceSha256": "0ea2876e01a5420bbcb24737df5412736caab8fe4cb6531ffd4a760144a20da4",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 7,
+  "modelResponses": 7,
+  "blocksRetainedVerbatim": 220,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 97,
+  "bareAnswersExplicitlyRevised": 12,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": false,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [
+    "1.1"
+  ],
+  "formatChecks": {
+    "quiz-disclosures": [
+      12
+    ],
+    "discussion": [
+      18
+    ]
+  },
+  "sha256": "5de461d755cdde577de8453d41e0ce4f568089cad19845d196b9a6477446916b",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Land Ownership",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "discussion",
+    "quiz-disclosure",
+    "symbolic-supplement"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/land-ownership-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/land-ownership-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/land-ownership-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T15:19:44.680048+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

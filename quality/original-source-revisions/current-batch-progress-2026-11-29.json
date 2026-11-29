@@ -1,0 +1,258 @@
+{
+  "cycle": 8,
+  "startIndex": 300,
+  "pageCount": 46,
+  "reviewed": 9,
+  "pending": 37,
+  "pages": [
+    {
+      "pagePath": "/philosophy-of-language/language-the-brain/",
+      "title": "Language & the Brain",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/language-the-brain-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-language/linguistic-scaffolding/",
+      "title": "Linguistic Scaffolding",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/linguistic-scaffolding-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-language/needless-semantic-complexity/",
+      "title": "Needless Semantic Complexity",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/needless-semantic-complexity-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-language/nomological-density-of-grammar/",
+      "title": "Nomological Density of Grammar",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/nomological-density-of-grammar-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-language/the-power-of-analogy/",
+      "title": "The Power of Analogy",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/the-power-of-analogy-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-language/thought-language/",
+      "title": "Thought = Language?",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/thought-language-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-mind/are-there-selfless-acts/",
+      "title": "Are there Selfless Acts?",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/are-there-selfless-acts-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-mind/land-ownership/",
+      "title": "Land Ownership",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/land-ownership-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-mind/philosophy-of-mind-core-concepts/",
+      "title": "Philosophy of Mind — Core Concepts",
+      "status": "reviewed-and-verified",
+      "verification": "quality/original-source-revisions/philosophy-of-mind-core-concepts-verification-2026-11-29.json",
+      "report": "quality/editorial-audit-2026-11-29.json"
+    },
+    {
+      "pagePath": "/philosophy-of-mind/preferences-pleasures/",
+      "title": "Preferences = Pleasures?",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/philosophy-of-science/confounding-variables/",
+      "title": "Confounding Variables",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/philosophy-of-science/hard-vs-soft-sciences/",
+      "title": "Hard vs Soft Sciences",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/philosophy-of-science/history-as-forensic-science/",
+      "title": "History as Forensic Science",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/philosophy-of-science/inductive-density/",
+      "title": "Inductive Density",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/philosophy-of-science/philosophy-of-science-core-concepts/",
+      "title": "Philosophy of Science — Core Concepts",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/philosophy-of-science/the-notion-of-laws/",
+      "title": "The Notion of Laws",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/political-philosophy/maintaining-scientific-credibility/",
+      "title": "Maintaining Scientific Credibility",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/political-philosophy/metrics-for-cultural-comparisons/",
+      "title": "Metrics for Cultural Comparisons",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/rational-thought/argument-1-miraculous-event/",
+      "title": "Argument #1: Miraculous Event",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/rational-thought/assessing-arguments/",
+      "title": "Assessing Arguments",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/rational-thought/empathy-overload/",
+      "title": "Empathy Overload",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/rational-thought/factual-disagreements-vs-semantic-misunderstandings/",
+      "title": "Factual Disagreements vs Semantic Misunderstandings",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/economics/can-prices-be-unfair/",
+      "title": "Can Prices be “Unfair”?",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/economics/deflationary-spiral-for-ai-projects/",
+      "title": "Deflationary Spiral for AI Projects",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/economics/salaries-and-public-judgment/",
+      "title": "Salaries and Public Judgment",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/economics/universal-basic-income/",
+      "title": "Universal Basic Income",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/establishing-cognitive-reliability-2/",
+      "title": "Establishing Cognitive Reliability (#2)",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/faith-vs-science/",
+      "title": "Faith vs Science",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/i-dont-know/",
+      "title": "I Don’t Know",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/logic/",
+      "title": "Logic",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/recent-issues-in-epistemology/",
+      "title": "Recent Issues in Epistemology",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/shades-of-certainty/",
+      "title": "Shades of Certainty",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/swapping-ideologies/",
+      "title": "Swapping Ideologies",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/syllogistic-complexity/",
+      "title": "Syllogistic Complexity",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/what-is-epistemology/",
+      "title": "What is Epistemology?",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/what-is-knowledge/",
+      "title": "What is Knowledge?",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/epistemology/a-priori-knowledge-issues/",
+      "title": "‘A Priori’ Knowledge Issues",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/ethics/circularity-in-moral-realism/",
+      "title": "Circularity in Moral Realism",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/ethics/harris-notion-of-morality/",
+      "title": "Harris’ Notion of Morality",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/ethics/morality-human-rights/",
+      "title": "Morality & Human Rights",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/humanistic-philosophies/anthropomorphized-gods/",
+      "title": "Anthropomorphized Gods",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/humanistic-philosophies/religions/",
+      "title": "Religions",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/humanistic-philosophies/shoe-tips-hiddenness/",
+      "title": "Shoe-Tips & Hiddenness",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/humanistic-philosophies/what-is-stoicism/",
+      "title": "What is Stoicism?",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/introduction/philosophical-maturity/",
+      "title": "Philosophical Maturity",
+      "status": "pending"
+    },
+    {
+      "pagePath": "/metaphysics/minimal-entities-to-reach-unfalsifiability/",
+      "title": "Minimal Entities to reach Unfalsifiability",
+      "status": "pending"
+    }
+  ],
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

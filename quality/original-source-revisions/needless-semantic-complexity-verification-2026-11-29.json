@@ -1,0 +1,66 @@
+{
+  "pagePath": "/philosophy-of-language/needless-semantic-complexity/",
+  "sourceSha256": "b1eb8654b307ec3cc472e4905838d7cc091a234a6a3ea6272963c9c35a485bb4",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 127,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 67,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "answer-keys-and-Gemini-quiz": [
+      10,
+      10,
+      10
+    ],
+    "discussions": [
+      15,
+      15
+    ]
+  },
+  "sha256": "30aeef2e4fd7680b7bf86528b7c9e241f7641f85806306d76e9c3d1c552fe0c5",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Needless Semantic Complexity",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/needless-semantic-complexity-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/needless-semantic-complexity-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/needless-semantic-complexity-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:57:56.495698+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

@@ -1,0 +1,69 @@
+{
+  "pagePath": "/philosophy-of-mind/are-there-selfless-acts/",
+  "sourceSha256": "e2841ad742ba409bf3b56c8224457a03cf5f2bd4b8ae940457697df0443ad09d",
+  "originalPrompts": 8,
+  "curatorProsePrompts": 2,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 102,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 81,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-and-answers": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15
+    ]
+  },
+  "sha256": "0049f8691036a93a3f64433ce0c45026267d9ac8997956115bb8c7d57b78e033",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Are there Selfless Acts?",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion",
+    "nested-curator",
+    "quoted-curator-framing"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/are-there-selfless-acts-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/are-there-selfless-acts-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/are-there-selfless-acts-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T15:15:23.481979+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

@@ -1,0 +1,67 @@
+{
+  "pagePath": "/philosophy-of-ai/the-double-descent-phenomenon/",
+  "sourceSha256": "1215e8377e5f093327cb85cc375c1a1f0808f4bd99043e23c5ca41435d749c62",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 192,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 99,
+  "bareAnswersExplicitlyRevised": 9,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-disclosures": [
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "a664e64a78115bc5fed8677af1c1ae73673f994e10d45438d09f54011886fa27",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "The Double Descent Phenomenon",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "discussion",
+    "quiz-disclosure"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 6,
+    "ranges": [
+      [
+        1,
+        6
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-double-descent-phenomenon-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-double-descent-phenomenon-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/the-double-descent-phenomenon-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:29:45.240991+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

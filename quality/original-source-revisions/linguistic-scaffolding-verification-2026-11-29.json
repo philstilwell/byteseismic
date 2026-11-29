@@ -1,0 +1,66 @@
+{
+  "pagePath": "/philosophy-of-language/linguistic-scaffolding/",
+  "sourceSha256": "784c1870a0ca4a78c9e6f8f4c4011c5d3e6ee3910122ad0d68107f301dda8192",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 111,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 63,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "answer-keys-and-Gemini-quiz": [
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      12,
+      12
+    ]
+  },
+  "sha256": "ec5b41239f067e82f3559d5ab43fdf97d869da2710147dd52ef7b31be8eb720e",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Linguistic Scaffolding",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/linguistic-scaffolding-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/linguistic-scaffolding-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/linguistic-scaffolding-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:52:38.002056+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

@@ -1,0 +1,67 @@
+{
+  "pagePath": "/philosophy-of-language/nomological-density-of-grammar/",
+  "sourceSha256": "15180853050f96b9be7fd8a7b6d9855571c95d9c938429eabe4a3b1e7e8b8a81",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 177,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 123,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-disclosures": [
+      10,
+      9,
+      10
+    ],
+    "discussion": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "f7c83f5e1a46695369c049e52d2a4d9e46eb0236c0656c7f69639c4b678de8b5",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Nomological Density of Grammar",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "discussion",
+    "quiz-disclosure"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 5,
+    "ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/nomological-density-of-grammar-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/nomological-density-of-grammar-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/nomological-density-of-grammar-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T15:02:03.519232+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

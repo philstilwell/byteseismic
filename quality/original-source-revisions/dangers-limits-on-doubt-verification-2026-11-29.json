@@ -1,0 +1,70 @@
+{
+  "pagePath": "/philosophical-inquiry/dangers-limits-on-doubt/",
+  "sourceSha256": "a11a4434a704b5782e0838e6cddba415461ddce3c80330c8f39e07e338b920ea",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 263,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 50,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quizzes-and-keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "066eb7699bcee1bb4f28095df6e2f1ebd7b3e9528b4058404fc3e21547afc466",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Dangers: Limits on Doubt",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 5,
+    "ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/dangers-limits-on-doubt-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 4,
+    "ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/dangers-limits-on-doubt-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/dangers-limits-on-doubt-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:14:03.680066+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

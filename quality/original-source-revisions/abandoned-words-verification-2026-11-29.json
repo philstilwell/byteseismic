@@ -1,0 +1,76 @@
+{
+  "pagePath": "/philosophy-of-language/abandoned-words/",
+  "sourceSha256": "2960243c013714bb1034f0bb278ef5b5ccf7c09264f2b93500fde1d304504f35",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 171,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 87,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz-and-keys": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15
+    ]
+  },
+  "sha256": "e4a1cebcf61dcb45496d1b7d4fb35ad2878a4e37df4c18ae5240061239703d24",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Abandoned Words",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/abandoned-words-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/abandoned-words-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/abandoned-words-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:32:46.547070+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

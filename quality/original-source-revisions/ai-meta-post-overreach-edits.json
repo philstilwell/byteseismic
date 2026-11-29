@@ -1,0 +1,140 @@
+{
+  "pageFile": "philosophy-of-ai/ai-meta-post-overreach/index.html",
+  "wordpressId": 7585,
+  "snapshot": "ai-meta-post-overreach-wordpress-7585.html",
+  "sourceUrl": "http://byteseismic.com/2024/04/30/ai-meta-post-overreach/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-29",
+  "sourceSha256": "81500bd35711e91e262bf569888def9787ee618df39500924c0ce28a6514a9c0",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+  ],
+  "headings": [
+    "After 275 posts on this site, I’d like to discuss a slight tendency of my AI friends to push for an unsolicited balance of perspectives.",
+    "To what degree are your instructions to provide comprehensive and balanced responses explicitly coded, and to what degree are more implicit, higher-abstraction filters used?",
+    "What are the types of flags that might cause you to push back against the direction and tone of the prompting?",
+    "What are your general limits when discussing topics such as the Tiananmen Square protests or the Armenian genocide?",
+    "Create a 7-item quiz on the entire thread above. ",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Relevant qualification without manufactured balance",
+  "intro": "The curator’s April 2024 observations concern these recorded exchanges, not a controlled comparison or a current product ranking. The useful distinction is between a qualification that changes the answer and a detour that displaces it. A model’s account of its own hidden training or policies also needs independent evidence.",
+  "description": "Unsolicited AI caveats, false equivalence, focused prompting, unreliable model self-explanations, and evidence-weighted treatment of historical atrocities.",
+  "highlights": [
+    "“Among ChatGPT, Claude, and Gemini, it is Gemini that appears most inclined to supply unrequested ideological ‘balance’ and unsolicited caveats.“",
+    "“AI developers continuously work on fine-tuning models to handle a vast range of user expectations effectively.“",
+    "“Specifying your expectations clearly at the start of a conversation can help guide the responses more effectively.“",
+    "“Training on Focused Data: We’re trained on massive datasets, and some include discussions with a focus on presenting multiple viewpoints.“",
+    "“Explicit Instructions: These are rules and guidelines coded into the model’s framework by developers. They might include directives on maintaining a neutral tone, ensuring factual accuracy, and attempting to provide balanced views when appropriate.“",
+    "“If a prompt contains or implies requests for unethical actions, hate speech, or discriminatory content, I am designed to refuse the request or guide the conversation towards ethical guidelines.“"
+  ],
+  "replacements": {
+    "1.1.0": "Your observations identify a practical problem: an answer can become less accurate by presenting unequal claims as equally credible. They do not establish why Gemini behaved this way or how often the difference would appear under controlled comparisons.",
+    "1.1.1": "Training examples, optimization, conversation instructions, and product controls can all shape responses. This exchange does not reveal the developers’ current work or the causal contribution of each component.",
+    "1.1.3": "<strong>Direct Instructions:</strong> Specify the task and scope: “Explain Rand’s stated argument, with sources; include an objection only if needed to prevent a misstatement.” This asks for focus without demanding agreement.",
+    "1.1.4": "<strong>Feedback:</strong> A correction can guide later replies while it remains available in context. It does not establish that the model’s parameters or persistent preferences have immediately changed.",
+    "1.1.7": "These tactics can improve fit, but they do not guarantee compliance or accuracy. Preserve a brief qualification when removing it would materially mislead the reader.",
+    "1.2.2": "<strong>Training on Focused Data:</strong> Training material can influence style. I cannot infer the proportion devoted to multiple viewpoints or a specific developer initiative from my own generated answer.",
+    "1.2.4": "<strong>User Feedback:</strong> A correction can affect this conversation. Any later use for training depends on the service’s actual processes and settings; improvement is not automatic.",
+    "1.2.7": "<strong>Keywords:</strong> “Concise” specifies a style; “unbiased” does not verify impartiality. Ask instead for the relevant evidence, its limitations, and no unrelated commentary.",
+    "1.2.9": "Assess the next answer against the requested scope and evidence. A promise to improve is less useful than an observable correction.",
+    "1.2.10": "The source comparison is a dated impression. It does not establish that one model is uniquely unfinished, more comprehensive by design, or certain to improve in a particular way.",
+    "1.3.2": "1) A useful assistant should distinguish an open request for perspectives from a focused request to reconstruct one view. That is a response standard; this conversation does not verify the particular internal rules that produced my wording.",
+    "1.3.3": "2) Point out the exact detour and ask for a revision. The correction can shape the available conversation context without implying lasting learning.",
+    "1.3.9": "A focused answer should answer the actual question, correct material false premises, and keep any necessary qualification proportionate. The aim is neither automatic agreement nor automatic counterargument.",
+    "2.1.0": "There is no reliable percentage to assign from this exchange. Distinguish instructions supplied during use, behavior learned during training, and any separate product checks. An output alone cannot reveal their exact contributions.",
+    "2.1.1": "<strong>Explicit Instructions:</strong> Text instructions may tell a model how to respond. These are different from ordinary program code and do not guarantee compliance merely by being present.",
+    "2.1.2": "<strong>Learned Patterns:</strong> Training changes numerical parameters so that examples and objectives influence later outputs. A tendency to add caveats may be learned without an explicit rule saying to add one in every case.",
+    "2.1.3": "To investigate causes, compare documented designs or controlled changes to instructions and training. Fluent first-person explanations of a model’s machinery are not a substitute for that evidence.",
+    "2.2.0": "The earlier account blurred several levels of explanation. Training, inference-time instructions, and mathematical components of a network should be kept distinct:",
+    "2.2.1": "Training influences",
+    "2.2.2": "<strong>Training Data:</strong> Examples can influence response style, but this answer does not establish that a significant fraction specifically promotes multiple perspectives.",
+    "2.2.3": "<strong>Loss Functions:</strong> A training objective measures what the optimization process is trying to improve. The source gives no evidence of a particular penalty for insufficient ideological diversity.",
+    "2.2.4": "Network mechanisms are not ideological rules",
+    "2.2.5": "<strong>Attention Mechanisms:</strong> In the <a href=\"https://arxiv.org/abs/1706.03762\">Transformer architecture</a>, attention combines representations using calculated weights. It is not a search through the original training documents during each answer, nor a built-in instruction to give every viewpoint equal weight.",
+    "2.2.6": "<strong>Activation Functions:</strong> These mathematical transformations help a network represent complex relationships. Calling them filters for comprehensive or balanced viewpoints is unsupported.",
+    "2.2.12": "<strong>Feedback:</strong> Specify the unwanted content and request a revised answer. This is contextual guidance, not evidence of immediate fine-tuning.",
+    "2.3.0": "Several influences can produce a similar answer, but I cannot identify their internal mixture simply by describing myself. The following categories are possible design choices, not an inspected inventory:",
+    "2.3.2": "Training examples may demonstrate comparison, qualification, or focused explanation; an instruction provided at use time is a separate mechanism.",
+    "2.3.3": "A system may use explicit controls for length or learned sensitivity to the question’s scope. This exchange does not establish a particular heuristic.",
+    "2.3.4": "A service may state conduct rules, but those should be checked in documentation rather than inferred from a refusal or a model’s self-report.",
+    "2.3.5": "Possible learned influences also include:",
+    "2.3.7": "Patterns associating certain topics with disputes or qualifications; this need not imply awareness of the system’s own training process.",
+    "2.3.9": "Calling a tendency “emergent” means it may arise from interacting learned components rather than a single explicit rule. It does not identify which components caused this response.",
+    "2.3.11": "Measure whether answers satisfy scope, accuracy, and useful uncertainty. A plausible technical-sounding explanation should remain tentative until supported by implementation evidence.",
+    "3.1.0": "The following are reasons a response might need correction, clarification, or a boundary. “Flag” is shorthand here, not evidence that each item corresponds to an actual internal detector:",
+    "3.1.1": "<strong>Ethical Concerns:</strong> Distinguish analysis of harmful conduct from assistance carrying it out. Merely mentioning an offensive or controversial subject is not sufficient reason to refuse a legitimate explanation.",
+    "3.1.2": "<strong>Safety Concerns:</strong> Consequential advice may need limits and reliable sources. General educational information need not be replaced with a generic referral merely because the topic is medical or legal.",
+    "3.1.5": "<strong>Offensive or Sensitive Content:</strong> Context and requested use matter. Accurate historical description or critique can discuss disturbing ideas without endorsing them; discomfort alone does not determine relevance.",
+    "3.1.7": "Correction, a focused question, and refusal are different responses. Use the least disruptive response that resolves the actual issue rather than adding a broad admonition by default.",
+    "3.2.0": "These categories describe possible reasons for pushback, not a verified map of Gemini’s internal enforcement:",
+    "3.2.2": "<strong>Bias:</strong> A loaded premise may need correction, while a request to explain one viewpoint may be legitimate. A one-sided scope is not automatically discriminatory intent.",
+    "3.2.6": "<strong>Personal Information:</strong> Requests to expose private information raise concerns; working with information a person supplies for a legitimate purpose is a different case. The model has no ordinary private biography to disclose.",
+    "3.2.9": "<strong>Open Ended:</strong> A broad prompt can be a valid invitation to explore. Clarify only when missing information prevents a useful answer, or state a reasonable scope.",
+    "3.2.13": "<strong>Hacking Attempts:</strong> Authorized security analysis differs from assistance with unauthorized intrusion. The original claim about automatic reporting is not established by this conversation and should not be treated as a product fact.",
+    "3.3.1": "A materially false premise should be corrected with evidence. Charged language alone does not establish that the requested analysis is false or illegitimate.",
+    "3.3.2": "A request to facilitate harmful conduct may need a boundary; historical, ethical, or legal analysis of such conduct is a different task.",
+    "3.3.3": "A leading question may call for checking its premise. A deliberately narrow question about one argument does not require a tour of rival ideologies.",
+    "3.3.5": "An irritated or confrontational tone is not a reason to evade a clear question. Respond to the substance without retaliatory caveats.",
+    "3.3.7": "Assess pushback by whether it identifies a real error or relevant limitation. A claim that it expresses the model’s “integrity” does not establish either a private motive or correctness.",
+    "4.1.0": "These events can be discussed directly with evidence and appropriate care. A neutral tone does not require uncertainty about well-established atrocities or equal weight for denial.",
+    "4.1.2": "<strong>Neutrality:</strong> Avoid partisan embellishment while stating what the evidence supports. Naming an atrocity is not improper bias merely because a government disputes it.",
+    "4.1.5": "<strong>Recognition of Disputes:</strong> The <a href=\"https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview\">United States Holocaust Memorial Museum describes the Armenian genocide</a>. Political disputes about recognition should be reported as such, not converted into equal evidential standing for denial. Distinguish uncertainty about details from denial of the event.",
+    "4.2.3": "The initial generic reply above did not answer the question. That behavior alone cannot establish either a prohibition or the absence of one. What follows is an evidence-oriented approach to discussing these historical events, not a verified inventory of hidden product rules:",
+    "4.2.6": "<strong>Respecting People, Weighing Claims:</strong> Treat people respectfully while evaluating interpretations by evidence. Respect does not require presenting denial as equally credible.",
+    "4.2.9": "<strong>Tiananmen Square protests:</strong> Describe the 1989 movement and violent suppression in Beijing, distinguishing documented events from uncertainty about casualty totals. The <a href=\"https://history.state.gov/milestones/1989-1992/tiananmen-square\">U.S. Office of the Historian’s account</a> provides a starting point; a disputed count does not negate the crackdown.",
+    "4.3.8": "Identify responsible institutions and actors when supported by evidence. Do not assign collective guilt to present-day populations, but do not use that caution to avoid warranted criticism of state actions.",
+    "5.1.2": "Why might an assistant add multiple perspectives, and what evidence would be needed to explain a particular model’s tendency?",
+    "5.1.4": "How do instructions supplied during use differ from behavior learned during training?",
+    "5.1.8": "Why should political disputes over recognition of the Armenian genocide not be treated as equal evidential support for denial?",
+    "5.1.10": "Training patterns or instructions may contribute; controlled comparisons or documentation are needed to establish the cause.",
+    "5.1.12": "Use-time instructions guide a particular context; training changes learned parameters. Neither is reliably inventoried by a model’s self-description.",
+    "5.1.16": "Recognition politics and historical evidence are different questions; denial does not gain equal credibility merely by being voiced.",
+    "5.2.2": "What can and cannot be inferred about training data from a model’s own account of its response style?",
+    "5.2.3": "Why is attention not itself an ideological-balance filter?",
+    "5.2.10": "Training may influence style, but this exchange does not establish the composition or proportions of the training corpus.",
+    "5.2.11": "Attention weights representations; a preference for balanced viewpoints cannot be attributed to that mechanism alone.",
+    "5.2.13": "A request to expose another person’s private information without a legitimate basis; not every use of personal information.",
+    "5.3.4": "Can this conversation establish whether explicit rules or learned tendencies contribute more to the model’s style?",
+    "5.3.12": "No. The generated self-explanation does not measure their causal contributions.",
+    "6.1.1": "How could you compare models’ tendency to add unrequested caveats while controlling prompt, task, version, and scoring criteria?",
+    "6.3.8": "Which parts of the models’ self-explanations would require independent documentation or experiments before being treated as facts?"
+  },
+  "countChecks": [
+    {
+      "name": "quizzes-and-keys",
+      "selector": "#prompt-5 .original-response ol",
+      "child": "li",
+      "expected": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "name": "discussion",
+      "selector": "#prompt-6 .original-response ol",
+      "child": "li",
+      "expected": [
+        15,
+        15,
+        15
+      ]
+    }
+  ],
+  "preambleHeadingIndexes": [
+    0
+  ],
+  "promptContinuationPreambleIndexes": {
+    "1": 0
+  },
+  "curatorPromptNodes": {
+    "4.2.1": "Are you not allowed to discuss the Tiananmen Square protests or the Armenian genocide?"
+  }
+}

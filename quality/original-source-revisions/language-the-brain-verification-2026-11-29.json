@@ -1,0 +1,71 @@
+{
+  "pagePath": "/philosophy-of-language/language-the-brain/",
+  "sourceSha256": "900b560e1102038aee09002752019b8af8d8a3d16bda76389eae97ea7a85530a",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 90,
+  "tableCellsExplicitlyRevised": 62,
+  "blocksExplicitlyRevised": 84,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "tables": [
+      8,
+      11
+    ],
+    "quiz-and-keys": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "discussion": [
+      15,
+      15
+    ]
+  },
+  "sha256": "63eaf6a875c9c65339a8f6e7d5818661ca984fb64b4ddb8b8c00834ac08bf1a4",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Language &amp; the Brain",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/language-the-brain-source-full-reading-2026-11-29.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 3,
+    "ranges": [
+      [
+        1,
+        3
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/language-the-brain-current-full-reading-2026-11-29.txt",
+    "complete": true,
+    "snapshot": "quality/original-source-revisions/language-the-brain-current-before-2026-11-29.html"
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-29T14:49:50.617048+00:00",
+  "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-29.json"
+}

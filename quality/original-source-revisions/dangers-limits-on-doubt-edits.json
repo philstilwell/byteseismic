@@ -1,0 +1,119 @@
+{
+  "pageFile": "philosophical-inquiry/dangers-limits-on-doubt/index.html",
+  "wordpressId": 9868,
+  "snapshot": "dangers-limits-on-doubt-wordpress-9868.html",
+  "sourceUrl": "http://byteseismic.com/2024/05/24/dangers-limits-on-doubt/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "d0a10e8cc621821f1e620c3a11d66c3173d9ac8a",
+  "date": "2026-11-29",
+  "sourceSha256": "a11a4434a704b5782e0838e6cddba415461ddce3c80330c8f39e07e338b920ea",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+  ],
+  "headings": [
+    "Some ideologies encourage believers to doubt, but only up to a point, suggesting that proper doubt is an unstable epistemic state, and a tool to ultimately strengthen belief. Is this epistemically honest?",
+    "Is doubt intrinsically unstable and temporary, or is it instead a normal epistemic disposition taken in response to the current degree of the relevant evidence?",
+    "Some view doubt as an enemy that must be overcome. What is a healthier attitude toward doubt?",
+    "Why is refusing to allow oneself to doubt fundamental beliefs dangerous?",
+    "Create a 10-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Inquiry must be allowed to change its conclusion",
+  "intro": "Doubt may strengthen a belief, weaken it, or remain unresolved. The curator’s concern is the rule that only the first outcome is permitted. The examples below are retained as reported by the curator; the analysis distinguishes what their wording establishes from what would require fuller context.",
+  "description": "Limits on doubt, predetermined conclusions, reasonable uncertainty, and practical inquiry, preserving the curator’s examples and original response tracks.",
+  "highlights": [
+    "Selective Doubt: Encouraging doubt only to a certain point implies a selective application of skepticism. True critical thinking and rational inquiry require doubt to be applied uniformly and without predetermined limits. By setting boundaries on doubt, the ideology implicitly discourages a full exploration of the evidence, which is inconsistent with honest epistemic practices.",
+    "Confirmation Bias: This approach often leads to confirmation bias, where individuals seek out information that supports their pre-existing beliefs and dismiss information that contradicts them. The idea that doubt should ultimately lead to stronger belief presupposes the conclusion, thus skewing the process of inquiry.",
+    "Epistemic Closure: Stating that doubt must be resolved in favor of belief leads to epistemic closure, where alternative explanations and evidence are not given due consideration. This prevents a genuine understanding of the topic and promotes a closed-minded approach to knowledge."
+  ],
+  "replacements": {
+    "1.1.1": "The practice is epistemically unfair when the permitted conclusion is fixed in advance. Hoping that inquiry will strengthen a belief is different from refusing to accept evidence that weakens it. Likewise, finite time and a defined research question can justify limits on investigation without dictating the answer.",
+    "1.1.2": "<strong>Selective doubt:</strong> Comparable claims should face comparable evidential standards. This does not require doubting every claim equally or investigating without limits; stronger existing evidence can justify greater confidence and different priorities.",
+    "1.1.4": "<strong>Closing inquiry:</strong> Requiring every investigation to reaffirm belief excludes some possible answers before the evidence is assessed. Here “closure” means shutting down alternatives, not the technical epistemological principle concerning knowledge and implication.",
+    "1.1.5": "<strong>False dichotomy:</strong> A false choice arises only if the speaker allows absolute certainty or total rejection while excluding intermediate confidence or suspension. Saying that a particular doubt can be resolved does not, by itself, commit that error.",
+    "1.1.6": "<strong>Using doubt as a tool:</strong> Testing a belief to learn whether it survives is legitimate. The problem is treating survival as mandatory, so that contrary evidence cannot change the conclusion.",
+    "1.1.7": "<strong>Suppression of critical thinking:</strong> A prohibition on questioning a favored premise prevents its assessment. A temporary working assumption is different if it is acknowledged and can be revisited when relevant.",
+    "1.1.8": "<strong>Inauthentic inquiry:</strong> An investigation can honestly reinforce belief. It becomes inauthentic when the conclusion must remain unchanged regardless of the findings.",
+    "1.1.9": "<strong>Psychological pressure:</strong> Apparent permission to question can be misleading when doubt is punished unless it ends in reaffirmation. Whether a specific speaker is manipulating someone requires more context than an isolated sentence.",
+    "1.1.12": "This may express a theological interpretation within an accepted faith. Used to answer whether that deity exists, however, it assumes the point under investigation. Ask whether the speaker allows doubt to lead away from belief.",
+    "1.1.14": "This sentence can be a sincere argument against suppressing questions. Concern for preserving faith does not alone prove that alternatives are prohibited; the test is how the speaker responds when inquiry weakens faith.",
+    "1.1.16": "The wording may indicate a religious framework for inquiry. Its epistemic limitation depends on whether that framework is itself open to question. The reported phrase alone does not establish every restriction the speaker intends.",
+    "1.1.18": "This describes a possible motivation, not necessarily a command to restore belief. Resolution might mean justified belief, justified rejection, or recognizing that the evidence remains inconclusive.",
+    "1.1.20": "Relief from distress is a legitimate desire. It becomes an evidential problem only when comfort is treated as a reason that a claim must be true or uncertainty must be eliminated.",
+    "1.1.22": "“Unstable” could describe psychological discomfort or a tendency to seek an answer. Neither entails that sustained uncertainty is irrational. The universal epistemic claim needs an argument.",
+    "1.1.24": "A requirement that doubt end in reaffirmation, regardless of evidence, is incompatible with honest inquiry. A hope for reaffirmation, a practical stopping rule, or a wish for emotional relief is not sufficient by itself to establish that requirement.",
+    "1.2.0": "The curator’s concern is justified where questioning is allowed only on condition that belief survives. The reported quotations vary, so each needs interpretation rather than a blanket fallacy label.",
+    "1.2.2": "<strong>Selectively encouraging doubt:</strong> Ask which findings are allowed to change the conclusion. A protected conclusion is the central problem; limited time or scope is not automatically dishonest.",
+    "1.2.3": "<strong>Framing doubt as negative:</strong> Discomfort can motivate either careful inquiry or premature reassurance. Wanting an answer does not establish which route someone takes.",
+    "1.2.5": "<strong>False dichotomy:</strong> An argument errs if it excludes reasonable intermediate confidence. The mere suggestion that doubt sometimes resolves is compatible with such confidence.",
+    "1.2.6": "<strong>Begging the question:</strong> If divine purpose is offered as evidence that the deity exists, the disputed premise is assumed. If it is a reflection addressed to fellow believers, it is not automatically an argument for that premise.",
+    "1.3.0": "The dishonest restriction is requiring a favored conclusion to survive whatever inquiry finds. That is different from testing a belief one hopes is true or setting a reasonable limit on a particular investigation.",
+    "1.3.1": "The possible reasoning errors should be identified conditionally:",
+    "1.3.2": "<strong>Begging the question:</strong> This occurs when the truth under investigation is already used as a premise for establishing itself. Not every discussion within a shared worldview is trying to prove that worldview.",
+    "1.3.3": "<strong>False dichotomy:</strong> This occurs if complete certainty and total disbelief are treated as the only options. People may retain a belief with reservations or suspend judgment.",
+    "1.3.4": "<strong>Equivocation:</strong> Switching between felt unease, investigative questioning, and low confidence can mislead if the argument depends on treating them as identical. Using one word in several explained senses is not itself fallacious.",
+    "1.3.5": "<strong>Appeal to emotion:</strong> Emotional language is not automatically a fallacy. The error occurs when an emotional response substitutes for evidence needed to establish the conclusion.",
+    "1.3.8": "An open inquiry permits retention, revision, rejection, or continuing uncertainty as the evidence warrants. That freedom, rather than permanent discomfort or equal doubt about everything, is the standard defended here.",
+    "2.1.1": "Doubt can be an appropriate response to insufficient, conflicting, or ambiguous evidence. Its duration depends on what becomes known. The fact that someone feels doubt does not by itself show that the doubt is well founded.",
+    "2.1.5": "<strong>Calibrated confidence:</strong> Match confidence to the relevant evidence. A balanced judgment need not be halfway between opposing views, especially when their evidential support differs sharply.",
+    "2.1.6": "A claim about doubt’s psychological instability must be separated from a claim about its rationality. Feeling pressure to resolve uncertainty does not show that the evidence permits resolution.",
+    "2.1.12": "Doubt can remain rational for as long as the relevant uncertainty remains. It can also diminish when a question is answered. The aim is responsiveness to evidence, not preserving doubt as an achievement in itself.",
+    "2.2.7": "<strong>Complexity:</strong> Some complex questions remain uncertain; others have strong answers despite their complexity. Count the evidence, not merely the number of arguments or the existence of disagreement.",
+    "2.2.14": "<strong>Decision difficulty:</strong> Uncertainty about a proposition need not prevent action. Decisions also depend on stakes, available alternatives, and the cost of waiting.",
+    "2.3.1": "The universal claim that doubt must resolve into firm belief or disbelief excludes legitimate suspension of judgment. A psychological claim that people often seek resolution is weaker and must be assessed separately.",
+    "2.3.3": "Scientific inquiry combines settled working knowledge with targeted uncertainty. A scientist need not reopen every foundational question in every experiment, but relevant contrary evidence should remain admissible.",
+    "2.3.5": "Calling doubt unstable may sometimes discourage it, but a speaker’s motive cannot be inferred from that word alone. Ask whether they mean a feeling, a statistical tendency, or an epistemic requirement.",
+    "3.1.2": "Intellectual humility means acknowledging possible error and remaining corrigible. It is compatible with high confidence when evidence is strong; constant hesitation is not a prerequisite.",
+    "3.1.9": "<strong>Example:</strong> Choose a route using the best available forecast while allowing for uncertainty about rain. Carrying an umbrella can be sensible without deciding that rain is certain.",
+    "3.1.11": "<strong>Example:</strong> Identify the unresolved question, what evidence could answer it, and a reasonable time to reassess. Repeating the same worry without new information is not necessarily further inquiry.",
+    "3.2.12": "Doubt may strengthen, weaken, or overturn a conviction. A healthier attitude permits all three, including unresolved uncertainty.",
+    "3.3.9": "Doubt is a signal to examine a claim, not an infallible judge. Apply the same scrutiny to skeptical objections as to the beliefs they challenge.",
+    "4.1.2": "<strong>Intellectual stagnation:</strong> Curiosity can motivate inquiry even without felt doubt. The danger is forbidding correction when investigation exposes a problem.",
+    "4.1.13": "<strong>Innovation:</strong> Revisable assumptions make room for new approaches. Productive work also relies on established knowledge and does not require questioning everything at once.",
+    "4.1.15": "Protecting fundamental beliefs from every possible challenge disables correction where errors could affect many other conclusions. Keep them open to relevant evidence without requiring constant, indiscriminate reconsideration.",
+    "4.2.4": "<strong>Vulnerability to manipulation:</strong> An authority can exploit a belief that followers are forbidden to test. This is a risk of the rule, not proof that every confident believer is easily manipulated.",
+    "4.2.7": "Doubt can function as a safety check when it directs attention to evidence. A useful practice is to identify what would warrant revision and who could raise that challenge without being dismissed in advance.",
+    "4.3.5": "Refusing correction can impede learning. Deep convictions need not change often; they need a fair route by which sufficiently strong counterevidence could change them.",
+    "4.3.8": "The danger is a worldview that cannot register its own mistakes. A revisable foundation may remain firm through serious testing; its strength comes from surviving scrutiny, not forbidding it.",
+    "5.2.4": "If divine purpose is used as evidence for the existence of the deity whose existence is disputed, what error occurs? a) Circular reasoning b) False dilemma c) Hasty generalization d) Ad hominem attack",
+    "5.3.19": "A"
+  },
+  "countChecks": [
+    {
+      "name": "quizzes-and-keys",
+      "selector": "#prompt-5 .original-response ol",
+      "child": "li",
+      "expected": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "name": "discussion",
+      "selector": "#prompt-6 .original-response ol",
+      "child": "li",
+      "expected": [
+        15,
+        15,
+        15
+      ]
+    }
+  ],
+  "preambleHeadingIndexes": [
+    0
+  ],
+  "sourceOuterNodes": {
+    "before": [
+      {
+        "selector": "p:-soup-contains(\"This article is not necessarily\")",
+        "sha256": "c2ca6025cafaf6966347a350c3e6f530e43fcca9e87f17db4143f689fac15cb4"
+      }
+    ]
+  }
+}
