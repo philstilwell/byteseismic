@@ -1,0 +1,186 @@
+{
+  "pageFile": "rational-thought/factual-disagreements-vs-semantic-misunderstandings/index.html",
+  "wordpressId": 12522,
+  "snapshot": "factual-disagreements-vs-semantic-misunderstandings-wordpress-12522.html",
+  "sourceUrl": "http://byteseismic.com/2024/07/01/factual-disagreements-vs-semantic-misunderstandings/",
+  "sourceLabel": "Original WordPress conversation, 2024-07-01",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-11-30",
+  "sourceSha256": "a9b4b959b68d32bc46a1dec85bf4185f41acc24d216c9d9f79de5c7ffa779178",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+  ],
+  "headings": [
+    "There are times when what seems to factual disagreements turn out to be only semantic misunderstandings. Elaborate on this and give examples.",
+    "Some semantic misunderstandings seem to be very common in public discourse. Provide an annotated list of 10 of these.",
+    "Provide an pedagogical dialogue which begins with semantic confusion but ends in an clear understanding of the terms.",
+    "Provide a short essay on the importance of stipulating denotations for terms relevant to a subsequent discussion.",
+    "Quizzes",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Factual Disagreements vs Semantic Misunderstandings",
+  "intro": "The curator explores apparent factual disputes that turn on meanings, requests three annotated lists and dialogues, and examines explicit definitions. The revised exchange keeps the examples while distinguishing verbal confusion from empirical and moral disagreements that definitions alone cannot settle.",
+  "description": "Complete dialogues, thirty annotated examples and source quizzes on factual disagreement, semantic ambiguity and explicit definitions.",
+  "highlights": [],
+  "replacements": {
+    "1.1.1": "An apparent contradiction can disappear when speakers specify different meanings or comparison classes. But disagreements can also mix language, facts and values. After clarifying terms, restate both claims without the disputed word and ask what disagreement remains.",
+    "1.1.12": "Example 2: “Freedom” as personal liberty or collective autonomy",
+    "1.1.13": "<strong>Individual liberty:</strong> One use emphasizes what a person may do without interference. This is not a uniform “Western” definition.",
+    "1.1.22": "<strong>Clarify usage:</strong> Ask what each person means. Shared wording is useful, but distinct explicit definitions can also let a discussion proceed; agreement on a contested definition is not always necessary.",
+    "1.1.26": "Clarification can dissolve a merely verbal dispute or reveal a genuine one. For example, a shared meaning of “natural” still leaves the empirical question of health effects open; a shared meaning of “freedom” need not settle which freedoms should take priority.",
+    "1.2.1": "Sometimes people agree about the underlying situation while using different categories. These examples illustrate that possibility without establishing how often it occurs.",
+    "1.2.3": "<strong>Statistics:</strong> As a hypothetical example, total firearm deaths and mass shootings could move differently. Specify outcome, location, dates, counts versus rates and data source. No actual trend is asserted here.",
+    "1.2.4": "<strong>Temperature:</strong> “Freezing” may be hyperbole and “comfortable” an individual experience. Two people can agree on the measured temperature yet genuinely feel differently or disagree about where to set the thermostat.",
+    "1.2.9": "Clarify meanings, translate the claims and then check the evidence and values still at issue. Discovery of different usage does not prove that the entire dispute was merely verbal.",
+    "1.3.14": "Scientist: “Evolution is supported by extensive evidence; calling it a theory describes its explanatory role, not a lack of support.”",
+    "2.1.3": "<strong>Scientific use:</strong> An explanatory framework; well-established theories have extensive supporting evidence. Its evidential standing must be assessed, not inferred from the name alone.",
+    "2.1.6": "<strong>One idealized use:</strong> Exchange without government intervention.",
+    "2.1.7": "<strong>Other uses:</strong> Market exchange within a legal framework, with disagreement about which interventions are compatible with freedom. There is no single public-versus-economist definition that settles policy.",
+    "2.1.10": "<strong>Consumer association:</strong> Some people infer health or nutritional superiority from the label; that inference needs separate evidence.",
+    "2.1.11": "<strong>Food certification:</strong> Organic is a production standard, distinct from “organic” in chemistry. In the United States, the <a href=\"https://www.ams.usda.gov/rules-regulations/organic/national-list\">USDA National List</a> allows specified synthetic substances; organic does not mean pesticide-free.",
+    "2.1.15": "<strong>Statistics:</strong> An estimator’s bias is its expected value minus the target parameter under a specified model. Sampling or selection bias concerns systematic distortion, not merely any difference between one sample result and truth.",
+    "2.1.19": "<strong>Context:</strong> “Natural” may refer to origin or processing under a particular convention; it has no single definition across science and product categories.",
+    "2.1.20": "<strong>Example:</strong> “It comes from a plant, so it is safe” versus “Origin alone does not establish safety.” This includes a factual inference, not just a terminology difference.",
+    "2.1.23": "<strong>Finance:</strong> Risk may refer to return variability, downside loss, default or liquidity problems, depending on the question. Volatility is one measure, not the definition of all risk.",
+    "2.1.24": "<strong>Example:</strong> “This return is volatile” differs from “I cannot afford this possible loss.” The disagreement may concern circumstances as well as words.",
+    "2.1.30": "<strong>Polemical use:</strong> The phrase is sometimes used to dismiss unwelcome reporting; that does not make all popular uses equivalent.",
+    "2.1.31": "<strong>More precise categories:</strong> Distinguish fabricated news, deliberate deception, reporting error, satire and disputed interpretation. “Fake news” is not a single settled journalistic category.",
+    "2.1.35": "<strong>Legal context:</strong> Privacy protections vary by jurisdiction and setting and may concern intrusion, disclosure or data processing. A general definition is not a complete account of legal rights.",
+    "2.1.39": "<strong>Philosophical uses:</strong> Freedom can concern noninterference, effective opportunity, self-government or nondomination. Which constraints are justified is a further normative question.",
+    "2.1.40": "<strong>Example:</strong> “Freedom from interference” and “freedom from deprivation” identify different concerns; a definition alone does not decide between policies.",
+    "2.2.2": "<strong>Freedom and responsibility:</strong> Clarify whether the claim concerns a legal right, moral permission or a social duty. A shared definition does not decide which speech restrictions, if any, are justified.",
+    "2.2.3": "<strong>Equality and equity:</strong> Equality may concern rights, treatment, opportunity or outcomes. Equity commonly concerns fairness responsive to relevant circumstances. Neither term by itself guarantees success or uniquely specifies a policy.",
+    "2.2.4": "<strong>Theory and hypothesis:</strong> A hypothesis is a testable proposition; a theory is a broader explanatory framework. They are not simply successive rungs ending in proof, and a theory may generate hypotheses.",
+    "2.2.5": "<strong>Regulation and censorship:</strong> A rule can regulate speech and suppress it at the same time. Ask what content is restricted, by whom and for what reason; the categories are not mutually exclusive.",
+    "2.2.7": "<strong>Taxation and theft:</strong> Legal classification and moral legitimacy are different questions. Someone calling taxation theft may be making a moral analogy rather than misunderstanding its legal status; invoking a social contract does not settle the objection.",
+    "2.2.8": "<strong>Patriotism and nationalism:</strong> These terms overlap and have multiple traditions. Distinguish attachment, self-determination, exclusion and supremacy instead of treating every nationalism as identical.",
+    "2.2.9": "<strong>Science and belief:</strong> Scientists hold beliefs too. The relevant contrast is how claims are tested and revised, not whether someone has beliefs at all.",
+    "2.2.10": "<strong>Socialism and welfare:</strong> Socialism commonly concerns social ownership or control of production; welfare programs can operate within capitalist economies. Identify the institutions rather than use either label as a verdict.",
+    "2.2.11": "<strong>Literal and figurative:</strong> A literal assertion differs from a metaphor, while “literally” is also used informally for emphasis. Interpret context and verify what the speaker actually asserts.",
+    "2.3.2": "Scientific use: an explanatory framework; established theories are supported by evidence, but the word itself does not certify truth.",
+    "2.3.8": "US food-label context: production under organic rules, with some specifically permitted synthetic inputs. This does not mean pesticide-free or nutritionally superior.",
+    "2.3.11": "Statistical use: a result meets a specified decision threshold under a model. A p-value concerns data at least as incompatible with the null model as those observed; it is not the probability the hypothesis is false or that chance caused the result. See the <a href=\"https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf\">ASA statement</a>.",
+    "2.3.14": "US food-label context: the <a href=\"https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/use-term-natural-food-labeling\">FDA describes a policy but no formal rulemaking definition</a>. Do not assume a universal legal meaning across products or jurisdictions.",
+    "2.3.17": "US First Amendment context: speech protection generally constrains government action, with specific doctrines and exceptions. Other legal systems differ; broader free-expression ideals can also address private conduct. See <a href=\"https://www.congress.gov/crs_external_products/R/PDF/R47986/R47986.2.pdf\">Congressional Research Service</a>.",
+    "2.3.23": "Chemical substances include natural and synthetic elements and compounds. “Chemical” does not by itself mean harmful; not everything, such as light or an idea, is a chemical substance.",
+    "2.3.29": "Two quarters of falling real GDP is a common rule of thumb. The US <a href=\"https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions\">NBER</a> considers a broad decline in economic activity using several indicators; the two-quarter rule is not its definition.",
+    "3.1.6": "<strong>Dr. Smith:</strong> In casual use, “theory” can mean a guess. But a scientific hypothesis is a testable proposition, not simply a guess awaiting final proof.",
+    "3.1.8": "<strong>Dr. Smith:</strong> In science it can name an explanatory framework. Established theories have extensive support, although we must examine evidence for each theory rather than assume the label guarantees it.",
+    "3.1.12": "<strong>Dr. Smith:</strong> Well-established theories have survived substantial testing, but science is not a ladder from hypothesis to theory to law. Newtonian gravitation and general relativity illustrate frameworks with different scope and precision.",
+    "3.1.14": "<strong>Dr. Smith:</strong> Yes, while remembering that “theory” alone does not settle evidential strength. We have clarified the word; evaluating evolution’s support is a further substantive task.",
+    "3.2.7": "<strong>Ms. Jones:</strong> Climate concerns long-term patterns of weather, including variability and extremes. Human greenhouse-gas emissions are the main driver of recent global warming; that causal claim rests on evidence, not on the definition. See <a href=\"https://science.nasa.gov/climate-change/what-is-climate-change/\">NASA’s explanation</a>.",
+    "3.2.11": "<strong>Ms. Jones:</strong> A change in global average temperature is not the same as a small change in one afternoon’s weather. Warming affects land ice, sea level and many extremes, with different regional patterns.",
+    "3.2.13": "<strong>Ms. Jones:</strong> Widespread land-ice loss contributes to sea-level rise. We would examine evidence for the particular glaciers in your documentary rather than infer their history from the term alone.",
+    "3.2.15": "<strong>Ms. Jones:</strong> Weather is a short-term atmospheric state; climate summarizes its long-term distribution. Glacier and sea-level changes are related physical consequences, not alternative definitions of weather.",
+    "3.2.19": "<strong>Ms. Jones:</strong> We have separated the terms. Next we should examine the measurements, causal evidence and policy choices; shared vocabulary does not by itself establish those conclusions.",
+    "3.3.8": "<strong>Teacher:</strong> For a constant force, work on an object is W = Fd cos θ, where θ is the angle between force and displacement. W = Fd applies when they align. More generally, sum the force component along each small displacement, as in <a href=\"https://openstax.org/books/university-physics-volume-1/pages/7-1-work\">OpenStax’s treatment</a>.",
+    "3.3.10": "<strong>Teacher:</strong> If the wall’s contact point does not move, your push does no mechanical work on the wall. That does not mean nothing happens in your body.",
+    "3.3.12": "<strong>Teacher:</strong> Your muscles consume energy and produce heat even while holding a force. Zero mechanical work on an ideal stationary wall does not mean zero bodily energy use or no possible energy transfer by other mechanisms.",
+    "3.3.16": "<strong>Teacher:</strong> More precisely, work by a force depends on its component along the displacement. A force perpendicular to motion can do zero work; a force opposing motion does negative work. Specify which force and which object.",
+    "4.1.1": "A discussion benefits from making key meanings explicit. Here “stipulating denotations” means agreeing how terms will be used; technically denotation can concern what an expression refers to, while a stipulative definition proposes a usage. Distinguish that proposal from describing ordinary usage or settling what the world is like.",
+    "4.1.2": "For climate change, separate the long-term climatic changes from their economic and social effects. Defining the scope helps identify the question; it does not establish causes or guarantee policy agreement.",
+    "4.1.3": "Justice offers different conceptions, including retributive and restorative approaches. Clarify which is meant, but do not define away a real disagreement about which goals are justified.",
+    "4.1.5": "A clear definition of “effective” makes an argument testable. It can also conceal a value choice: a policy successful by cost alone may fail an equity objective. State the criteria openly instead of choosing a definition that makes your conclusion automatic.",
+    "4.1.6": "Shared terms help collaborators compare claims. They may still disagree about goals, evidence or trade-offs; explicit differences can be more useful than a forced verbal consensus.",
+    "4.1.7": "Use definitions as tools for understanding: propose them, test with examples and counterexamples, mark changes, and then assess the remaining factual and normative claims.",
+    "4.2.1": "Denotation is not necessarily a single dictionary meaning. Dictionaries describe multiple uses; a discussion may propose a narrower usage. Participants should know whether a definition reports a convention or stipulates a new one.",
+    "4.2.2": "In a consciousness debate, biological versus spiritual explanations may be a substantive disagreement about the same phenomenon. Defining consciousness as awareness and responsiveness would also exclude or conflate some cases. Specify whether the question concerns subjective experience, responsiveness or access to information before testing explanations.",
+    "4.2.3": "In politics, shared words can conceal different ideals. Defining justice as legal compliance does not answer whether a law is just; that definition might remove the very question at issue.",
+    "4.2.5": "Good definitions clarify disagreement rather than ensure agreement. Ask participants to paraphrase the claim and apply the proposed definition to a difficult case.",
+    "4.3.3": "<strong>Common ground:</strong> Record shared meanings or explicitly map different ones. Agreement on a single vocabulary is not always necessary.",
+    "4.3.4": "<strong>Substantive disputes:</strong> Clarification may dissolve a verbal conflict or reveal a real disagreement about facts or values. Disputes over categories can themselves matter.",
+    "4.3.5": "<strong>Precision:</strong> Test definitions with examples, boundary cases and measurement procedures. Precise wording alone does not guarantee precise reasoning.",
+    "4.3.7": "<strong>Intellectual honesty:</strong> Avoid shifting meanings mid-argument, but also avoid definitions that quietly assume the contested conclusion.",
+    "4.3.8": "The needed precision depends on purpose. Technical decisions often require operational definitions; everyday and artistic communication can use productive ambiguity.",
+    "5.1.1": "Explicit meanings reduce misunderstandings; they do not guarantee agreement about facts or values.",
+    "5.1.7": "“Organic” food certification concerns production rules, while some consumers infer health benefits. US rules permit specified synthetic inputs; chemistry uses “organic” differently.",
+    "5.1.15": "Definitions expose criteria and make claims easier to assess. They should not be chosen to assume the conclusion.",
+    "5.1.17": "Uses vary in how much state intervention is excluded; no single public-versus-economist definition settles the policy dispute.",
+    "5.1.19": "Shared terms help coordination, while different goals and evidence can still prevent consensus.",
+    "5.2.0": "1: What is one possible source of apparent factual disagreement?",
+    "5.2.5": "It reveals whether the claims conflict once their meanings are explicit; substantive disagreements may remain.",
+    "5.2.9": "Denotation concerns a term’s referent or literal content in context; connotation concerns associated meanings and feelings. A stipulation proposes usage and need not be a dictionary definition.",
+    "5.2.17": "Weather concerns short-term atmospheric conditions; climate describes their long-term patterns, variability and extremes.",
+    "5.3.7": "<details><summary>Answer:</summary>Chemical substances include natural and synthetic elements and compounds. The word does not imply artificial origin or harm, and not everything is a chemical.</details>",
+    "5.3.9": "<details><summary>Answer:</summary>For a constant force, W = Fd cos θ; W = Fd is the aligned special case. In general work sums the force component along the path.</details>",
+    "5.3.11": "<details><summary>Answer:</summary>An ideal stationary wall has no displacement at the point of the push, so that push does no mechanical work on it. The person can still consume energy.</details>",
+    "5.3.15": "<details><summary>Answer:</summary>Definitions clarify which claims are being made; they cannot automatically settle factual, moral or category disagreements.</details>",
+    "6.1.9": "How can participants clarify different definitions without requiring premature agreement on one?",
+    "6.1.15": "If “nomological density” is used to describe interconnected lawlike claims, what definition and example would be needed before relating it to semantics?",
+    "6.2.7": "How can education emphasize critical thinking about language?",
+    "6.2.9": "When can definitions help bridge ideological differences, and when do conflicting evidence or values remain?",
+    "6.2.10": "How could language systems ask for clarification and represent uncertainty instead of assuming ambiguous terms have one meaning?"
+  },
+  "countChecks": [
+    {
+      "name": "three complete annotated lists",
+      "selector": "#prompt-2 .original-response > ol",
+      "child": "li",
+      "expected": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "name": "all source quiz disclosures",
+      "selector": "#prompt-5 .original-response",
+      "child": "details",
+      "recursive": true,
+      "expected": [
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "fifteen discussions each including source merged item",
+      "selector": "#prompt-6 .original-response > ol",
+      "child": "li",
+      "expected": [
+        15,
+        15,
+        15
+      ]
+    }
+  ],
+  "listItemContinuations": {
+    "6.2.7": "Can a precise discussion also be lively and creative? Challenge the assumption that clarity makes discussion sterile."
+  },
+  "leadingTextReplacements": {
+    "1.1.9": "Scientific context: A scientific theory is an explanatory framework, and established theories such as evolution have substantial evidence. The label alone is not a guarantee of truth. The following exchange may involve both word usage and disagreement about evidence.",
+    "1.1.14": "Collective autonomy: Another use concerns a community’s self-government. This can coexist with individual liberty in many societies; it should not be assigned to an entire “collectivist” culture. The following interpretations can also reflect a real disagreement over priorities.",
+    "1.1.19": "Origin versus health: “Natural” has context-dependent uses. Even where it describes origin, safety does not follow from that description. The following exchange includes an unsupported health inference, not necessarily only a word misunderstanding.",
+    "1.3.15": "Business success: The following speakers use different metrics. If they agree on performance data, there is no factual conflict about those data; a substantive disagreement over which goals matter may remain.",
+    "1.3.18": "Free healthcare: The following statements can both be true: no direct patient charge and a cost paid through taxes. Clarification does not settle whether that funding arrangement is fair or effective.",
+    "1.3.21": "AI intelligence: Separate task performance, understanding and consciousness. Definitional differences can obscure factual uncertainty about capacities; choosing a definition does not establish whether consciousness is present."
+  },
+  "trailingTextReplacements": {
+    "1.1.9": {
+      "before": "Explanation: Person A is using “theory” in the everyday sense, implying it is an unproven idea. Person B is using “theory” in the scientific sense, where it represents a robust and extensively validated explanation.",
+      "after": "Explanation: Distinguish everyday conjecture from a scientific explanatory framework. The scientific label alone does not establish evidential strength, and the speakers may also disagree about the actual evidence."
+    },
+    "1.1.14": {
+      "before": "Explanation: Person A views freedom as personal liberty, while Person B sees it as collective autonomy. They are not necessarily disagreeing on facts but on their interpretation of “freedom.”",
+      "after": "Explanation: Individual liberty and collective self-government are different aspects of freedom. Clarifying them may reveal a substantive conflict over priorities rather than resolve the whole disagreement."
+    },
+    "1.1.19": {
+      "before": "Explanation: Person A interprets “natural” as a health claim, influenced by marketing language. Person B uses a more literal interpretation, recognizing that natural substances can also be harmful.",
+      "after": "Explanation: The exchange combines an ambiguous origin label with a health inference. Even an agreed definition of natural would not establish that the product is safe."
+    },
+    "1.3.15": {
+      "before": "The disagreement here isn’t about facts, but about how “success” is defined. The employee is using time and budget metrics, while the manager is focused on financial returns.",
+      "after": "Explanation: On agreed performance data, the speakers use different success criteria. Their disagreement over which objectives should govern evaluation may remain substantive."
+    },
+    "1.3.18": {
+      "before": "This disagreement stems from different interpretations of “free”. Politician A means free at the point of use, while Politician B is considering the overall cost to society.",
+      "after": "Explanation: No direct charge to a patient is compatible with a public cost financed through taxes. These meanings can resolve the verbal conflict while leaving factual and policy questions about cost, access and fairness."
+    },
+    "1.3.21": {
+      "before": "This disagreement arises from different definitions of “intelligence”. The researcher might be referring to problem-solving capabilities, while the philosopher is considering deeper aspects of cognition and self-awareness.",
+      "after": "Explanation: Clarify whether intelligence refers to task performance, understanding or consciousness. The terminology can obscure factual disagreements, and a definition alone cannot resolve claims about an AI system’s capacities."
+    }
+  }
+}

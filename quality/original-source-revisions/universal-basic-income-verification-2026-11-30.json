@@ -1,0 +1,66 @@
+{
+  "pagePath": "/economics/universal-basic-income/",
+  "sourceSha256": "fbb5cdb3dfec2e29d3090e3b7f78f3e24b2831397a5758b577d42dfd39e8562c",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 5,
+  "modelResponses": 5,
+  "blocksRetainedVerbatim": 139,
+  "tableCellsExplicitlyRevised": 11,
+  "blocksExplicitlyRevised": 64,
+  "bareAnswersExplicitlyRevised": 4,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "full quiz disclosures": [
+      10
+    ],
+    "complete score table": [
+      6
+    ],
+    "all discussion headings": [
+      20
+    ]
+  },
+  "sha256": "860e98518c2d50c71a721dc5fb3d332e1678e29392850e50b6fe38601d3245d8",
+  "sourceReadingCoverage": {
+    "indexedLines": 149,
+    "ranges": [
+      [
+        1,
+        149
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/universal-basic-income-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 204,
+    "ranges": [
+      [
+        1,
+        204
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/universal-basic-income-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Universal Basic Income",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "income",
+    "method",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:11:27.888592+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

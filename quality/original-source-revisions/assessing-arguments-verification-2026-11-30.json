@@ -1,0 +1,67 @@
+{
+  "pagePath": "/rational-thought/assessing-arguments/",
+  "sourceSha256": "0bec7f2c04692f93ddd9c04e5715ad00158d1cbec4e0417c5e26b34a7a66fa44",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 70,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 54,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "full quizzes and keys": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "full discussions": [
+      15,
+      15
+    ]
+  },
+  "sha256": "5243fb05ad447efd695dcb1803e24699db5e683aeb757f42c159c67091c75532",
+  "sourceReadingCoverage": {
+    "indexedLines": 148,
+    "ranges": [
+      [
+        1,
+        148
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/assessing-arguments-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 193,
+    "ranges": [
+      [
+        1,
+        193
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/assessing-arguments-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Assessing Arguments",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "rebuttal",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:45:16.205008+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

@@ -309,6 +309,23 @@ def edited_column(original, n, c, config):
             for child in children[:boundary]:
                 child.extract()
             node.insert(0, config['leadingTextReplacements'][key] + '\n')
+        if key in config.get('trailingTextReplacements', {}):
+            # Some source examples place their explanation after a nested
+            # dialogue list. Revise that explanation without losing the turns.
+            item = config['trailingTextReplacements'][key]
+            children = list(node.contents)
+            boundary = max(i for i, child in enumerate(children)
+                           if getattr(child, 'name', None) in ('ul', 'ol'))
+            tail = children[boundary + 1:]
+            assert all(getattr(child, 'name', None) not in TAGS
+                       and not getattr(child, 'find_all', lambda *a: [])(TAGS)
+                       for child in tail), ('Trailing edit would remove source descendants', key)
+            before = ''.join(child.get_text() if hasattr(child, 'get_text') else str(child)
+                             for child in tail).strip()
+            assert before == item['before'], ('Trailing source text mismatch', key)
+            for child in tail:
+                child.extract()
+            node.append('\n' + item['after'])
         if key in config['replacements']:
             assert not node.find_all(TAGS), ('Replacement would remove source descendants', key)
             node.clear()
@@ -319,6 +336,7 @@ def edited_column(original, n, c, config):
             node = col.select_one(f'[data-source-node="{key}"]')
             assert node is not None and node.get_text() == value
             assert key not in config['replacements'] and key not in config.get('leadingTextReplacements', {})
+            assert key not in config.get('trailingTextReplacements', {})
             node['class'] = ['original-curator-prompt']
             label = BeautifulSoup('<h4>Curator follow-up · original wording</h4>', 'html.parser').h4
             node.insert_before(label)
@@ -735,7 +753,8 @@ def verify(config, rendered):
             for old, want, got in zip(readable_math(col, config).find_all(TAGS), expected_nodes, actual_nodes):
                 key = got['data-source-node']
                 assert str(got) == str(want), key
-                if key in config['replacements'] or key in config.get('leadingTextReplacements', {}):
+                if (key in config['replacements'] or key in config.get('leadingTextReplacements', {})
+                        or key in config.get('trailingTextReplacements', {})):
                     used.add(key)
                     changed += 1
                 else:
@@ -780,7 +799,9 @@ def verify(config, rendered):
                 clone = copy.deepcopy(actual)
                 clone.find('h3', recursive=False).decompose()
                 assert '\n'.join(line.rstrip() for line in str(clone).splitlines()) == '\n'.join(line.rstrip() for line in str(expected).splitlines()), (n, c, 'complete response mismatch')
-    edits = set(config['replacements']) | set(config.get('leadingTextReplacements', {})) | set(config.get('tableCellReplacements', {})) | set(config.get('bareAnswerReplacements', {}))
+    edits = (set(config['replacements']) | set(config.get('leadingTextReplacements', {}))
+             | set(config.get('trailingTextReplacements', {}))
+             | set(config.get('tableCellReplacements', {})) | set(config.get('bareAnswerReplacements', {})))
     assert used == edits, ('Unused edits', edits - used)
     if config.get('mathImageText'):
         assert {im.get('alt', '') for _, cols in original for col in cols for im in col.select('img.latex')} == set(config['mathImageText'])

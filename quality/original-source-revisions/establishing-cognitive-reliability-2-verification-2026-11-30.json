@@ -1,0 +1,70 @@
+{
+  "pagePath": "/epistemology/establishing-cognitive-reliability-2/",
+  "sourceSha256": "32fd7361aba4c67997ffb61bd140aefb2afaba36d399e932c07e6a603540f1fe",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 146,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 99,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "all quiz questions and keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "all discussion questions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "93bee1da6ac4472bbf3e148ba76d7df9af0bff2accb96e6cfda18b9c69aa92ea",
+  "sourceReadingCoverage": {
+    "indexedLines": 275,
+    "ranges": [
+      [
+        1,
+        275
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/establishing-cognitive-reliability-2-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 224,
+    "ranges": [
+      [
+        1,
+        224
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/establishing-cognitive-reliability-2-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Establishing Cognitive Reliability (#2)",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "likelihood",
+    "convergence",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:15:22.460597+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

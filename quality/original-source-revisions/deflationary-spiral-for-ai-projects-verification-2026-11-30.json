@@ -1,0 +1,71 @@
+{
+  "pagePath": "/economics/deflationary-spiral-for-ai-projects/",
+  "sourceSha256": "4796b7c36bc241c9ccca219805869eaee63bb5699467bcc8ba1035b268ad4b3c",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 14,
+  "modelResponses": 14,
+  "blocksRetainedVerbatim": 254,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 139,
+  "bareAnswersExplicitlyRevised": 18,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "all original quiz disclosures": [
+      9,
+      9,
+      10
+    ],
+    "both discussion lists": [
+      15,
+      15
+    ],
+    "original steady-state equation graphic": [
+      1
+    ]
+  },
+  "sha256": "6d27bb4ef56eaf692cee20d0030e4c658efd5e154d2ebbc0fbf68a2eb4155a60",
+  "sourceReadingCoverage": {
+    "indexedLines": 342,
+    "ranges": [
+      [
+        1,
+        342
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/deflationary-spiral-for-ai-projects-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 208,
+    "ranges": [
+      [
+        1,
+        208
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/deflationary-spiral-for-ai-projects-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Deflationary Spiral for AI Projects",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "model",
+    "timing",
+    "quiz",
+    "discussion",
+    "wrong original equation image source"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:37:43.291068+00:00",
+  "sourceImageEvidence": "quality/original-source-revisions/deflationary-spiral-for-ai-projects-image-evidence-2026-11-30.json",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

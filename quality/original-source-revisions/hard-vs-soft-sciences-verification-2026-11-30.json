@@ -1,0 +1,92 @@
+{
+  "pagePath": "/philosophy-of-science/hard-vs-soft-sciences/",
+  "sourceSha256": "56c66656b947c09552e900f4c0ca946131f050968252996557706d36c12df69c",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 146,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 98,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section5 lists": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      10,
+      10,
+      10
+    ],
+    "section6 lists": [
+      15,
+      15
+    ]
+  },
+  "sha256": "26fd55670904d808d827518fb16a44a3d0b396b2db7c836ee0c0f20934780d1e",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Hard vs Soft Sciences",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "definition",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 278,
+    "ranges": [
+      [
+        1,
+        95
+      ],
+      [
+        96,
+        185
+      ],
+      [
+        186,
+        278
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/hard-vs-soft-sciences-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 270,
+    "ranges": [
+      [
+        1,
+        70
+      ],
+      [
+        71,
+        170
+      ],
+      [
+        171,
+        270
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/hard-vs-soft-sciences-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:15:19.529623+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

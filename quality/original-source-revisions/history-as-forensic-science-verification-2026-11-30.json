@@ -1,0 +1,70 @@
+{
+  "pagePath": "/philosophy-of-science/history-as-forensic-science/",
+  "sourceSha256": "cca990b8b2952ff46df2d9866f90f5da30a1b5ca14c476e523a9d0d351714ffe",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 220,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 99,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "three quizzes and end keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "three discussion lists": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "1b0315c23bea9d1d82e694e7e258fde8e3bdcdfec449032731ece2cfbd6dc978",
+  "sourceReadingCoverage": {
+    "indexedLines": 304,
+    "ranges": [
+      [
+        1,
+        304
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/history-as-forensic-science-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 225,
+    "ranges": [
+      [
+        1,
+        225
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/history-as-forensic-science-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "History as Forensic Science",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "tools",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:19:15.875681+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

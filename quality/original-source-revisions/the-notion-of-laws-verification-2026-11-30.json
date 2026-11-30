@@ -1,0 +1,70 @@
+{
+  "pagePath": "/philosophy-of-science/the-notion-of-laws/",
+  "sourceSha256": "352f71593f19cc48a91ee2d0f3223f9a9c47035d0c6360d172c0de190a0d5273",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 152,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 86,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "three ten-item quizzes and keys": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "three fifteen-item discussions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "335e14a1e9a3bb71c6189e5c7858c0c335b4a30700c2e6ce3d55458e7625957e",
+  "sourceReadingCoverage": {
+    "indexedLines": 329,
+    "ranges": [
+      [
+        1,
+        329
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-notion-of-laws-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 266,
+    "ranges": [
+      [
+        1,
+        266
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/the-notion-of-laws-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "The Notion of Laws",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "history",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:29:59.003201+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

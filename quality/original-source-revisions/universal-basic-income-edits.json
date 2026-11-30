@@ -1,0 +1,142 @@
+{
+  "pageFile": "economics/universal-basic-income/index.html",
+  "wordpressId": 13866,
+  "snapshot": "universal-basic-income-wordpress-13866.html",
+  "sourceUrl": "http://byteseismic.com/2024/10/16/universal-basic-income/",
+  "sourceLabel": "Original WordPress conversation, 2024-10-16",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-11-30",
+  "sourceSha256": "fbb5cdb3dfec2e29d3090e3b7f78f3e24b2831397a5758b577d42dfd39e8562c",
+  "modelLabels": [
+    "ChatGPT"
+  ],
+  "headings": [
+    "Based on this report, provide scores for the effects of the UBI experiment.",
+    "Provide a description of the study’s method, scope, and limitations.",
+    "Provide recommendations for methods, scope, and variables in future UBI studies.",
+    "Quiz",
+    "Provide 20 discussion questions relevant to the content above."
+  ],
+  "introHeading": "Universal Basic Income",
+  "intro": "The curator asks for scores, methods and future-study recommendations for a guaranteed-income experiment. This revision preserves the original July 2024 report context, labels the unsupported scores, distinguishes experimental estimates from welfare judgments, and notes that later versions report different estimates.",
+  "description": "Original guaranteed-income experiment discussion, with versioned evidence, corrected income and causal interpretations, methods, quiz and twenty discussion questions.",
+  "highlights": [],
+  "replacements": {
+    "1.1.1": "The requested scores need a stated objective, rubric and weights. The original 85, 75, 80, 55 and 65 out of 100 were unsupported editorial judgments, not study estimates, confidence levels or measured success rates. They remain labeled below for fidelity, but should not be used as evidence. The empirical figures here describe the <a href=\"https://byteseismic.wordpress.com/wp-content/uploads/2024/10/ubi-study.pdf\">July 2024 working-paper copy linked by the curator</a>. Later versions differ: the <a href=\"https://academic.oup.com/qje/article/141/4/2675/8761769\">2026 journal abstract</a> reports about $1,900 less annual income excluding transfers and a 4.2-percentage-point participation reduction. Do not mix versions. This targeted, temporary guaranteed-income trial did not test a permanent, tax-financed universal program.",
+    "1.1.3": "Original score: 85/100 — unsupported; no defensible numerical welfare score is established.",
+    "1.1.5": "July 2024 estimate: 2.0 percentage points less labor-market participation relative to the control group, not a 2% relative reduction.",
+    "1.1.6": "July 2024 estimate: 1.3–1.4 fewer work hours per week relative to the control group.",
+    "1.1.7": "The report also estimated reduced partner/household work. Some household-hours analyses were not prespecified and were sensitive to multiple-testing adjustment; they should not all be treated as equally certain.",
+    "1.1.8": "Assessment: Less paid work can represent a valued use of time as well as reduced earnings. Hours measure labor input, not productivity per hour or overall welfare. A value judgment needs explicit weights for those outcomes and the program’s costs.",
+    "1.1.10": "Original score: 75/100 — unsupported; the report supplies no such scoring scale.",
+    "1.1.12": "July 2024 estimate: individual income excluding the program payments was about $1,500 per year lower than the control group. It was not a $1,500 fall in total resources including the transfer.",
+    "1.1.13": "The roughly $4,100 household-income estimate also excludes program transfers and may overstate the decline. The authors’ adjustment using the individual-income reporting discrepancy yielded about $2,500. These are different measures, not interchangeable precise totals.",
+    "1.1.14": "The paper discusses increased consumption and limited asset accumulation using related evidence. That pattern does not establish poor planning or a propensity to waste money.",
+    "1.1.15": "The treatment-control transfer difference was $950 per month, or $11,400 per year. Subtracting the approximate $1,500 non-transfer individual-income reduction gives about $9,900 before other relevant adjustments; this arithmetic is not a comprehensive net-welfare calculation. Spending does not itself “offset” lost income—the transfer adds resources.",
+    "1.1.17": "Original score: 80/100 — unsupported; time-use estimates do not supply a measured welfare score.",
+    "1.1.21": "Assessment: The largest measured time-use increase was leisure. This does not by itself demonstrate improved psychological well-being, nor show that leisure lacks value. Little detected change in some other activities is an outcome estimate, not proof that no participant used time for care or education.",
+    "1.1.23": "Original score: 55/100 — unsupported; no scoring rubric was supplied.",
+    "1.1.25": "No substantive improvement was detected in measured job-quality dimensions; the authors report confidence intervals excluding even small improvements for some measures. This is stronger than merely an imprecise null, but is not a claim about every possible job outcome.",
+    "1.1.26": "Entrepreneurial orientation and intentions increased, without a statistically significant increase in actual entrepreneurial activity during the observed period.",
+    "1.1.28": "Assessment: Interest is not business formation or future success. Longer-term benefits remain a possibility to study, not a result established by this trial.",
+    "1.1.30": "Original score: 65/100 — unsupported; no demonstrated numerical assessment follows.",
+    "1.1.32": "No statistically significant reduction was found in measured self-reported employment barriers.",
+    "1.1.33": "In the July 2024 report, the average non-employment spell was estimated to be 1.1 months longer. Non-employment includes more than unemployment as conventionally defined; the concepts should not be substituted.",
+    "1.1.35": "Assessment: Longer non-employment and altered job search do not demonstrate better matching or permanent detachment. Follow-up would need to test those competing possibilities.",
+    "1.1.38": "Labor supply: Estimated paid-work reductions are one consequence to weigh, not a direct measurement of productivity or policy failure.",
+    "1.1.39": "Income and finance: Include the transfers when discussing resources; distinguish cash flow, consumption, debt and wealth. Do not infer poor financial planning from limited saving.",
+    "1.1.40": "Time use: Increased leisure may be valuable, but its welfare effect needs a stated criterion and appropriate evidence.",
+    "1.1.41": "Employment quality: The measured quality improvements were absent or tightly bounded; entrepreneurial intentions do not substitute for realized outcomes.",
+    "1.1.42": "Long-term effects: A three-year, temporary transfer cannot settle lifetime employment or permanent-program effects.",
+    "1.1.43": "The report supports a profile of outcomes with uncertainty, not the original arbitrary scorecard. A defensible future scoring exercise would state its welfare criterion, normalize outcomes transparently, incorporate uncertainty and show how different weights change the result.",
+    "2.1.2": "The randomized controlled trial assigned 1,000 eligible adults to $1,000 monthly and 2,000 to $50 monthly for three years beginning in November 2020. Eligibility included ages 21–40 and 2019 household income no greater than 300% of the Federal Poverty Level (FPL). This identifies the effect of the $950 monthly contrast for this sample, not cash versus no cash or a universal entitlement.",
+    "2.1.5": "Time diaries: The methods section specifies a randomly selected weekday and weekend day each month. Participants reported their previous 24 hours through an app. “Bimonthly” is ambiguous and is replaced here by the stated schedule.",
+    "2.1.11": "The second-stage allocation used blocks and balance constraints. A small number of people who knew one another or shared an address were grouped into assignment clusters, with corresponding clustered standard errors; this was not a nationwide community-randomized trial.",
+    "2.1.20": "Locations: Ten counties in north-central Texas, including Dallas, and nine in northern Illinois, including Chicago, covering urban, suburban and rural areas.",
+    "2.1.21": "Population: Eligible low-income adults, with sampling targets favoring lower-income groups. Some households receiving specified disability benefits or living in subsidized housing were excluded to avoid benefit losses, limiting generalizability.",
+    "2.1.31": "Response rates were about 97% at midline and 96% at endline for the main surveys; those figures are not completion rates for every diary or monthly module. Attrition matters when missingness differs with treatment and potential outcomes.",
+    "2.1.33": "Known transfer duration can shape behavior, including anticipation of its end. That is part of the effect of a temporary program, not automatically bias in estimating that program’s effect.",
+    "2.1.35": "The measured null or tightly bounded effects inform these outcomes in this program. They do not establish that every universal or permanent design would have identical effects.",
+    "2.1.39": "The pandemic and recovery shaped the setting for both randomized groups. A common shock does not by itself confound their causal comparison. It can affect how results generalize to other periods, and differential missingness or spillovers remain separate concerns.",
+    "2.1.43": "The trial supplies credible evidence for a temporary transfer contrast in a selected population. Universal coverage, tax financing, price and wage changes at scale, benefit interactions and permanent-duration expectations were not experimentally identified. Later report versions also change estimates, so cite the version used.",
+    "3.1.4": "Recommendation: Prespecify follow-up after payments end, distinguish temporary from continuing-transfer designs, and budget for maintaining contact and assessing selective attrition.",
+    "3.1.7": "Recommendation: Select sites and participants to address explicit external-validity questions, with power calculations for prespecified subgroup comparisons. A larger convenience sample alone is not representative.",
+    "3.1.9": "Rationale: People’s circumstances change, and these changes can be outcomes of the transfer itself. A conventional randomized design can still estimate effects and prespecified variation over time.",
+    "3.1.10": "Recommendation: Do not move participants between groups because of post-treatment employment or family changes. Retain intention-to-treat analysis. A genuinely adaptive or sequential design requires a prespecified allocation rule, appropriate estimand and analysis, and ethical review.",
+    "3.1.12": "Rationale: Replication across settings can test external validity. A common external event does not automatically invalidate randomization.",
+    "3.1.13": "Recommendation: Triangulate with policy changes or other credible natural experiments only when their causal assumptions are defensible. Comparing unrelated assistance programs is not automatically a natural experiment.",
+    "3.1.27": "Recommendation: Use validated well-being and social-connection measures with a prespecified analysis. First inventory outcomes already collected or published in companion studies rather than assume the original research omitted them.",
+    "3.1.35": "Rationale: Financial decisions require separate measures of consumption, liquid savings, debt and net worth. Limited net saving does not establish irresponsible spending.",
+    "3.1.39": "Recommendation: Extend job-quality follow-up and use comparable measures; the original paper already collected detailed amenities, satisfaction and wage information.",
+    "3.1.45": "Rationale: Devices can measure some movement or physiological signals, but do not directly measure productivity, welfare or the meaning of an activity. They also introduce missing-data and validation problems.",
+    "3.1.46": "Recommendation: Use optional, validated devices only when the research benefit justifies privacy and participation burdens. Minimize collection and protect people who decline; retain suitable alternatives.",
+    "3.1.49": "Recommendation: Combine short surveys, validated diary methods and carefully designed behavioral tasks. Participation incentives and device access can themselves affect measurement and selection.",
+    "3.1.59": "Recommendation: A small individual-level trial cannot identify national inflation, growth or tax-financing effects. Use appropriately designed saturation or area-level studies for spillovers and transparent models for broader fiscal scenarios, reporting assumptions and uncertainty.",
+    "3.1.61": "Rationale: Less commuting could lower emissions, while increased consumption could raise them. Neither the net direction nor its size follows from reduced paid work alone.",
+    "4.1.2": "#3: What change in labor participation did the July 2024 version report, and in what units?",
+    "4.1.4": "#5: What reduction in weekly work hours did the July 2024 version report?",
+    "4.1.5": "#6: What geographic areas did the study cover?",
+    "4.1.6": "#7: How did entrepreneurial intentions differ from observed activity?",
+    "5.1.1": "How did the July 2024 treatment-control labor-participation estimate differ from later versions, and why must a citation specify its version?",
+    "5.1.9": "How should leisure, unpaid care, education and paid work be valued without assuming that only paid or formally educational activity matters?",
+    "5.1.15": "What do the job-quality estimates and their confidence intervals establish, and which longer-term questions remain open?",
+    "5.1.17": "Why should increased entrepreneurial intention not be counted as established business formation or future success?",
+    "5.1.19": "How does a common pandemic shock affect external validity differently from confounding a randomized comparison?",
+    "5.1.23": "How do benefit protections and exclusions in this trial limit predictions about a nationwide program interacting with existing benefits?",
+    "5.1.27": "When would a prespecified adaptive design be useful, and why would ad hoc reassignment after employment changes undermine interpretation?",
+    "5.1.33": "Which outcomes can devices validly measure, and when would privacy, consent or missing-data costs outweigh their benefit?"
+  },
+  "countChecks": [
+    {
+      "name": "full quiz disclosures",
+      "selector": "#prompt-4 .original-response",
+      "child": "details",
+      "recursive": true,
+      "expected": [
+        10
+      ]
+    },
+    {
+      "name": "complete score table",
+      "selector": "#prompt-1 table",
+      "child": "tr",
+      "recursive": true,
+      "expected": [
+        6
+      ]
+    },
+    {
+      "name": "all discussion headings",
+      "selector": "#prompt-5 .original-response > ol",
+      "child": "li",
+      "expected": [
+        20
+      ]
+    }
+  ],
+  "preambleHeadingIndexes": [
+    0
+  ],
+  "tableCellReplacements": {
+    "1.1.table0.0.1": "Original score, not validated",
+    "1.1.table0.1.1": "85/100 — unsupported",
+    "1.1.table0.1.2": "Reduced paid work relative to controls; welfare interpretation depends on values and costs.",
+    "1.1.table0.2.1": "75/100 — unsupported",
+    "1.1.table0.2.2": "Non-transfer income fell; program payments increased resources. Do not infer poor planning.",
+    "1.1.table0.3.1": "80/100 — unsupported",
+    "1.1.table0.3.2": "More leisure; a psychological or overall welfare gain does not follow from time use alone.",
+    "1.1.table0.4.1": "55/100 — unsupported",
+    "1.1.table0.4.2": "No substantive measured job-quality improvement; intentions did not establish more business formation.",
+    "1.1.table0.5.1": "65/100 — unsupported",
+    "1.1.table0.5.2": "Longer non-employment spells; lasting matching or detachment effects remain unresolved."
+  },
+  "bareAnswerReplacements": {
+    "4.1.answer2": "2.0 percentage points relative to controls; this is not a 2% relative change, and later versions report different estimates.",
+    "4.1.answer5": "Counties around and including Dallas in north-central Texas and Chicago in northern Illinois, with urban, suburban and rural participants.",
+    "4.1.answer6": "Intentions and orientation increased, but a statistically significant increase in business activity was not detected.",
+    "4.1.answer9": "About 97% for the main midline survey, not every monthly survey or diary."
+  },
+  "leadingTextReplacements": {
+    "5.1.8": "Valuing leisure and other time uses"
+  }
+}

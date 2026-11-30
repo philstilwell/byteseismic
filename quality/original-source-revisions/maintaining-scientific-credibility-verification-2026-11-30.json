@@ -1,0 +1,62 @@
+{
+  "pagePath": "/political-philosophy/maintaining-scientific-credibility/",
+  "sourceSha256": "1072d5da582ff447ddb64384e0eb371def6b8006fd37bce763864569ef726ae4",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 262,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 2,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz question and answer disclosures": [
+      10,
+      10,
+      10
+    ]
+  },
+  "sha256": "11bc8a459eba283be33e24135841a7c27a2f2a2533b724823ee66a75edca1186",
+  "sourceReadingCoverage": {
+    "indexedLines": 348,
+    "ranges": [
+      [
+        1,
+        348
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/maintaining-scientific-credibility-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 254,
+    "ranges": [
+      [
+        1,
+        254
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/maintaining-scientific-credibility-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Maintaining Scientific Credibility",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "history",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:34:04.412461+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

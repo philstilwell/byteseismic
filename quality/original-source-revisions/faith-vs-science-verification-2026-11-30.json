@@ -1,0 +1,74 @@
+{
+  "pagePath": "/epistemology/faith-vs-science/",
+  "sourceSha256": "c606d4d3fe9acfa5866804efa9b08bff606d6ab7931cb37cd17c01f84a5a4561",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 113,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 90,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz questions and keys": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      8,
+      8,
+      8
+    ],
+    "all discussion lists": [
+      15,
+      15
+    ]
+  },
+  "sha256": "22c5326aadbd26e1a761b5b8ee659c6df4266bd012a48169ca3461493796e38e",
+  "sourceReadingCoverage": {
+    "indexedLines": 225,
+    "ranges": [
+      [
+        1,
+        225
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/faith-vs-science-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 245,
+    "ranges": [
+      [
+        1,
+        245
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/faith-vs-science-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Faith vs Science",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "NOMA",
+    "causation",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:18:20.021804+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

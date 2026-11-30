@@ -1,0 +1,72 @@
+{
+  "pagePath": "/political-philosophy/metrics-for-cultural-comparisons/",
+  "sourceSha256": "f4eb9aa6e1d40b9f167b4c0476573ea4885b1ed47c16c55301e1d9e6c39da7b0",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 175,
+  "tableCellsExplicitlyRevised": 18,
+  "blocksExplicitlyRevised": 106,
+  "bareAnswersExplicitlyRevised": 6,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "complete metric tables including headers": [
+      16,
+      8,
+      9
+    ],
+    "complete quiz disclosures": [
+      10,
+      10,
+      10
+    ],
+    "discussion sets": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "482359ab2e1b9ae58bdc182edf8f07cb5c85fbbece8d2e1fe7b49f8d3119769d",
+  "sourceReadingCoverage": {
+    "indexedLines": 367,
+    "ranges": [
+      [
+        1,
+        367
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/metrics-for-cultural-comparisons-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 291,
+    "ranges": [
+      [
+        1,
+        291
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/metrics-for-cultural-comparisons-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Metrics for Cultural Comparisons",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "table",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:38:04.708278+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

@@ -1,0 +1,70 @@
+{
+  "pagePath": "/economics/salaries-and-public-judgment/",
+  "sourceSha256": "e91c5bd06b85e6268573d267af941bf03dc23717b8ba7648d6a8c13ed63f8180",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 240,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 114,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz questions and answer lists": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "three full discussions": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "3dc0aa3c9a7624235c98c4bb365f234e522593aa3096ac6092ed93233393cf54",
+  "sourceReadingCoverage": {
+    "indexedLines": 345,
+    "ranges": [
+      [
+        1,
+        345
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/salaries-and-public-judgment-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 209,
+    "ranges": [
+      [
+        1,
+        209
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/salaries-and-public-judgment-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Salaries and Public Judgment",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "principle",
+    "syllogism",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:08:14.275250+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

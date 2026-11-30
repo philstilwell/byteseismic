@@ -1,0 +1,65 @@
+{
+  "pagePath": "/rational-thought/argument-1-miraculous-event/",
+  "sourceSha256": "f9d22da0461e699126e1894e36620b64990df411d26712680d3ee5fec4143260",
+  "originalPrompts": 7,
+  "curatorProsePrompts": 1,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 91,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 94,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz and answer sets": [
+      10,
+      10,
+      10
+    ],
+    "discussion sets": [
+      15
+    ]
+  },
+  "sha256": "32aeff2afac60806c464806b0db8f10e3211f1520724835296944c8dee36000e",
+  "sourceReadingCoverage": {
+    "indexedLines": 244,
+    "ranges": [
+      [
+        1,
+        244
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/argument-1-miraculous-event-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 220,
+    "ranges": [
+      [
+        1,
+        220
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/argument-1-miraculous-event-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Argument #1: Miraculous Event",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "curator correction",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:43:35.733699+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

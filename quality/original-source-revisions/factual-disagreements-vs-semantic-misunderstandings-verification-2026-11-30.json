@@ -1,0 +1,74 @@
+{
+  "pagePath": "/rational-thought/factual-disagreements-vs-semantic-misunderstandings/",
+  "sourceSha256": "a9b4b959b68d32bc46a1dec85bf4185f41acc24d216c9d9f79de5c7ffa779178",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 18,
+  "modelResponses": 18,
+  "blocksRetainedVerbatim": 254,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 93,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": false,
+  "explicitListItemSplits": [
+    "6.2.7"
+  ],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "three complete annotated lists": [
+      10,
+      10,
+      10
+    ],
+    "all source quiz disclosures": [
+      10,
+      9,
+      10
+    ],
+    "fifteen discussions each including source merged item": [
+      15,
+      15,
+      15
+    ]
+  },
+  "sha256": "0a20da4a2e56715027d9296a917a85adb7ce640832f08f36adb2a76e8eeb7af2",
+  "sourceReadingCoverage": {
+    "indexedLines": 353,
+    "ranges": [
+      [
+        1,
+        353
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/factual-disagreements-vs-semantic-misunderstandings-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 243,
+    "ranges": [
+      [
+        1,
+        243
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/factual-disagreements-vs-semantic-misunderstandings-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Factual Disagreements vs Semantic Misunderstandings",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "semantic distinction",
+    "dialogue turn",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:32:04.256063+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

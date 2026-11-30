@@ -1,0 +1,73 @@
+{
+  "pagePath": "/philosophy-of-science/inductive-density/",
+  "sourceSha256": "66dc4aa26b13c43ee9d83f7d0f5897eb4daf6d0263a8eedfd16d2d1c09787e5f",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 124,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 73,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "quiz and end answer lists": [
+      2,
+      2,
+      3,
+      7,
+      7,
+      7
+    ],
+    "discussion lists": [
+      15,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "sha256": "d48bd5e7bd0243baed106b124d181018d3c81c9989c50379d8e53dce22893607",
+  "sourceReadingCoverage": {
+    "indexedLines": 256,
+    "ranges": [
+      [
+        1,
+        256
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/inductive-density-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 273,
+    "ranges": [
+      [
+        1,
+        273
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/inductive-density-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Inductive Density",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "narrative",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:22:17.047974+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

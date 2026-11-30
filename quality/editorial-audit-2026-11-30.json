@@ -1,0 +1,1955 @@
+{
+  "date": "2026-11-30",
+  "status": "All twenty assigned pages fully source-read, individually revised, fidelity-verified and isolated-build-verified; publication checked separately by the daily gate.",
+  "pages": [
+    {
+      "title": "Preferences = Pleasures?",
+      "pagePath": "/philosophy-of-mind/preferences-pleasures/",
+      "source": "http://byteseismic.com/2024/05/03/preferences-pleasures/",
+      "wordpressId": 7927,
+      "decisions": [
+        "Read complete WordPress source and current composite; restored six top-level prompts, full three preambles, embedded curator question, twelve separate response columns, two ten-item quizzes/keys and two fifteen-question discussion lists.",
+        "Revised each argument in response to broad definition of pleasure: immediate sacrifice, abstract thought, social duty and delayed gratification do not refute that definition. Kept curator stance intact, made models concede invalid counterexamples.",
+        "Separated psychological hedonism from ethical hedonism, utilitarianism and psychological egoism; distinguished causal motive from subsequent satisfaction and wanting from liking, with research link.",
+        "Answered request for a legitimate calculus with a separately weighted outcome model, stating that logical specification is not empirical proof. Replaced pleasure/pain spectrum with compatible influences; rejected complexity/emergence as explanatory substitutes.",
+        "Repaired quiz premises, reversed social conformity wording, unsupported proof of nonhedonic motive, and dependent discussion questions; retained effective original prompts and examples."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-mind/preferences-pleasures/",
+        "sourceSha256": "860ec30d5c35821c49c3174e6d4a13db3723ddde891e64ec31b43ab452f8abd2",
+        "originalPrompts": 7,
+        "curatorProsePrompts": 1,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 56,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 84,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section5 ordered lists": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "section6 ordered lists": [
+            15,
+            15
+          ]
+        },
+        "sha256": "7d64385c2453c793937f2175cffd11d8956bee8c79889a3236937c71a1c82d8f",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Preferences = Pleasures?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "curator",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 219,
+          "ranges": [
+            [
+              1,
+              95
+            ],
+            [
+              96,
+              219
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/preferences-pleasures-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 280,
+          "ranges": [
+            [
+              1,
+              74
+            ],
+            [
+              75,
+              190
+            ],
+            [
+              191,
+              280
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/preferences-pleasures-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:07:18.301166+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Universal psychological hedonism remains disputed; no behavioral example here is claimed to settle it. Model with independently valued outcomes is a conceptual candidate, not a demonstrated neural mechanism."
+      ],
+      "supportingSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5171207/",
+        "https://www.gutenberg.org/ebooks/5682"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Confounding Variables",
+      "pagePath": "/philosophy-of-science/confounding-variables/",
+      "source": "http://byteseismic.com/2024/02/23/confounding-variables/",
+      "wordpressId": 968,
+      "decisions": [
+        "Restored six complete original prompts, twelve model responses, both seven-study sets, two seven-item quizzes with end keys and two fifteen-question discussion lists. Preserved source order and separate model attribution.",
+        "Distinguished causal confounding from outcome predictors, mediators, treatment variation and effect modification. Each study example now explains the relevant link to exposure or allocation as well as outcome; corrected the malformed mixed-language headings while retaining study topics.",
+        "Removed claims that randomization guarantees realized balance, PCA discovers hidden causes, or propensity matching controls unmeasured factors. Explained measured covariate limits, causal diagrams as assumptions, sensitivity analyses as robustness assessments, and internal versus external validity.",
+        "Corrected instrumental variable independence/exclusion requirements, parallel trends for difference-in-differences, limited fixed-effects claim, and inappropriate hypertension restriction example.",
+        "Repaired incorrect quiz definition and ambiguous age/diet options; revised dependent method questions and discussion premises. Retained useful original literature/expert/pilot advice and discussion topics."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-science/confounding-variables/",
+        "sourceSha256": "f5ee75145edcdaad385ac10f4d2cefb6522172efefaffc3c0a4832c4f02b38db",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 151,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 88,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section5 lists": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "section6 lists": [
+            15,
+            15
+          ]
+        },
+        "sha256": "707f6e87f5515d85c3a7e3f91aa2af0979eb66861f22ed5a5df3d0a7618b0ccb",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Confounding Variables",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "example",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 250,
+          "ranges": [
+            [
+              1,
+              90
+            ],
+            [
+              91,
+              170
+            ],
+            [
+              171,
+              250
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/confounding-variables-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 261,
+          "ranges": [
+            [
+              1,
+              75
+            ],
+            [
+              76,
+              165
+            ],
+            [
+              166,
+              261
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/confounding-variables-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:10:47.290398+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Hypothetical health studies illustrate design issues and do not assert clinical findings. Introductory methods summaries require study-specific assumptions; no universal adjustment recipe claimed."
+      ],
+      "supportingSources": [
+        "https://miguelhernan.org/whatifbook",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3725536/"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Hard vs Soft Sciences",
+      "pagePath": "/philosophy-of-science/hard-vs-soft-sciences/",
+      "source": "http://byteseismic.com/2024/04/02/hard-vs-soft-sciences/",
+      "wordpressId": 4933,
+      "decisions": [
+        "Restored all six prompts and twelve separate model responses, two twelve-entry terminology sets, two ten-item quizzes/keys and thirty discussion questions. Source ordering and requested continuum retained.",
+        "Reworked disciplinary continuum as an organizing comparison rather than a ranking of rigor, objectivity, complexity, or mathematical use. Restored humanities and observational astronomy; qualified social science experimentation and reciprocal explanatory levels.",
+        "Separated system coordinates, nuisance control, model parameters, and statistical residual degrees of freedom. Added n minus p example; rejected universal progression from quantitative certainty to statistics and acknowledged complexity within physics.",
+        "Corrected t-test qualifications, Pearson correlation, normal distribution, bounded-domain examples and unboundedness, causal versus associational regression, and null-hypothesis testing. Retained both original twelve-entry sets, explicitly qualifying higher/lower df entries.",
+        "Repaired dependent quiz premises and wrong Gemini sleep-duration answer; preserved source split ChatGPT quiz lists and ten-item answer list. Revised discussion questions with false presuppositions."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-science/hard-vs-soft-sciences/",
+        "sourceSha256": "56c66656b947c09552e900f4c0ca946131f050968252996557706d36c12df69c",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 146,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 98,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section5 lists": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10,
+            10,
+            10
+          ],
+          "section6 lists": [
+            15,
+            15
+          ]
+        },
+        "sha256": "26fd55670904d808d827518fb16a44a3d0b396b2db7c836ee0c0f20934780d1e",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Hard vs Soft Sciences",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "definition",
+          "quiz",
+          "discussion"
+        ],
+        "sourceReadingCoverage": {
+          "indexedLines": 278,
+          "ranges": [
+            [
+              1,
+              95
+            ],
+            [
+              96,
+              185
+            ],
+            [
+              186,
+              278
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/hard-vs-soft-sciences-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 270,
+          "ranges": [
+            [
+              1,
+              70
+            ],
+            [
+              71,
+              170
+            ],
+            [
+              171,
+              270
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/hard-vs-soft-sciences-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:15:19.529623+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Continuum is heuristic, not an established disciplinary ranking. Definitions are introductory and methods still require appropriate assumptions."
+      ],
+      "supportingSources": [
+        "https://itl.nist.gov/div898/handbook/eda/section3/eda353.htm",
+        "https://science.nasa.gov/universe/observatories/"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "History as Forensic Science",
+      "pagePath": "/philosophy-of-science/history-as-forensic-science/",
+      "source": "http://byteseismic.com/2024/05/16/history-as-forensic-science/",
+      "wordpressId": 9027,
+      "decisions": [
+        "Restored six exact prompts, eighteen separate responses, repeated original prompt within Claude preserved verbatim, all three five-tool sets, thirty quiz questions with end keys, and forty-five discussions.",
+        "Clarified forensic/history continuity while removing fixed time/scale dichotomies and treating evolutionary comparison as analogy rather than identity. Supported shared historical standards with AHA primary guidance.",
+        "Corrected radiocarbon pottery and substrate/event conflation, tree growth versus felling/use, genetic/cultural identity, isotope inference and paleography certainty. Retained all tool categories and explanatory order.",
+        "Preserved curator skepticism of supernatural/embellished claims while making credence claim-specific, distinguishing event from supernatural explanation, dependent attestations, documented error, and uncertain alternatives.",
+        "Repaired three quiz tracks, including Claude false macroevolution answer, and discussion premises; retained effective source criticism and ethics questions."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-science/history-as-forensic-science/",
+        "sourceSha256": "cca990b8b2952ff46df2d9866f90f5da30a1b5ca14c476e523a9d0d351714ffe",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 220,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 99,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "three quizzes and end keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "three discussion lists": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "1b0315c23bea9d1d82e694e7e258fde8e3bdcdfec449032731ece2cfbd6dc978",
+        "sourceReadingCoverage": {
+          "indexedLines": 304,
+          "ranges": [
+            [
+              1,
+              304
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/history-as-forensic-science-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 225,
+          "ranges": [
+            [
+              1,
+              225
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/history-as-forensic-science-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "History as Forensic Science",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "tools",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:19:15.875681+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "No source is dismissed wholesale because it contains religious content; supernatural attribution is distinguished from observable report. Dating explanations remain introductory."
+      ],
+      "supportingSources": [
+        "https://www.historians.org/resource/statement-on-standards-of-professional-conduct/",
+        "https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/radiocarbon-dating/"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Inductive Density",
+      "pagePath": "/philosophy-of-science/inductive-density/",
+      "source": "http://byteseismic.com/2024/02/22/inductive-density/",
+      "wordpressId": 886,
+      "decisions": [
+        "Restored all six full prompts and twelve separate responses, four pedagogical narratives, two seven-item quizzes with end keys and thirty discussion questions.",
+        "Preserved curator induction thesis as a useful account while qualifying wholly/all, early object permanence task differences, confidence versus existence, and independent interaction checks.",
+        "Repaired each real-world contrast: density, engine noise, heat transfer, friction and revised wildlife inference; grounded medical/commerce examples in CDC and Census evidence with limits.",
+        "Replaced impossible rooftop feather/ball result and equal-force error with supervised vacuum demonstration and NASA example. Deductive tether argument now states retardation/aggregation assumptions, compares with H alone, and distinguishes inconsistency from complete proof.",
+        "Corrected quizzes and discussion language from induction to deduction and qualified acceleration versus speed and gravity versus external drag."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-science/inductive-density/",
+        "sourceSha256": "66dc4aa26b13c43ee9d83f7d0f5897eb4daf6d0263a8eedfd16d2d1c09787e5f",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 124,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 73,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz and end answer lists": [
+            2,
+            2,
+            3,
+            7,
+            7,
+            7
+          ],
+          "discussion lists": [
+            15,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "sha256": "d48bd5e7bd0243baed106b124d181018d3c81c9989c50379d8e53dce22893607",
+        "sourceReadingCoverage": {
+          "indexedLines": 256,
+          "ranges": [
+            [
+              1,
+              256
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/inductive-density-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 273,
+          "ranges": [
+            [
+              1,
+              273
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/inductive-density-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Inductive Density",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "narrative",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:22:17.047974+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Inductive density is a descriptive concept here, not a standardized measure. Infant task evidence does not settle innate-versus-learned theories; examples of individual judgments are explicitly illustrative."
+      ],
+      "supportingSources": [
+        "https://labs.psychology.illinois.edu/ICL/articles.old/baillargeon1987.pdf.pdf",
+        "https://science.nasa.gov/image-article/apod-2011-november-1-hammer-versus-feather-on-the-moon/",
+        "https://www.cdc.gov/flu/about/flu-vs-covid19.html",
+        "https://www2.census.gov/historical/ecomm/03q3.htm"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Philosophy of Science — Core Concepts",
+      "pagePath": "/philosophy-of-science/philosophy-of-science-core-concepts/",
+      "source": "http://byteseismic.com/2024/02/24/philosophy-of-science-core-concepts/",
+      "wordpressId": 1066,
+      "decisions": [
+        "Restored six prompts and twelve responses, both thirty-term glossaries, complete timelines, twenty quiz questions/keys and thirty discussions.",
+        "Corrected deduction/induction, theory/law, naturalism, realism, constructivism, abduction, simplicity and replication definitions; separated falsifiability from actual falsification and qualified peer review.",
+        "Corrected Popper 1945 chronology, Newton placement, medieval decline stereotype and Kuhn revolution-only account. Selective European scope is explicit.",
+        "Removed unsupported claims that longstanding research areas are new and repaired dependent quiz ambiguities and answer keys."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-science/philosophy-of-science-core-concepts/",
+        "sourceSha256": "537a6d1fe1a4aae30943a3b890f0a084830ac97d4ffd6ee526beb4f4b34a80bd",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 244,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 81,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "thirty-term glossaries": [
+            30,
+            30
+          ],
+          "quiz and answer sets": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10,
+            10,
+            10
+          ],
+          "discussion sets": [
+            15,
+            15
+          ]
+        },
+        "sha256": "3b58344000616a3099ef807b4e5745f58af404ac5a7dde2e0bebff75849e33be",
+        "sourceReadingCoverage": {
+          "indexedLines": 285,
+          "ranges": [
+            [
+              1,
+              285
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/philosophy-of-science-core-concepts-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 259,
+          "ranges": [
+            [
+              1,
+              259
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/philosophy-of-science-core-concepts-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Philosophy of Science — Core Concepts",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "timeline",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:26:49.952953+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Glossaries remain introductory; philosophical positions and historical selections are not exhaustive."
+      ],
+      "supportingSources": [
+        "https://phhp-marsiske.sites.medinfo.ufl.edu/wordpress/files/2025/08/Popper.pdf",
+        "https://www.unesco.org/en/articles/ibn-al-haythams-scientific-method"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "The Notion of Laws",
+      "pagePath": "/philosophy-of-science/the-notion-of-laws/",
+      "source": "http://byteseismic.com/2024/05/08/the-notion-of-laws/",
+      "wordpressId": 8262,
+      "decisions": [
+        "Restored six full prompts, eighteen responses, thirty quiz questions with keys and forty-five discussions.",
+        "Separated evidence, ontological necessity and revisable formulations; retained curator regularity thesis without pretending it is settled metaphysics.",
+        "Flagged unsupported Moore social-law attribution; repaired descriptive/normative confusion, legal-category overlap and contract/natural-law conflation.",
+        "Corrected Newton/Mercury, ether inference, rigid-body idealization, Boyle conditions, linked genes versus dominance, Pasteur origin-of-life overreach and gradual chemical history.",
+        "Removed unsupported psychological universals and repaired dependent quizzes and discussions."
+      ],
+      "verification": {
+        "pagePath": "/philosophy-of-science/the-notion-of-laws/",
+        "sourceSha256": "352f71593f19cc48a91ee2d0f3223f9a9c47035d0c6360d172c0de190a0d5273",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 152,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 86,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "three ten-item quizzes and keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "three fifteen-item discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "335e14a1e9a3bb71c6189e5c7858c0c335b4a30700c2e6ce3d55458e7625957e",
+        "sourceReadingCoverage": {
+          "indexedLines": 329,
+          "ranges": [
+            [
+              1,
+              329
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-notion-of-laws-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 266,
+          "ranges": [
+            [
+              1,
+              266
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/the-notion-of-laws-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "The Notion of Laws",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "history",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:29:59.003201+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Moore social-development attribution remains unestablished and is explicitly flagged. Historical examples distinguish theories, laws and idealizations; no exhaustive history or legal advice is claimed."
+      ],
+      "supportingSources": [
+        "https://academic.oup.com/genetics/article/227/3/iyae078/7684194",
+        "https://www.pasteur.fr/en/about-us/middle-years-1862-1877",
+        "https://www.archives.gov/founding-docs/bill-of-rights/what-does-it-say",
+        "https://www.irs.gov/businesses/small-businesses-self-employed/tip-recordkeeping-and-reporting"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Maintaining Scientific Credibility",
+      "pagePath": "/political-philosophy/maintaining-scientific-credibility/",
+      "source": "http://byteseismic.com/2024/06/24/maintaining-scientific-credibility/",
+      "wordpressId": 12157,
+      "decisions": [
+        "Restored six full headings/prompts, eighteen model responses, nine historical accounts, all three analogies, thirty quiz disclosures and forty-five discussion questions.",
+        "Corrected all nine historical accounts: Turkish-missile confidentiality, no established Y2K/deception benefit, Watergate obstruction, reversed Churchill quote and evacuation timing, unproven Chernobyl benefit, FDR truthful explanation and Enigma operational secrecy. Explicitly states source cases do not meet requested three proven successes.",
+        "Separated confidentiality, omissions, falsehood, tact and immediate warnings; guidelines now include independent review, expiry, alternatives, affected populations and correction triggers.",
+        "Corrected health analogy false-alarm inconsistency, anxiety/incapacity conflation and dangerous smoke framing; clarified limits of parent/citizen analogy.",
+        "Updated dependent quiz answers, two bare disclosure answers and discussion premises; retained useful original guideline lists."
+      ],
+      "verification": {
+        "pagePath": "/political-philosophy/maintaining-scientific-credibility/",
+        "sourceSha256": "1072d5da582ff447ddb64384e0eb371def6b8006fd37bce763864569ef726ae4",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 262,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 2,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz question and answer disclosures": [
+            10,
+            10,
+            10
+          ]
+        },
+        "sha256": "11bc8a459eba283be33e24135841a7c27a2f2a2533b724823ee66a75edca1186",
+        "sourceReadingCoverage": {
+          "indexedLines": 348,
+          "ranges": [
+            [
+              1,
+              348
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/maintaining-scientific-credibility-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 254,
+          "ranges": [
+            [
+              1,
+              254
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/maintaining-scientific-credibility-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Maintaining Scientific Credibility",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "history",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:34:04.412461+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Counterfactual lives saved by secrecy cannot be established from these cases. Medical analogy is illustrative, not individual care advice. Selected primary documents and official historical accounts reviewed, not complete archival histories."
+      ],
+      "supportingSources": [
+        "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+        "https://www.govinfo.gov/content/pkg/GAOREPORTS-AIMD-00-290/html/GAOREPORTS-AIMD-00-290.htm",
+        "https://www.archives.gov/education/lessons/watergate-constitution/memo-transcript",
+        "https://hansard.parliament.uk/Commons/1940-06-04/debates/60ee1caa-abcf-48e5-8c55-c4e587b94de7/WarSituation",
+        "https://millercenter.org/the-presidency/presidential-speeches/march-12-1933-fireside-chat-1-banking-crisis",
+        "https://cms.oecd-nea.org/jcms/pl_28391/chernobyl-chapter-ix-lessons-learnt",
+        "https://www.gchq.gov.uk/news/gchq-release-new-details-of-spies-role-in-d-day",
+        "https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.1.3.pdf"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Metrics for Cultural Comparisons",
+      "pagePath": "/political-philosophy/metrics-for-cultural-comparisons/",
+      "source": "http://byteseismic.com/2024/06/17/metrics-for-cultural-comparisons/",
+      "wordpressId": 11832,
+      "decisions": [
+        "Restored all six full prompts, verbatim fifteen-metric curator preamble, eighteen responses and three complete tables (15/7/8 entries), thirty quizzes and forty-five discussions.",
+        "Corrected metric meanings, HDI/GNI, period life expectancy, Gini comparability, job/health distinctions, double counting and distribution versus averages.",
+        "Reworked all fourteen country examples as historically framed investigations with explicit evidence limits; corrected Somalia no-safety-net claim and attributed Afghan exclusion to the authorities.",
+        "Withdrew all three unsupported chance/policy percentage partitions and consensus claim; separated causal effects, explained variance and interacting causes. Resource-curse citation no longer used as evidence of unconditional resource benefit.",
+        "Repaired cultural stereotypes, circular virtue rankings, meritocracy claim and dependent quizzes/discussions while retaining the curator’s comparative objective."
+      ],
+      "verification": {
+        "pagePath": "/political-philosophy/metrics-for-cultural-comparisons/",
+        "sourceSha256": "f4eb9aa6e1d40b9f167b4c0476573ea4885b1ed47c16c55301e1d9e6c39da7b0",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 175,
+        "tableCellsExplicitlyRevised": 18,
+        "blocksExplicitlyRevised": 106,
+        "bareAnswersExplicitlyRevised": 6,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "complete metric tables including headers": [
+            16,
+            8,
+            9
+          ],
+          "complete quiz disclosures": [
+            10,
+            10,
+            10
+          ],
+          "discussion sets": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "482359ab2e1b9ae58bdc182edf8f07cb5c85fbbece8d2e1fe7b49f8d3119769d",
+        "sourceReadingCoverage": {
+          "indexedLines": 367,
+          "ranges": [
+            [
+              1,
+              367
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/metrics-for-cultural-comparisons-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 291,
+          "ranges": [
+            [
+              1,
+              291
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/metrics-for-cultural-comparisons-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Metrics for Cultural Comparisons",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "table",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:38:04.708278+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Country examples do not constitute a newly computed current ranking or complete causal country studies. Original background bibliography retained with explicit limits; it is not evidence for the withdrawn percentages."
+      ],
+      "supportingSources": [
+        "https://hdr.undp.org/data-center/human-development-index",
+        "https://www.unesco.org/en/articles/afghanistan-14-million-girls-still-banned-school-de-facto-authorities?hub=84637",
+        "https://www.worldbank.org/en/results/2022/10/10/developing-a-state-led-social-safety-net-system-to-boost-human-capital-and-build-resilience-in-somalia-the-baxnaano-prog",
+        "https://doi.org/10.1016/S0014-2921(01)00125-8"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Argument #1: Miraculous Event",
+      "pagePath": "/rational-thought/argument-1-miraculous-event/",
+      "source": "http://byteseismic.com/2024/04/22/argument-1-miraculous-event/",
+      "wordpressId": 6923,
+      "decisions": [
+        "Preserved the full four-line argument, embedded curator correction verbatim and follow-up prompt, all twelve responses, twenty quizzes/answers and thirty discussions.",
+        "Distinguished conditional premises from assertions of their antecedents and separated validity, soundness, question-begging and missing premises. Analyzed both readings of P3.",
+        "Rebuilt the two proposed repairs as an explicitly empirical outline and a genuinely valid deduction; corrected claims that textual authenticity establishes divine truth or that induction automatically supports high probability.",
+        "Updated dependent quizzes and questions, including the false claim that a specific prophecy was directly quoted."
+      ],
+      "verification": {
+        "pagePath": "/rational-thought/argument-1-miraculous-event/",
+        "sourceSha256": "f9d22da0461e699126e1894e36620b64990df411d26712680d3ee5fec4143260",
+        "originalPrompts": 7,
+        "curatorProsePrompts": 1,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 91,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 94,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz and answer sets": [
+            10,
+            10,
+            10
+          ],
+          "discussion sets": [
+            15
+          ]
+        },
+        "sha256": "32aeff2afac60806c464806b0db8f10e3211f1520724835296944c8dee36000e",
+        "sourceReadingCoverage": {
+          "indexedLines": 244,
+          "ranges": [
+            [
+              1,
+              244
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/argument-1-miraculous-event-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 220,
+          "ranges": [
+            [
+              1,
+              220
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/argument-1-miraculous-event-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Argument #1: Miraculous Event",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "curator correction",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:43:35.733699+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "No actual miracle evidence or numerical probability is supplied. This is a logical analysis of the curator’s schematic argument, not a finding about a particular historical event."
+      ],
+      "supportingSources": [],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Assessing Arguments",
+      "pagePath": "/rational-thought/assessing-arguments/",
+      "source": "http://byteseismic.com/2024/04/22/assessing-arguments/",
+      "wordpressId": 6944,
+      "decisions": [
+        "Restored all six prompts, twelve distinct model responses, both ten-item quizzes with keys and both fifteen-item discussions.",
+        "Distinguished argumentative aims from tone, faithful reconstruction from improving an argument, and emotional concern from fallacy. Added a concrete causal-claim rebuttal.",
+        "Corrected courtesy versus evidential qualification, relevance of source credibility, optional dialogue boundaries and the claim that every rebuttal needs an alternative theory.",
+        "Reworked all sternness examples around purpose and measurable outcomes; removed unsupported claims that firmness necessarily persuades more people or that its successful use is rare. Updated quizzes and discussions."
+      ],
+      "verification": {
+        "pagePath": "/rational-thought/assessing-arguments/",
+        "sourceSha256": "0bec7f2c04692f93ddd9c04e5715ad00158d1cbec4e0417c5e26b34a7a66fa44",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 70,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 54,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "full quizzes and keys": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "full discussions": [
+            15,
+            15
+          ]
+        },
+        "sha256": "5243fb05ad447efd695dcb1803e24699db5e683aeb757f42c159c67091c75532",
+        "sourceReadingCoverage": {
+          "indexedLines": 148,
+          "ranges": [
+            [
+              1,
+              148
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/assessing-arguments-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 193,
+          "ranges": [
+            [
+              1,
+              193
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/assessing-arguments-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Assessing Arguments",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "rebuttal",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:45:16.205008+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "The conversation does not supply comparative persuasion studies; practical suggestions are not reported as measured effect sizes."
+      ],
+      "supportingSources": [],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Empathy Overload",
+      "pagePath": "/rational-thought/empathy-overload/",
+      "source": "http://byteseismic.com/2024/05/04/empathy-overload/",
+      "wordpressId": 8032,
+      "decisions": [
+        "Restored six complete prompts and eighteen model responses, thirty quizzes/keys and forty-five discussions.",
+        "Corrected choice blindness and Covey attribution; separated distress, compassion, attention limits and resource allocation, with qualified research interpretation. Removed automatic local-effectiveness and in-group moral inferences.",
+        "Reviewed every historical example. Corrected Christina Noble’s birthplace and withdrew unsupported neglect allegation, Kafka and Henry VI stories, and causal diagnoses about Diana and van Gogh. Distinguished Bonhoeffer’s persecution, Nightingale’s illness and Mother Teresa’s religious account from proof that excessive compassion ruined lives.",
+        "Added consent, recipient privacy and genuine financial accountability to charity publicity; updated all dependent historical quiz claims and discussion prompts."
+      ],
+      "verification": {
+        "pagePath": "/rational-thought/empathy-overload/",
+        "sourceSha256": "b260308d4f041cb63ce12772f6bd58660a4e783a8c2c98e9eca60a460e0810c9",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 145,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 97,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "complete quizzes and answers": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "complete discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "479c5b0e75a556e9e05334f3306ccd98c095473e20027d37951489336b86eac6",
+        "sourceReadingCoverage": {
+          "indexedLines": 258,
+          "ranges": [
+            [
+              1,
+              258
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/empathy-overload-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 226,
+          "ranges": [
+            [
+              1,
+              226
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/empathy-overload-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Empathy Overload",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "historical correction",
+          "psychology correction",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:48:20.295574+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "The source request for verified cases of excessive compassion ruining lives remains only partly satisfied; the page explicitly acknowledges the evidence gap rather than inventing examples."
+      ],
+      "supportingSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4040103/",
+        "https://www.lucs.lu.se/research/choice-blindness-lab/research/",
+        "https://franklincovey.vn/en/resources/article/the-circle-of-influence-and-the-circle-of-concern",
+        "https://www.vangoghmuseum.nl/en/art-and-stories/vincents-life-1853-1890/looking-for-a-direction",
+        "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20031019_madre-teresa_en.html",
+        "https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadID=00050",
+        "https://encyclopedia.ushmm.org/content/en/article/dietrich-bonhoeffer",
+        "https://www.nam.ac.uk/explore/florence-nightingale-lady-lamp",
+        "https://www.cncf.org/christina-story/"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Factual Disagreements vs Semantic Misunderstandings",
+      "pagePath": "/rational-thought/factual-disagreements-vs-semantic-misunderstandings/",
+      "source": "http://byteseismic.com/2024/07/01/factual-disagreements-vs-semantic-misunderstandings/",
+      "wordpressId": 12522,
+      "decisions": [
+        "Restored six prompts, eighteen responses, thirty annotated examples and all three complete multi-speaker dialogues; preserved the source’s 10/9/10 quiz counts and repaired one merged discussion item into forty-five numbered questions.",
+        "Distinguished semantic, factual and value disputes across naturalness, freedom, project success, healthcare and AI examples; removed cultural stereotypes and certainty from terminology alone.",
+        "Corrected organic production rules, statistical significance and bias, natural-label jurisdiction, US speech scope, recession rule of thumb, chemistry and mutually exclusive regulation/censorship claims.",
+        "Corrected work to the force-displacement dot product and separated zero work on a wall from bodily energy use. Clarified climate definitions versus causal evidence and theories versus hypotheses.",
+        "Revised all three essays to distinguish stipulation from dictionary definition, reference and substantive conclusions; updated dependent quiz answers and discussions.",
+        "Final content inspection corrected six explanations after nested dialogue lists, preserving every dialogue turn while removing residual claims that the disagreements are exclusively semantic."
+      ],
+      "verification": {
+        "pagePath": "/rational-thought/factual-disagreements-vs-semantic-misunderstandings/",
+        "sourceSha256": "a9b4b959b68d32bc46a1dec85bf4185f41acc24d216c9d9f79de5c7ffa779178",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 254,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 93,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": false,
+        "explicitListItemSplits": [
+          "6.2.7"
+        ],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "three complete annotated lists": [
+            10,
+            10,
+            10
+          ],
+          "all source quiz disclosures": [
+            10,
+            9,
+            10
+          ],
+          "fifteen discussions each including source merged item": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "0a20da4a2e56715027d9296a917a85adb7ce640832f08f36adb2a76e8eeb7af2",
+        "sourceReadingCoverage": {
+          "indexedLines": 353,
+          "ranges": [
+            [
+              1,
+              353
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/factual-disagreements-vs-semantic-misunderstandings-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 243,
+          "ranges": [
+            [
+              1,
+              243
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/factual-disagreements-vs-semantic-misunderstandings-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Factual Disagreements vs Semantic Misunderstandings",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "semantic distinction",
+          "dialogue turn",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:32:04.256063+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Gemini’s original quiz contains nine items; that source count is preserved rather than inventing a tenth. Examples illustrate possible misunderstandings and are not ranked by measured prevalence."
+      ],
+      "supportingSources": [
+        "https://www.ams.usda.gov/rules-regulations/organic/national-list",
+        "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+        "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/use-term-natural-food-labeling",
+        "https://www.congress.gov/crs_external_products/R/PDF/R47986/R47986.2.pdf",
+        "https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions",
+        "https://science.nasa.gov/climate-change/what-is-climate-change/",
+        "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Can Prices be &#8220;Unfair&#8221;",
+      "pagePath": "/economics/can-prices-be-unfair/",
+      "source": "http://byteseismic.com/2024/09/10/can-prices-be-unfair/",
+      "wordpressId": 13327,
+      "decisions": [
+        "Restored all five prompts, fifteen responses, thirty interactive quiz answers and forty-five discussion questions.",
+        "Replaced voluntary-price-is-fair-by-definition with explicit ethical and evidential analysis; retained nonessential-good premise and separated high prices, fraud, market power and moral disagreement.",
+        "Corrected binding versus nonbinding controls, floors versus ceilings, minimum-wage monopsony qualification, illegal-price direction, subsidies versus caps, administrative costs versus deadweight loss and unsupported universal market success.",
+        "Reworked all intervention scenarios: public goods versus essentials, natural-monopoly cost recovery, emergency supply/queues, externality instruments, living-standard guarantees, strategic supply, health-payment distinctions and unsupported transition claims.",
+        "Added a bounded San Francisco rent-control study showing both incumbent benefits and rental-supply costs; repaired dependent quizzes and questions."
+      ],
+      "verification": {
+        "pagePath": "/economics/can-prices-be-unfair/",
+        "sourceSha256": "927df47efd614484f6b78f41878766d82f2002424bea8e5202f3ca8e531719a4",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 148,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 87,
+        "bareAnswersExplicitlyRevised": 16,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "all quiz disclosures": [
+            10,
+            10,
+            10
+          ],
+          "all discussion questions": [
+            15,
+            5,
+            5,
+            5
+          ]
+        },
+        "sha256": "e983f0fc9f3a03fa50d0aca5a863ce018a10f1ddfd630b228d6722b27881b070",
+        "sourceReadingCoverage": {
+          "indexedLines": 349,
+          "ranges": [
+            [
+              1,
+              349
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/can-prices-be-unfair-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 190,
+          "ranges": [
+            [
+              1,
+              190
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/can-prices-be-unfair-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Can Prices be &#8220;Unfair&#8221;",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "fairness",
+          "policy",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T14:55:29.259417+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "No aggregate failure rate or universally optimal policy is established. Transition claims lack country-specific evidence and are explicitly identified as unresolved; legal fairness is not inferred from a generic ethical assessment."
+      ],
+      "supportingSources": [
+        "https://openstax.org/books/principles-economics-3e/pages/3-4-price-ceilings-and-price-floors",
+        "https://openstax.org/books/principles-economics-3e/pages/14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market",
+        "https://www.aeaweb.org/articles?id=10.1257/aer.20181289"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Deflationary Spiral for AI Projects",
+      "pagePath": "/economics/deflationary-spiral-for-ai-projects/",
+      "source": "http://byteseismic.com/2025/01/26/deflationary-spiral-for-ai-projects/",
+      "wordpressId": 15309,
+      "decisions": [
+        "Preserved five prompts, fourteen responses, all curator follow-up questions, twenty-eight quiz answers and thirty discussion questions. Read all original formula image alternatives and transcribed them accessibly.",
+        "Derived the discrete fixed point and oscillatory stability criterion; corrected the implicit continuous model’s feedback and equilibrium claims.",
+        "Corrected discounting, the sign of the delay inequality, the critical-rate expression, inconsistent escape formulas, stochastic stopping and upgrade costs; explicitly labels erroneous original formulas rather than silently endorsing them.",
+        "Replaced unsupported dated ESL launch forecasts with bounded pilots, measurable learning outcomes, limited authorized data, accent-aware assessment and conditional expansion. Repaired dependent quizzes and discussion prompts.",
+        "Inspected and restored the original non-LaTeX steady-state equation graphic, with a complete accessible transcription; the original equations agree with the revised fixed-point analysis."
+      ],
+      "verification": {
+        "pagePath": "/economics/deflationary-spiral-for-ai-projects/",
+        "sourceSha256": "4796b7c36bc241c9ccca219805869eaee63bb5699467bcc8ba1035b268ad4b3c",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 14,
+        "modelResponses": 14,
+        "blocksRetainedVerbatim": 254,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 139,
+        "bareAnswersExplicitlyRevised": 18,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "all original quiz disclosures": [
+            9,
+            9,
+            10
+          ],
+          "both discussion lists": [
+            15,
+            15
+          ],
+          "original steady-state equation graphic": [
+            1
+          ]
+        },
+        "sha256": "6d27bb4ef56eaf692cee20d0030e4c658efd5e154d2ebbc0fbf68a2eb4155a60",
+        "sourceReadingCoverage": {
+          "indexedLines": 342,
+          "ranges": [
+            [
+              1,
+              342
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/deflationary-spiral-for-ai-projects-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 208,
+          "ranges": [
+            [
+              1,
+              208
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/deflationary-spiral-for-ai-projects-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Deflationary Spiral for AI Projects",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "model",
+          "timing",
+          "quiz",
+          "discussion",
+          "wrong original equation image source"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:37:43.291068+00:00",
+        "sourceImageEvidence": "quality/original-source-revisions/deflationary-spiral-for-ai-projects-image-evidence-2026-11-30.json",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Models remain illustrative and uncalibrated. No specific venture, budget, present market forecast or legal compliance certification is established; only two discussion responses exist in the original."
+      ],
+      "supportingSources": [
+        "https://www.nber.org/papers/w3307",
+        "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Salaries and Public Judgment",
+      "pagePath": "/economics/salaries-and-public-judgment/",
+      "source": "http://byteseismic.com/2024/05/19/salaries-and-public-judgment/",
+      "wordpressId": 9372,
+      "decisions": [
+        "Restored six source prompts including the repeated request, eighteen model responses, all ten curator income examples, thirty quizzes/keys and forty-five discussion questions.",
+        "Separated salary, compensation, income, wealth, taxation, shareholder governance and legal ceilings; withdrew unsupported historical success/failure and philosophical-consensus claims.",
+        "Corrected Rawls, utilitarian aggregation, egalitarian variety, public goods and the false characterization of a binding cap as libertarian paternalism.",
+        "Repaired all three syllogisms to distinguish valid inference from an unproved policy premise, and revised dependent quizzes including ambiguous baseball/basketball and enforcement choices."
+      ],
+      "verification": {
+        "pagePath": "/economics/salaries-and-public-judgment/",
+        "sourceSha256": "e91c5bd06b85e6268573d267af941bf03dc23717b8ba7648d6a8c13ed63f8180",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 18,
+        "modelResponses": 18,
+        "blocksRetainedVerbatim": 240,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 114,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz questions and answer lists": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "three full discussions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "3dc0aa3c9a7624235c98c4bb365f234e522593aa3096ac6092ed93233393cf54",
+        "sourceReadingCoverage": {
+          "indexedLines": 345,
+          "ranges": [
+            [
+              1,
+              345
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/salaries-and-public-judgment-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 209,
+          "ranges": [
+            [
+              1,
+              209
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/salaries-and-public-judgment-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Salaries and Public Judgment",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "principle",
+          "syllogism",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:08:14.275250+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "No general salary threshold or evaluated historical public-cap system is established. Named thinkers in the original objection list are retained as unsupported associations, not endorsements."
+      ],
+      "supportingSources": [
+        "https://chicagounbound.uchicago.edu/uclrev/vol70/iss4/1/",
+        "https://davidmccarthy.org/wp-content/uploads/2018/09/rawls1982.pdf"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Universal Basic Income",
+      "pagePath": "/economics/universal-basic-income/",
+      "source": "http://byteseismic.com/2024/10/16/universal-basic-income/",
+      "wordpressId": 13866,
+      "decisions": [
+        "Preserved five prompts, five responses, the five-category score table, ten quiz disclosures and twenty discussion questions.",
+        "Retrieved the curator-linked July 2024 PDF through its WordPress host, inspected its abstract visually and checked methods, income, time-diary and labor estimates against the text; distinguished later revised/journal estimates.",
+        "Labeled all five original scores unsupported, corrected income excluding transfers versus total resources, percentage points, non-employment, partner-estimate uncertainty and unsupported welfare/poor-planning inferences.",
+        "Corrected pandemic internal/external validity, survey denominators, eligibility exclusions, timing, adaptive reassignment, passive-device measurement and national-policy extrapolation; repaired quiz and discussions."
+      ],
+      "verification": {
+        "pagePath": "/economics/universal-basic-income/",
+        "sourceSha256": "fbb5cdb3dfec2e29d3090e3b7f78f3e24b2831397a5758b577d42dfd39e8562c",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 5,
+        "modelResponses": 5,
+        "blocksRetainedVerbatim": 139,
+        "tableCellsExplicitlyRevised": 11,
+        "blocksExplicitlyRevised": 64,
+        "bareAnswersExplicitlyRevised": 4,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "full quiz disclosures": [
+            10
+          ],
+          "complete score table": [
+            6
+          ],
+          "all discussion headings": [
+            20
+          ]
+        },
+        "sha256": "860e98518c2d50c71a721dc5fb3d332e1678e29392850e50b6fe38601d3245d8",
+        "sourceReadingCoverage": {
+          "indexedLines": 149,
+          "ranges": [
+            [
+              1,
+              149
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/universal-basic-income-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 204,
+          "ranges": [
+            [
+              1,
+              204
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/universal-basic-income-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Universal Basic Income",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "income",
+          "method",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:11:27.888592+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Historical July 2024 estimates are preserved with an explicit version warning, not passed off as current estimates. No validated numeric welfare score or experiment on permanent tax-financed universal coverage exists here."
+      ],
+      "supportingSources": [
+        "https://byteseismic.wordpress.com/wp-content/uploads/2024/10/ubi-study.pdf",
+        "https://academic.oup.com/qje/article/141/4/2675/8761769"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Establishing Cognitive Reliability (#2)",
+      "pagePath": "/epistemology/establishing-cognitive-reliability-2/",
+      "source": "http://byteseismic.com/2024/04/26/establishing-cognitive-reliability-2/",
+      "wordpressId": 7241,
+      "decisions": [
+        "Restored five prompts, fifteen responses, two visually inspected Bayes formula images with accessible descriptions, thirty quizzes/keys and forty-five discussion questions.",
+        "Specified task-level reliability, corrected likelihood/posterior confusion and support versus absolute probability, rejected arbitrary half priors as neutral, and required history-conditional updating to avoid double counting.",
+        "Replaced unconditional convergence with explicit likelihood-ratio conditions, equal-likelihood and zero-prior counterexamples; distinguished predictive merging, truth and the law of large numbers.",
+        "Corrected all three overly agreeable conclusions: Bayesian testing presupposes inference, does not improve accuracy at every step and does not settle foundationalism or radical skepticism. Repaired missing-option quiz answers and erroneous rejection of external corroboration."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/establishing-cognitive-reliability-2/",
+        "sourceSha256": "32fd7361aba4c67997ffb61bd140aefb2afaba36d399e932c07e6a603540f1fe",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 146,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 99,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "all quiz questions and keys": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "all discussion questions": [
+            15,
+            15,
+            15
+          ]
+        },
+        "sha256": "93bee1da6ac4472bbf3e148ba76d7df9af0bff2accb96e6cfda18b9c69aa92ea",
+        "sourceReadingCoverage": {
+          "indexedLines": 275,
+          "ranges": [
+            [
+              1,
+              275
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/establishing-cognitive-reliability-2-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 224,
+          "ranges": [
+            [
+              1,
+              224
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/establishing-cognitive-reliability-2-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Establishing Cognitive Reliability (#2)",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "likelihood",
+          "convergence",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:15:22.460597+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "This is a philosophical thought experiment, not a clinical reliability assessment. No independent foundation-free proof of cognition or all logical rules is provided; the preceding scenario is referenced rather than invented as an additional prompt."
+      ],
+      "supportingSources": [
+        "https://doi.org/10.1214/aoms/1177704456"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "Faith vs Science",
+      "pagePath": "/epistemology/faith-vs-science/",
+      "source": "http://byteseismic.com/2024/02/22/faith-vs-science/",
+      "wordpressId": 944,
+      "decisions": [
+        "Preserved all five original prompts including curator wording, ten model responses, sixteen quiz questions/keys and thirty discussion questions.",
+        "Checked Gould’s primary NOMA essay and corrected the caricature that separate teaching domains forbid all interaction; distinguished factual premises, ethical reasoning and institutional influence.",
+        "Reworked all seven proposed spiritual-evidence routes to separate observed events, practice effects and divine causation; removed unsupported quantum, healing and near-death inferences.",
+        "Kept the crime comparison explicitly hypothetical, added measurement/selection/confounding limits, distinguished legitimate scope limits from changing the subject, and required symmetric standards for both populations. Repaired dependent quiz choices and numbering."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/faith-vs-science/",
+        "sourceSha256": "c606d4d3fe9acfa5866804efa9b08bff606d6ab7931cb37cd17c01f84a5a4561",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 113,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 90,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "quiz questions and keys": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            8,
+            8,
+            8
+          ],
+          "all discussion lists": [
+            15,
+            15
+          ]
+        },
+        "sha256": "22c5326aadbd26e1a761b5b8ee659c6df4266bd012a48169ca3461493796e38e",
+        "sourceReadingCoverage": {
+          "indexedLines": 225,
+          "ranges": [
+            [
+              1,
+              225
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/faith-vs-science-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 245,
+          "ranges": [
+            [
+              1,
+              245
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/faith-vs-science-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Faith vs Science",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "NOMA",
+          "causation",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:18:20.021804+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "No empirical crime-rate ranking or verified divine effect is claimed. A test must specify the deity-related prediction; broad hypotheses without detectable consequences are not settled by the proposed comparisons."
+      ],
+      "supportingSources": [
+        "https://www.bennington.edu/sites/default/files/sources/docs/Gould%20non-overlapping%20magisteria.pdf"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    },
+    {
+      "title": "I Don&#8217;t Know",
+      "pagePath": "/epistemology/i-dont-know/",
+      "source": "http://byteseismic.com/2024/04/13/i-dont-know/",
+      "wordpressId": 6167,
+      "decisions": [
+        "Preserved five exact prompts, ten complete response positions, ten historical example slots, twenty quiz questions and answers, and thirty discussion questions.",
+        "Separated uncertainty from equiprobability, dissonance and dogmatism; connected honest limits with responsible decisions and duties to investigate. Replaced blanket belief protections and bias-regulation claims with defined anti-retaliation safeguards and accountability.",
+        "Corrected Galileo’s 1633 trial versus 1615 denunciation, the procedural ground for the 1927 Scopes reversal, the scope of McCarthy’s censure and the Law of Suspects; removed unverified victim totals and sweeping causal claims. Added the Non-Aligned counterexample to a forced binary Cold War account.",
+        "Updated dependent quizzes and discussion questions; retained historical examples while distinguishing official retrospective interpretation from neutral evidence."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/i-dont-know/",
+        "sourceSha256": "3fbd7366c6a4015434745f14b89213b26c707abddf271c8ba406421e51393573",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 87,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 86,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "ten quiz questions and ten answers per model": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fifteen discussion questions per model": [
+            15,
+            15
+          ]
+        },
+        "sha256": "39f1ba77b0e0e9512bf9b7792549e0d26be121d058919d9dabe5286b91e0390e",
+        "sourceReadingCoverage": {
+          "indexedLines": 192,
+          "ranges": [
+            [
+              1,
+              192
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/i-dont-know-source-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 221,
+          "ranges": [
+            [
+              1,
+              221
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/i-dont-know-current-full-reading-2026-11-30.txt",
+          "complete": true
+        },
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "I Don&#8217;t Know",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "epistemic distinctions",
+          "historical correction",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-11-30T15:26:20.980796+00:00",
+        "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+      },
+      "remainingConcerns": [
+        "Historical sources were checked for the particular corrections, not exhaustively reviewed as complete historical literatures. The Cultural Revolution source is an official retrospective with political interests; regional witchcraft records do not determine European totals. No universal psychological prevalence claim is established."
+      ],
+      "supportingSources": [
+        "https://sourcebooks.fordham.edu/mod/1630galileo.asp",
+        "https://law.justia.com/cases/tennessee/supreme-court/1927/154-tenn-105.html",
+        "https://china.usc.edu/node/20941",
+        "https://www.archives.gov/milestone-documents/censure-of-senator-joseph-mccarthy",
+        "https://www.archives.gov/nhprc/projects/catalog/salem-witch-hunt",
+        "https://datacatalogue.ukdataservice.ac.uk/studies/study/4667",
+        "https://www.revolution.chnm.org/d/417/",
+        "https://www.nam.go.ug/history"
+      ],
+      "visualReview": "Rendered at 1440px and 390px: no page-level horizontal overflow, no JavaScript page errors, no empty source-image attributes. Sample screenshot review is recorded separately."
+    }
+  ],
+  "visualReview": {
+    "browser": "Installed Playwright with headless Google Chrome; no package or browser installation",
+    "widths": [
+      1440,
+      390
+    ],
+    "pageChecks": 40,
+    "documentOverflow": 0,
+    "javascriptPageErrors": 0,
+    "emptySourceImageAttributes": 0,
+    "brokenResponseImages": 0,
+    "openedQuizAnswer": true,
+    "horizontalTableScrollObserved": 100,
+    "visuallyInspectedSamples": [
+      "Metrics table desktop and mobile",
+      "AI model equations and original steady-state graphic desktop",
+      "Cognitive reliability original formula image desktop",
+      "Universal Basic Income expanded quiz answer mobile"
+    ],
+    "screenshots": [
+      "output/playwright/editorial-2026-11-30/ai-formulas-desktop.png",
+      "output/playwright/editorial-2026-11-30/ai-steady-state-desktop.png",
+      "output/playwright/editorial-2026-11-30/cognitive-formula-desktop.png",
+      "output/playwright/editorial-2026-11-30/metrics-table-desktop.png",
+      "output/playwright/editorial-2026-11-30/metrics-table-mobile.png",
+      "output/playwright/editorial-2026-11-30/ubi-quiz-mobile.png"
+    ],
+    "scope": "All twenty assigned pages measured at two widths; six screenshot samples visually inspected. This is not a complete visual or accessibility audit.",
+    "temporaryBrowserClosed": true,
+    "previewServerStopped": true
+  },
+  "batchAdvancement": {
+    "advanced": false,
+    "reason": "The final saved 46-page batch is incomplete; cursor remains 300.",
+    "currentBatchReviewed": 29,
+    "currentBatchPending": 17
+  },
+  "progress": {
+    "completed": 329,
+    "total": 346,
+    "remaining": 17,
+    "currentBatchReviewed": 29,
+    "currentBatchPending": 17,
+    "nextPage": "/epistemology/logic/"
+  },
+  "verificationSummary": {
+    "buildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json",
+    "generated": 723,
+    "audited": 840,
+    "reviewedHashesPreserved": 329,
+    "regression": {
+      "command": "python3 quality/original-source-revisions/renderer-regression-2026-11-30.py",
+      "counts": {
+        "conversation": 291,
+        "empiricists": 1,
+        "legacyAnnotationParity": 2,
+        "siteNative": 35
+      },
+      "trailingTextGuardChecks": 4,
+      "log": "{\"conversation\": 291, \"empiricists\": 1, \"legacyAnnotationParity\": 2, \"siteNative\": 35}\n{\"reviewedCounts\": {\"conversation\": 291, \"empiricists\": 1, \"legacyAnnotationParity\": 2, \"siteNative\": 35}, \"trailingTextGuardChecks\": 4}\n",
+      "exitCode": 0
+    },
+    "unrelatedInheritedFilesUnchanged": 397,
+    "negativeVariantsRejected": 101,
+    "existingGrammarWarnings": [
+      {
+        "page": "/philosophical-inquiry/dangers-unnuanced-conclusions/",
+        "issue": "double-and"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "pagePath": "/philosophy-of-science/confounding-variables/",
+  "sourceSha256": "f5ee75145edcdaad385ac10f4d2cefb6522172efefaffc3c0a4832c4f02b38db",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 151,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 88,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section5 lists": [
+      7,
+      7,
+      7,
+      7
+    ],
+    "section6 lists": [
+      15,
+      15
+    ]
+  },
+  "sha256": "707f6e87f5515d85c3a7e3f91aa2af0979eb66861f22ed5a5df3d0a7618b0ccb",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Confounding Variables",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "example",
+    "quiz",
+    "discussion"
+  ],
+  "sourceReadingCoverage": {
+    "indexedLines": 250,
+    "ranges": [
+      [
+        1,
+        90
+      ],
+      [
+        91,
+        170
+      ],
+      [
+        171,
+        250
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/confounding-variables-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 261,
+    "ranges": [
+      [
+        1,
+        75
+      ],
+      [
+        76,
+        165
+      ],
+      [
+        166,
+        261
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/confounding-variables-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T14:10:47.290398+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}

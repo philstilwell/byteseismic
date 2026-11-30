@@ -1,0 +1,67 @@
+{
+  "pagePath": "/epistemology/i-dont-know/",
+  "sourceSha256": "3fbd7366c6a4015434745f14b89213b26c707abddf271c8ba406421e51393573",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 87,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 86,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "ten quiz questions and ten answers per model": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "fifteen discussion questions per model": [
+      15,
+      15
+    ]
+  },
+  "sha256": "39f1ba77b0e0e9512bf9b7792549e0d26be121d058919d9dabe5286b91e0390e",
+  "sourceReadingCoverage": {
+    "indexedLines": 192,
+    "ranges": [
+      [
+        1,
+        192
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/i-dont-know-source-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 221,
+    "ranges": [
+      [
+        1,
+        221
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/i-dont-know-current-full-reading-2026-11-30.txt",
+    "complete": true
+  },
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "I Don&#8217;t Know",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "epistemic distinctions",
+    "historical correction",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-11-30T15:26:20.980796+00:00",
+  "isolatedBuildEvidence": "quality/original-source-revisions/batch-verification-2026-11-30.json"
+}
