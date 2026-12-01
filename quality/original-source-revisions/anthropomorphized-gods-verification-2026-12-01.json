@@ -1,0 +1,135 @@
+{
+  "pagePath": "/humanistic-philosophies/anthropomorphized-gods/",
+  "sourceSha256": "eeb925baae0d6478cca713fd2e44f5599fdab0b41ed49ddb6dc6bba05627fe50",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 177,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 60,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column2 ul": [
+      2,
+      3,
+      2,
+      2,
+      1
+    ],
+    "section1 column3 ol": [
+      5
+    ],
+    "section2 column1 ul": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "section2 column2 ul": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "section3 column1 ul": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "section3 column2 ul": [
+      4
+    ],
+    "section4 column1 ol": [
+      10,
+      10
+    ],
+    "section4 column2 ol": [
+      10,
+      10
+    ],
+    "section4 column3 ol": [
+      10,
+      10
+    ],
+    "section5 column1 ol": [
+      15
+    ],
+    "section5 column2 ol": [
+      15
+    ],
+    "section5 column3 ol": [
+      15
+    ]
+  },
+  "sha256": "fb90b9aed941f05443a6316900a5dca4e34930015349c61dc52d0fffd1821eb0",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Anthropomorphized Gods.",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 610,
+    "ranges": [
+      [
+        1,
+        155
+      ],
+      [
+        156,
+        340
+      ],
+      [
+        341,
+        485
+      ],
+      [
+        486,
+        610
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/anthropomorphized-gods-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 415,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        240
+      ],
+      [
+        241,
+        415
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/anthropomorphized-gods-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

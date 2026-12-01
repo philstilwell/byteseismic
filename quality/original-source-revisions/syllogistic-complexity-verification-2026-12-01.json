@@ -1,0 +1,89 @@
+{
+  "pagePath": "/epistemology/syllogistic-complexity/",
+  "sourceSha256": "1c5448bcb5ecacaa1972fb838c4b680f308b22121a66d8382890dce0522e780a",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 128,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 70,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section4 column1": [
+      10
+    ],
+    "section4 column2": [
+      10,
+      10
+    ],
+    "section5 column1": [
+      15
+    ],
+    "section5 column2": [
+      15
+    ]
+  },
+  "sha256": "ecca163555b7c096129005c7932522c15bc6a4847926e53e2133261263b52500",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Syllogistic Complexity",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 434,
+    "ranges": [
+      [
+        1,
+        145
+      ],
+      [
+        146,
+        290
+      ],
+      [
+        291,
+        434
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/syllogistic-complexity-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 424,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        230
+      ],
+      [
+        231,
+        330
+      ],
+      [
+        331,
+        424
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/syllogistic-complexity-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

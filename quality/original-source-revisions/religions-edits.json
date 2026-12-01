@@ -1,0 +1,183 @@
+{
+  "pageFile": "humanistic-philosophies/religions/index.html",
+  "wordpressId": 6757,
+  "snapshot": "religions-wordpress-6757.html",
+  "sourceUrl": "http://byteseismic.com/2024/04/20/religions/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "39b7fc14521ef98f047147cd2375aad9d1a3ee8181ec09ee45fb375ea6e18a9e",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "introHeading": "Religions",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "A useful working definition is a socially transmitted pattern of beliefs, practices and identities oriented toward what participants treat as sacred, ultimate or transcendent. This is a comparative definition, not a universally accepted set of necessary and sufficient conditions. The seven requested dimensions help evaluate a tradition; none should be assumed present in every religion.",
+    "1.1.2": "<strong>Emotional fulfillment and unsupported claims:</strong> Meaning, consolation and belonging can arise from ritual and relationships as well as doctrines. Where reassurance depends on an afterlife or divine promise, ask what evidence supports that promise. Comfort neither establishes truth nor disproves it; lack of support should be assessed claim by claim rather than built into the category’s definition.",
+    "1.1.3": "<strong>Standards of evidence:</strong> Traditions differ over testimony, revelation, experience, argument and science. The curator’s central test is whether confidence is proportionate to the available reasons, including contrary evidence. A vivid experience can establish that someone had an experience without establishing its proposed supernatural cause.",
+    "1.1.4": "<strong>Entities and testability:</strong> Distinguish how many entities are posited, how elaborate their attributes are and what observations they predict. Many entities can be testable; a single vaguely specified entity can be insulated from tests. Claims about a wholly inaccessible realm differ from claims about healing, historical events or observable intervention.",
+    "1.1.6": "<strong>Eschatology and reward:</strong> Eschatology concerns ultimate destiny or final things. Traditions vary in their emphasis on judgment, rebirth, liberation, ancestors or this-worldly practice. Reward for correct belief is one pattern, not a defining requirement, and should not be presumed the dominant pattern without a specified comparison.",
+    "1.1.7": "<strong>Deities and outsiders:</strong> Some religions center relationships with deities; others do not require a creator god. Attitudes to outsiders range from condemnation to hospitality or pluralism. Ask separately about official teaching, actual practice and whether dissent or departure is penalized.",
+    "1.1.8": "The definition identifies an object of study; the seven dimensions test particular features. This keeps the curator’s critical questions intact without making their strongest answers true merely by definition. A tradition can qualify as religious while differing sharply from another in evidence standards or treatment of dissent.",
+    "2.1.0": "The lists below cover major possible goods and harms, not every consequence of every religion. Separate effects of a doctrine, an institution and an individual, and compare them with realistic alternatives. A benefit may be real without establishing the doctrine’s truth; a harm may have religious and nonreligious causes.",
+    "2.1.7": "Religious practices and relationships can offer comfort and meaning to some people. Experiences differ, and the benefit should not be assumed universal or uniquely religious. A comparison should distinguish support from family and community, ritual participation and belief in a specific doctrine.",
+    "2.1.20": "Religious identities and doctrines can help authorize exclusion or violence, while political power, territory and material interests may also contribute. A responsible account asks what religious commitment changed in a particular conflict rather than assigning every conflict between religious groups to religion alone.",
+    "2.1.22": "Dogmatic rejection of well-supported findings can impede inquiry, as in opposition to evolutionary explanations on scriptural grounds. Ethical restrictions on a research method are a different issue: disagreement about what should be permitted does not automatically deny the relevant scientific facts.",
+    "2.1.30": "Resistance becomes harmful when it protects a practice despite strong reasons to change it. “Modern” is not itself a synonym for justified or beneficial; the relevant standard is the evidence and reasons for the proposed reform.",
+    "2.1.32": "Fear, shame, coercion and threatened exclusion can cause distress. Other people find religious life supportive. These possibilities do not justify diagnosing believers or inferring an individual’s mental health from their religious identity.",
+    "2.1.34": "Punishing questions or making belonging conditional on assent can discourage independent judgment. The mechanism matters more than a blanket description of believers, and it can occur in secular institutions too.",
+    "2.1.36": "The goods and harms cannot be totaled by counting list items. Their scale, severity, distribution and avoidability matter. Ask whether a benefit requires the contested doctrine and whether institutional safeguards could reduce a harm without losing the benefit.",
+    "3.1.0": "The critique contains three claims: belief is encouraged beyond its support; that encouragement is conscious; and its consequences are religion’s greatest harm, delaying humanity’s maturity. The first can be assessed through particular evidence standards. The second requires evidence of intent, and the third requires a defined measure of maturity and comparison with other harms.",
+    "3.1.3": "<strong>Religious belief:</strong> Where faith means trusting a claim despite insufficient support or treating doubt as disloyalty, the curator’s objection has force. But believers may dispute what counts as evidence, not knowingly reject evidence. Examine their reasons and responses to counterevidence before attributing conscious manipulation.",
+    "3.1.4": "<strong>Science and secular outlooks:</strong> Scientific methods aim at public checking, error correction and revisability. Secular people and institutions can still be dogmatic. The proper contrast is between practices that calibrate belief and those that insulate it from correction, not between two uniformly rational and irrational populations.",
+    "3.1.6": "Confidence in an afterlife or divine purpose can be comforting without being warranted. Whether evidence is possible depends on the specified claim; an alleged observable intervention is different from a being defined to have no detectable effects.",
+    "3.1.13": "A doctrine accepted without scrutiny can preserve an unjust practice, while religious reasoning can also be invoked to challenge it. In debates about slavery, gender or sexuality, identify the argument and its consequences rather than treating religious affiliation as a sufficient explanation of moral improvement or failure.",
+    "3.1.19": "The strongest version is a mechanism: rewarding certainty and penalizing doubt can disable error correction across many decisions. This makes the harm potentially far-reaching. Calling it the greatest harm still requires comparative evidence about severity and scope; the present discussion does not supply a measured history of humanity’s delayed development.",
+    "3.1.21": "<strong>Proposed division of roles:</strong> Some people assign meaning to faith and empirical explanation to science. That division works only where their claims do not overlap. Assertions about miracles, creation or historical events can have evidential consequences; labeling them existential does not exempt them from scrutiny.",
+    "3.1.23": "The practical standard is to allow questions, disclose uncertainty and revise confidence when reasons change. Community benefits do not compensate epistemically for unsupported claims: being useful does not make a claim true. They do matter when evaluating institutions and designing less dogmatic alternatives.",
+    "3.2.0": "The objection is serious, but “valid” should not be used to endorse an untested historical ranking. Its most defensible core is that institutions which reward belief beyond evidence obstruct correction. Deliberate promotion and the claim of greatest harm require additional support.",
+    "3.2.1": "<strong>Evidence:</strong> Ask what observation or argument would lower confidence, whether rival traditions could invoke the same method for incompatible conclusions, and whether testimony or experience is independently checked. These questions test reliability without assuming that every believer lacks reasons.",
+    "3.2.3": "<strong>Discouraging inquiry:</strong> Threats of punishment or loss of community can make doubts costly to express. That is a concrete route from institutional pressure to inhibited revision. Distinguish sincere teaching, unreflective transmission and deliberate deception rather than treating them as identical.",
+    "3.2.7": "A stronger investigation would specify a domain—science education, treatment of dissent or public policy—and compare outcomes and mechanisms across institutions. The conclusion supported here is conditional: when loyalty requires confidence beyond the evidence, intellectual independence suffers. Neither a universal causal history nor a ranking of all harms has been established.",
+    "1.2.0": "Religion can be described through a cluster of features rather than one uncontested essence. Addressing the requested criteria:<br><br>1. <strong>Community:</strong> Shared practices and narratives can sustain belonging; the strength and costs of membership vary.<br><br>2. <strong>Emotional fulfillment:</strong> Comfort may come from relationships, ritual or claims about ultimate reality. If it depends on an unsupported claim, its usefulness does not supply the missing evidence.<br><br>3. <strong>Evidence:</strong> Compare confidence with reasons, check competing explanations and ask what would change a belief. Neither revelation nor scientific language guarantees reliability.<br><br>4. <strong>Ontology and testing:</strong> Count and complexity of proposed entities are separate from testability. Specify what a claim predicts and what would count against it.<br><br>5. <strong>Adaptation:</strong> Institutions can reinterpret doctrines and absorb local practices, but others resist; adaptation need not mean the revised belief is better supported.<br><br>6. <strong>Ultimate destiny:</strong> Judgment, rebirth, liberation and other accounts differ. Reward for assent is not a necessary feature of religion.<br><br>7. <strong>Deities and outsiders:</strong> Not every tradition requires a creator god. Evaluate actual teaching and treatment of nonbelievers, including freedom to question and leave.<br><br>These dimensions preserve the curator’s critical focus while avoiding a definition that condemns or vindicates every religion in advance.",
+    "2.2.0": "Religions can have both positive and negative aspects, which can manifest in various ways. Here is a broad, non-exhaustive list of potential goods and ills associated with religions:<br/><br/>Potential Goods:<br/><br/>1. Sense of community and belonging: Religions often provide a supportive community and a shared identity, fostering social cohesion and a sense of belonging.<br/><br/>2. Moral and ethical guidance: Many religions offer moral and ethical frameworks that can promote virtues such as compassion, honesty, and respect for others.<br/><br/>3. Meaning and purpose: Religions can provide a sense of meaning, purpose, and existential comfort, particularly in the face of life’s challenges and the inevitability of death.<br/><br/>4. Spiritual and emotional fulfillment: Religious beliefs and practices can offer spiritual and emotional fulfillment, inner peace, and a sense of transcendence.<br/><br/>5. Charitable and humanitarian efforts: Many religious organizations and individuals engage in charitable work, humanitarian aid, and community service.<br/><br/>6. Preservation of cultural heritage and traditions: Religions often play a role in preserving cultural heritage, traditions, and values across generations.<br/><br/>7. Promotion of virtues: Religions can encourage virtues such as forgiveness, humility, and selflessness, which can contribute to personal growth and societal harmony.<br/><br/>Potential Ills:<br/><br/>1. Intolerance and discrimination: Some religious beliefs and practices can lead to intolerance, discrimination, and prejudice against those who hold different beliefs or identities.<br/><br/>2. Violence and extremism: Extremist interpretations of religious teachings have been used to justify violence, terrorism, and human rights abuses throughout history.<br/><br/>3. Oppression and subjugation: Certain religious doctrines or practices can contribute to the oppression and subjugation of specific groups, such as women, minorities, or non-believers.<br/><br/>4. Conflict and division: Religious differences and competing claims to truth can lead to conflicts, wars, and divisions within and between societies.<br/><br/>5. Resistance to scientific progress: Some religious beliefs or interpretations can conflict with scientific discoveries and hinder the advancement of knowledge and progress.<br/><br/>6. Exploitation and abuse: Religious authority figures or institutions have been implicated in cases of exploitation, abuse, and corruption, particularly involving vulnerable individuals.<br/><br/>7. Promotion of harmful practices: Practices defended with religious authority can cause harm, including coercive marriage or dangerous deprivation. Such practices can also have social and cultural causes; neither their distribution nor their justification should be inferred from a religion’s name alone.<br/><br/>8. Suppression of critical thinking: Some religious teachings may discourage critical thinking, questioning, or dissent, potentially leading to intellectual stagnation or indoctrination.<br/><br/>It’s important to note that these potential goods and ills are not universal or inherent to all religions. The manifestation and extent of these aspects can vary widely depending on the specific religion, interpretation, and cultural context.",
+    "4.1.18": "B) Their complexity and testability must be assessed separately",
+    "4.1.55": "B) Complexity and testability must be assessed separately.",
+    "4.1.54": "B) Beliefs proportionate to empirical evidence.",
+    "4.1.59": "B) Delay in humanity’s intellectual and moral maturity—a claim requiring further evidence, not a measured result here.",
+    "4.2.0": "1. Which item is a standard for testing empirical claims rather than a required defining feature of every religion?<br/>a) Fostering group identity and community<br/>b) Offering emotional fulfillment through unsubstantiated claims<br/>c) Strict adherence to scientific reasoning and evidence<br/>d) Positing complex ontological realms or entities<br/><br/>2. According to the list of potential goods of religion, which of the following is not included?<br/>a) Promotion of critical thinking<br/>b) Moral and ethical guidance<br/>c) Preservation of cultural heritage and traditions<br/>d) Spiritual and emotional fulfillment<br/><br/>3. Which potential ill of religion is associated with the suppression of intellectual growth?<br/>a) Resistance to scientific progress<br/>b) Violence and extremism<br/>c) Charitable and humanitarian efforts<br/>d) Promotion of virtues<br/><br/>4. The definition provided suggests that religions can vary in their:<br/>a) Epistemological commitments<br/>b) Ontological complexity<br/>c) Ability to evolve and adapt within cultures<br/>d) All of the above<br/><br/>5. Which of the following is not included in the list of potential ills of religion?<br/>a) Exploitation and abuse<br/>b) Promotion of harmful practices<br/>c) Encouragement of critical thinking<br/>d) Intolerance and discrimination<br/><br/>6. According to the critique discussed, which aspect of religion is argued to have hindered humanity’s maturity?<br/>a) Resistance to scientific advancements<br/>b) Promotion of community and belonging<br/>c) Preservation of cultural heritage and traditions<br/>d) Encouragement of charitable efforts<br/><br/>7. The definition suggests that religions often include beliefs or narratives about:<br/>a) The ultimate destiny or end-state of the universe<br/>b) The promotion of scientific progress<br/>c) The condemnation of all other belief systems<br/>d) The strict adherence to empirical evidence<br/><br/>8. Which listed category names the provision of purpose most directly?<br/>a) Moral and ethical guidance<br/>b) Spiritual and emotional fulfillment<br/>c) Meaning and purpose<br/>d) Promotion of virtues<br/><br/>9. According to the response, the impact of religion on human progress and maturity is:<br/>a) Universally positive<br/>b) Universally negative<br/>c) Complex and multifaceted<br/>d) Irrelevant to human development<br/><br/>10. Which aspect of religion is criticized for potentially leading to intellectual stagnation or indoctrination?<br/>a) Oppression and subjugation<br/>b) Promotion of harmful practices<br/>c) Indoctrination and discouragement of critical thinking<br/>d) Resistance to scientific progress<br/><br/>Answers:<br/>1. c<br/>2. a<br/>3. a<br/>4. d<br/>5. c<br/>6. a<br/>7. a<br/>8. c<br/>9. c<br/>10. c"
+  },
+  "countChecks": [
+    {
+      "name": "section1 column1 ol",
+      "selector": "#prompt-1 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        7
+      ]
+    },
+    {
+      "name": "section2 column1 ol",
+      "selector": "#prompt-2 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        8,
+        8
+      ]
+    },
+    {
+      "name": "section2 column1 ul",
+      "selector": "#prompt-2 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "section3 column1 ol",
+      "selector": "#prompt-3 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "section3 column1 ul",
+      "selector": "#prompt-3 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "section3 column2 ol",
+      "selector": "#prompt-3 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        4
+      ]
+    },
+    {
+      "name": "section4 column1 ol",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section4 column1 ul",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "section5 column1 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "preambleHeadingIndexes": [
+    0
+  ],
+  "headings": [
+    "Provide a full and rigorous definition of a religion.",
+    "Provide a comprehensive list of religions’ goods and ills.",
+    "Some would argue that the greatest harm of religion is its conscious promotion of a degree of belief that exceeds the degree of the relevant evidence which has led to a regrettable delay in humanity’s maturity. Weigh in on this.",
+    "Create a 10-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "intro": "The original definition request includes seven explicit criteria, followed by benefits, harms and the curator’s challenge to belief beyond evidence. Both response tracks, their ten-question quizzes and fifteen discussion questions are retained.",
+  "description": "Religion defined and assessed through community, evidence, testability, benefits, harms and the curator’s critique of unwarranted belief.",
+  "leadingTextReplacements": {
+    "4.1.6": "Which possible source of religious comfort still needs independent evidence for its truth?",
+    "4.1.11": "Which practice most directly answers the curator’s concern about unsupported certainty?",
+    "4.1.16": "Which statement about religious claims is most accurate?",
+    "4.1.26": "What can eschatology address, without being required in every religion?",
+    "4.1.31": "Which treatment of outsiders can reinforce exclusion in some traditions?",
+    "4.1.36": "Which consequence does the curator propose, rather than establish by comparative historical evidence?"
+  }
+}

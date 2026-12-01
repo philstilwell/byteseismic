@@ -1,0 +1,140 @@
+{
+  "pageFile": "epistemology/what-is-epistemology/index.html",
+  "wordpressId": 390,
+  "snapshot": "what-is-epistemology-wordpress-390.html",
+  "sourceUrl": "http://byteseismic.com/2024/02/10/what-is-epistemology/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "a5b34b5da557b486be0920851c9f6d8b4ecaefb909fa4646207759c1105a7ff5",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "introHeading": "What is Epistemology?",
+  "highlights": [],
+  "replacements": {
+    "1.1.2": "<strong>What is knowledge?</strong> How does knowing differ from merely believing truly? Truth, belief and justification form a familiar proposed analysis, but Gettier cases challenge their joint sufficiency: a justified belief can be true through the wrong kind of luck.",
+    "1.1.7": "Approaches include rationalism, which gives reason an independent role in some knowledge; empiricism, which emphasizes experience; and skepticism, which challenges particular knowledge claims or their possibility. Pragmatists investigate inquiry and its practical consequences without simply equating truth with whatever is useful. Social and formal epistemology study interpersonal practices and mathematical models of belief; neither began only recently.",
+    "1.2.2": "What does it mean to know something? A belief can be true by accident, so truth alone does not settle whether it is knowledge.",
+    "1.2.7": "<strong>Justification:</strong> What makes a belief epistemically supported? Evidence, coherence and reliable belief-forming processes offer different answers. Agreement can be evidence in suitable circumstances, but consensus alone does not make a belief true.",
+    "1.2.8": "<strong>Skepticism:</strong> Which knowledge claims survive skeptical challenges? Some arguments target an entire domain; others target particular methods or beliefs. Denying absolute certainty is not automatically denying knowledge, since fallibilists allow knowledge without infallibility.",
+    "1.2.9": "<strong>Internalism and externalism:</strong> In debates about justification, internalists locate its basis in mental states or reasons accessible to the subject, depending on the version. Externalists may allow factors such as a reliably truth-producing process that the subject need not recognize. The distinction is not simply individual thought versus social context, and internalism does not make external truth depend on our minds.",
+    "1.2.10": "<strong>A priori and a posteriori:</strong> Is a belief justified independently of experience, or through experience? Experience may be needed to acquire the concepts used in an a priori judgment; the issue is what supplies its justification.",
+    "2.1.0": "These examples show how explicit evidence standards can improve inquiry. They are illustrations of methods, not proof that studying epistemology guarantees good results.",
+    "2.1.2": "Medical research distinguishes an observed improvement from an improvement caused by treatment. Random assignment can reduce confounding, while systematic reviews compare studies and their limitations. Poor design, missing data and limited applicability can still undermine conclusions; no method automatically supplies the best evidence.",
+    "2.1.4": "Legal fact-finding illustrates how evidence standards distribute the risks of error. Presumption of innocence and prosecution burdens in criminal proceedings differ from other kinds of legal decision, and rules vary by jurisdiction. High standards aim to reduce wrongful conviction; they cannot guarantee a correct verdict.",
+    "2.1.6": "Scientific inquiry compares predictions with observations and examines uncertainty and competing explanations. <a href=\"https://home.cern/science/physics/higgs-boson\">CERN describes</a> the 2012 announcement of a new particle by ATLAS and CMS and the subsequent checks supporting its identification as a Higgs boson. The example illustrates cumulative testing rather than instant certainty from peer review.",
+    "2.1.8": "Machine-learning systems infer patterns from training data. Their performance on new cases, uncertainty and failure modes require separate evaluation; producing a confident answer is not the same as knowing it is true. Epistemology helps formulate those questions but does not by itself validate an autonomous vehicle or a medical system.",
+    "2.1.11": "The common benefit is making evidence, assumptions and possible errors open to examination. Better inquiry can support better decisions, while resources, incentives and value judgments also affect the outcome.",
+    "2.2.1": "<strong>1. Medical diagnosis:</strong> Comparing alternative explanations and interpreting test results in context can reduce premature conclusions. Sound reasoning still depends on adequate information and does not guarantee a correct diagnosis.",
+    "2.2.2": "<strong>2. Legal arguments:</strong> Distinguishing a claim from the evidence supporting it helps assess testimony and inference. Persuasive advocacy and accurate fact-finding can diverge, so argumentative skill alone does not ensure justice.",
+    "2.2.3": "<strong>3. Scientific discovery:</strong> Explicit predictions, checks for bias and scrutiny by others make errors easier to detect. Scientists remain vulnerable to confirmation bias; the point of these practices is to expose it rather than assume it absent.",
+    "2.2.4": "<strong>4. Historical investigation:</strong> Comparing documents, artifacts and testimony can reveal conflicts and gaps. A careful reconstruction states what its sources support and where uncertainty remains, rather than promising a complete and undistorted past.",
+    "2.2.5": "<strong>5. Personal decisions:</strong> Compare options, consequences and the evidence for them. Emotions may reveal what matters to someone; they need not be excluded, but neither should their intensity be mistaken for evidence that a factual belief is true.",
+    "2.2.7": "<strong>7. Open-mindedness:</strong> Examining opposing arguments can expose assumptions. Openness means willingness to revise for good reasons, not giving every claim equal weight or assuming that exposure alone removes bias.",
+    "3.1.0": "The source offered broad portraits rather than three fully documented anecdotes. The following illustrations retain its individuals while distinguishing established work from interpretations of their intellectual character.",
+    "3.1.2": "Einstein’s 1905 paper on moving bodies starts from problems in electrodynamics and develops explicit postulates about relativity and light. It illustrates how questioning assumptions can produce a testable theory, rather than showing that everything is relative. The source’s quotation about curiosity is omitted here because its provenance was not established in this review. <a href=\"https://server.fourmilab.ch/etexts/einstein/specrel/www/\">Read the translated paper</a>.",
+    "3.1.4": "Popper proposed falsifiability as a criterion for empirical scientific theories: they should exclude possible observations. That proposal emphasizes risky tests and criticism, not a claim that scientists aim only to disprove their own theories. His criticism of psychoanalysis and some versions of Marxism is a philosophical assessment, not a settled classification of every associated claim. Applying a falsification also requires checking auxiliary assumptions and measurements.",
+    "3.1.6": "Becquerel discovered spontaneous radioactivity; Marie and Pierre Curie investigated it and discovered polonium and radium. In her <a href=\"https://openbooks.library.umass.edu/giftsofspeech/chapter/marie-curie-radium-and-the-new-concepts-in-chemistry-december-11-1911/\">1911 Nobel lecture</a>, Marie Curie describes using unexpectedly strong activity in minerals as evidence for unknown substances and pursuing chemical separation. This is a concrete illustration of measurement guiding a hypothesis, not evidence for every claim about her private epistemology. The source’s unattributed quotation is omitted.",
+    "3.1.7": "These illustrations identify practices worth examining: explicit assumptions, exposure to criticism and measurement-led investigation. Achievement alone does not establish that an individual had an excellent epistemology in every domain.",
+    "3.2.2": "Curie’s 1911 lecture explains how activity measurements guided the search for new elements and how separation and characterization supplied further evidence. The inference from anomalous activity to an unknown substance was a hypothesis to investigate, not a deductive discovery from a single reading. This offers a better-defined example than attributing motives or universal replicability to her work.",
+    "3.2.4": "In Plato’s dialogues, Socrates questions proposed definitions and tests their implications. These are literary-philosophical portrayals, not verbatim records of every historical encounter. Their epistemic value is to expose inconsistencies and invite revision; questioning alone does not guarantee that the questioner’s assumptions are correct.",
+    "3.2.6": "Sagan is presented in the source as an advocate of evidence and critical skepticism, but no particular incident is supplied. The lesson is a methodological one: entertain possibilities while asking what evidence would discriminate among them. This review retains that illustration without inventing a biographical anecdote or inferring the quality of all his beliefs from his reputation.",
+    "4.1.16": "<strong>Question 4:</strong> Which listed philosopher is especially associated with early modern British empiricism?",
+    "4.1.23": "B) Challenges to whether knowledge claims are adequately supported or possible in a given domain.",
+    "4.1.28": "B) Reason can provide an independent source of some knowledge.",
+    "4.1.33": "B) Deducing within Euclidean geometry that a triangle’s interior angles sum to 180 degrees.",
+    "4.1.44": "C) In Popper’s proposal, a scientific theory must rule out possible observations.",
+    "4.1.56": "<strong>Answer 5:</strong> B) Challenges to whether knowledge claims are adequately supported or possible in a given domain.",
+    "4.1.57": "<strong>Answer 6:</strong> B) Reason can provide an independent source of some knowledge.",
+    "4.1.58": "<strong>Answer 7:</strong> B) The deduction within Euclidean geometry; whether physical space is Euclidean is a separate empirical question.",
+    "4.1.60": "<strong>Answer 9:</strong> C) In Popper’s proposal, a scientific theory must rule out possible observations.",
+    "4.2.3": "Which alone is insufficient to establish that an external factual claim is true? a) Reliable perception under appropriate conditions b) A sound deduction from known premises c) Reliable, appropriately supported testimony d) A strong feeling of certainty without supporting evidence",
+    "4.2.4": "Gettier cases challenge the sufficiency of justified true belief by illustrating: a) Every true belief is knowledge. b) Truth is unnecessary for knowledge. c) A justified belief can be true through epistemically problematic luck. d) Every justified belief is false.",
+    "4.2.6": "Internalism about justification generally locates its basis in: a) Only inaccessible external processes b) Relevant mental states or internally accessible reasons, depending on the version c) Universal social agreement d) A person’s popularity",
+    "4.2.7": "A priori justification is: a) Justification supplied by sensory observation b) Justification independent of experience, even if experience was needed to acquire the concepts c) Justification consisting only in group agreement d) Justification that is necessarily infallible",
+    "4.2.10": "Which is a useful practical aim of studying epistemology? a) Certainty about every topic b) Evaluating knowledge claims and their support c) Indoctrination into one doctrine d) Uncritical acceptance of authority",
+    "4.2.14": "d) A strong feeling of certainty without supporting evidence.",
+    "4.2.15": "c) A justified belief can be true through epistemically problematic luck; the point is not that knowledge requires luck.",
+    "4.2.17": "b) Relevant mental states or internally accessible reasons, depending on the version. This concerns justification, not making truth depend on our mental states.",
+    "4.2.18": "b) Justification independent of experience, even if acquiring the concepts required experience.",
+    "5.1.1": "How do Gettier cases challenge the sufficiency of justified true belief? Why is that different from claiming that justification is impossible?",
+    "5.2.4": "<strong>Internal and external factors:</strong> How does the internalist–externalist debate about justification differ from questions about individual and social sources of information?"
+  },
+  "countChecks": [
+    {
+      "name": "section1 column1 ol",
+      "selector": "#prompt-1 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        4
+      ]
+    },
+    {
+      "name": "section1 column2 ul",
+      "selector": "#prompt-1 .original-response[data-source-column=\"2\"] ul",
+      "child": "li",
+      "expected": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "section4 column1 ul",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "section4 column2 ol",
+      "selector": "#prompt-4 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section5 column1 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column2 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "preambleHeadingIndexes": [
+    3,
+    4
+  ],
+  "headings": [
+    "What is Epistemology?",
+    "Give real-life examples of the power of a rigorous epistemology.",
+    "Provide 3 anecdotes of famous individuals with fine-tuned epistemologies.",
+    "Provide a 10-item quiz on epistemology with answers at the end.",
+    "Provide 15 discussion questions based on our discussion of epistemology above."
+  ],
+  "intro": "Two responses introduce knowledge, justification and skepticism, then examine practical applications and historical illustrations. Both original quizzes and discussion lists are retained, with corrections to definitions, examples and answer keys.",
+  "description": "Epistemology, justification and skepticism: practical examples, qualified historical illustrations, two original quizzes and discussion questions."
+}

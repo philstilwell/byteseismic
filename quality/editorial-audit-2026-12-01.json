@@ -1,0 +1,2440 @@
+{
+  "date": "2026-12-01",
+  "status": "verified",
+  "pages": [
+    {
+      "title": "Logic",
+      "pagePath": "/epistemology/logic/",
+      "source": "http://byteseismic.com/2024/04/15/logic/",
+      "wordpressId": 6302,
+      "decisions": [
+        "Read entire original and current page; restored five exact prompts, ten distinct ChatGPT/Claude responses, two seven-item quizzes and keys, two fifteen-question discussions, and source Book of Proof link.",
+        "Corrected logic classification, validity/soundness, syllogism scope, formalization limits and normative/descriptive reasoning; retained useful original field descriptions and discussion questions.",
+        "Qualified fair independent coin assumptions; separated Malthus growth-model premises from valid mathematics and descriptive genetics from ethical policy premises.",
+        "Corrected heap/Court confusion, replaced fabricated miners derivation with original research scenario, qualified fuzzy-logic resolution and Zeno infinite-series explanation. Preserved original three-case order while explicitly acknowledging lack of evidence for public-opinion reversals.",
+        "Repaired all dependent quiz errors and affected discussion questions, keeping source line-break structure for Claude lists."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/logic/",
+        "sourceSha256": "31939fa86d535b9179d477c50621ac7d4609530d9a6521da10ccbf00f34dfa2f",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 55,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 37,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "ChatGPT quiz and answers": [
+            7,
+            7
+          ],
+          "ChatGPT discussions": [
+            15
+          ]
+        },
+        "sha256": "97645158ceaf953839879033bac43cc31c059215cf1552367dfffb4fda5c101e",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Logic",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 320,
+          "ranges": [
+            [
+              1,
+              120
+            ],
+            [
+              121,
+              230
+            ],
+            [
+              231,
+              320
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/logic-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 381,
+          "ranges": [
+            [
+              1,
+              140
+            ],
+            [
+              141,
+              265
+            ],
+            [
+              266,
+              381
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/logic-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "manualFormatChecks": {
+          "ClaudeQuiz": 7,
+          "ClaudeAnswerKey": 7,
+          "ClaudeDiscussionQuestions": 15,
+          "bothThreeCaseSequences": true,
+          "originalBookLinkPreserved": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit.",
+        "Unverified original attributions or historical assertions are explicitly identified or qualified in the revised responses; curator wording is preserved."
+      ],
+      "supportingSources": [
+        "https://johnmacfarlane.net/ifs-and-oughts.pdf",
+        "https://oll.libertyfund.org/titles/malthus-an-essay-on-the-principle-of-population-1798-1st-ed"
+      ]
+    },
+    {
+      "title": "Recent Issues in Epistemology",
+      "pagePath": "/epistemology/recent-issues-in-epistemology/",
+      "source": "http://byteseismic.com/2024/03/02/recent-issues-in-epistemology/",
+      "wordpressId": 1824,
+      "decisions": [
+        "Read complete source and current page; restored all five prompts, ten ChatGPT/Gemini responses, two five-item quizzes with end-position keys and two fifteen-question discussion lists.",
+        "Kept original March 2024 temporal frame; distinguished longstanding epistemological issues and game-theory concepts from newer applications rather than presenting the archive as a current-news survey.",
+        "Corrected criterion particularism/methodism confusion, fallibilism versus skepticism, virtue abilities versus character, framework-relative justification versus truth, and extended versus distributed knowing.",
+        "Corrected dynamic inconsistency, network multiplayer claim, evolutionary convergence, social utility versus selfishness and imperfect versus incomplete information. Linked original quantum-game and Harsanyi research to establish historical scope.",
+        "Removed unsupported assertions of measured growth and universal absence of data; separated relevance, public attention, publication counts and causal attribution. Preserved contrasting response approaches while making evidential limits consistent.",
+        "Repaired both interest-growth quiz answers, Gemini question with no correct answer and temporal-change definition; retained effective questions and original nested option structures."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/recent-issues-in-epistemology/",
+        "sourceSha256": "b1a5ef0b0e1839fc921ad3b665e1fa45f52aed807d24a92f260e855146080d91",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 110,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 53,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section4 column1 ordered lists": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "section4 column2 ordered lists": [
+            5,
+            5
+          ],
+          "section5 column1 ordered lists": [
+            15
+          ],
+          "section5 column2 ordered lists": [
+            15
+          ]
+        },
+        "sha256": "48c27dbbe34322426d12dd1e6c38e6727465d7022434e4a2ee5c972d1586f331",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Recent Issues in Epistemology",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 355,
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              250
+            ],
+            [
+              251,
+              355
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/recent-issues-in-epistemology-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 457,
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              250
+            ],
+            [
+              251,
+              360
+            ],
+            [
+              361,
+              457
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/recent-issues-in-epistemology-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://academic.oup.com/book/32817",
+        "https://arxiv.org/abs/quant-ph/9806088",
+        "https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.14.3.159"
+      ]
+    },
+    {
+      "title": "Shades of Certainty",
+      "pagePath": "/epistemology/shades-of-certainty/",
+      "source": "http://byteseismic.com/2024/05/11/shades-of-certainty/",
+      "wordpressId": 8512,
+      "decisions": [
+        "Read entire original essay and all responses plus complete current page. Restored five full prompts, original essay verbatim including its image, all fifteen model responses, three ten-item quiz/key sets and three fifteen-question discussions.",
+        "Preserved curator position favoring proportional confidence while making critiques distinguish not-believing from believing-not, categorical assent from credence, truth values from uncertainty and classification from exhaustive description.",
+        "Replaced generic praise with direct critique of beer-spending proxy, unsupported infinite granularity, misleading image terminology and claims that belief changes must be slow. Reformulations explicitly limit the impossible request to answer all possible refutations.",
+        "Retained all original dialogue turns and speaker order, revised author responses to actual objections, corrected multiple-proposition God example and misleading Earth/climate examples; completed Claude placeholder with two closing turns. Opponent turns preserved verbatim.",
+        "Repaired Gemini erroneous third quiz key, unsupported strong-conviction question and dependent sudden-change/conversation questions; updated Claude quiz answers for revised hypothetical probability example."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/shades-of-certainty/",
+        "sourceSha256": "49aea0a7619bedfc364b025409719c19219646aabe4bad662f20287448e998b3",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 169,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 64,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section4 column1": [
+            10,
+            10
+          ],
+          "section4 column2": [
+            10,
+            10
+          ],
+          "section4 column3": [
+            10,
+            10
+          ],
+          "section5 column1": [
+            15
+          ],
+          "section5 column2": [
+            15
+          ],
+          "section5 column3": [
+            15
+          ]
+        },
+        "sha256": "2b578eb9893226af66e2d65a6cc0108389081eb32dc2e5e2ef64c7d90d65fa25",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Shades of Certainty",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "dialogue",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 590,
+          "ranges": [
+            [
+              1,
+              130
+            ],
+            [
+              131,
+              255
+            ],
+            [
+              256,
+              390
+            ],
+            [
+              391,
+              490
+            ],
+            [
+              491,
+              590
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/shades-of-certainty-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 485,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              220
+            ],
+            [
+              221,
+              330
+            ],
+            [
+              331,
+              425
+            ],
+            [
+              426,
+              485
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/shades-of-certainty-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "originalImageReview": {
+          "url": "https://byteseismic.wordpress.com/wp-content/uploads/2024/05/image-1.png?w=745",
+          "downloadSha256": "1bf735b495320f765939e689207f14f45e956ab147633d3bfce79ac8fc6f0aee",
+          "visuallyInspected": true,
+          "description": "Three panels contrast binary, four-level and finer verbal steps with the underlying belief continuum; original granularity terminology retained and clarified in critique."
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": []
+    },
+    {
+      "title": "Swapping Ideologies",
+      "pagePath": "/epistemology/swapping-ideologies/",
+      "source": "http://byteseismic.com/2024/04/14/swapping-ideologies/",
+      "wordpressId": 6182,
+      "decisions": [
+        "Read full source/current; restored five top-level prompts and full quotation plus curator numeric example and concluding question, fifteen distinct responses, three ten-item quizzes/keys and three fifteen-question lists. Third source column has no identifying logo and is explicitly unattributed.",
+        "Preserved curator rejection of compulsory ideological replacement while distinguishing rejection, suspension, partial revision, practical transition and categorical endorsement.",
+        "Corrected every response endorsing incoherent Bayesian arithmetic: exhaustive exclusive A/B sum to one; nonexhaustive neither is an event, not an uncertainty reserve; a zero-prior omitted alternative requires model/prior revision, not ordinary conditioning.",
+        "Corrected strawman claim that quotation demands blind replacement; acknowledged its distinction between certainty and adequate justification. Podcast attribution preserved as source attribution, independently unverified.",
+        "Qualified psychological mechanisms as possible explanations, removed diagnostic assumptions and blanket condemnation of uncertainty/belonging needs; distinguished sunk past investment from real future transition costs.",
+        "Repaired all dependent numeric quiz answers and ambiguous final multiple-choice item; retained effective discussion questions with two targeted refinements."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/swapping-ideologies/",
+        "sourceSha256": "aa0bc07b84760e50e97326ba92b94463bc0cd12e2debb2b812dd6b5249ef55f6",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 127,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 54,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section4 column1": [
+            10,
+            10
+          ],
+          "section4 column2": [
+            10,
+            10
+          ],
+          "section4 column3": [
+            10,
+            10
+          ],
+          "section5 column1": [
+            15
+          ],
+          "section5 column2": [
+            15
+          ],
+          "section5 column3": [
+            15
+          ]
+        },
+        "sha256": "561cefc743313a7b0e696780a0a601b7d214173390a310243d8820d60b364029",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Swapping Ideologies",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "curator",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 391,
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              255
+            ],
+            [
+              256,
+              391
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/swapping-ideologies-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 430,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              220
+            ],
+            [
+              221,
+              330
+            ],
+            [
+              331,
+              430
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/swapping-ideologies-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "additionalCuratorQuestionPreserved": true,
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit.",
+        "Unverified original attributions or historical assertions are explicitly identified or qualified in the revised responses; curator wording is preserved."
+      ],
+      "supportingSources": []
+    },
+    {
+      "title": "Syllogistic Complexity",
+      "pagePath": "/epistemology/syllogistic-complexity/",
+      "source": "http://byteseismic.com/2024/04/16/syllogistic-complexity/",
+      "wordpressId": 6335,
+      "decisions": [
+        "Read complete original and current article; restored five exact prompts, ten ChatGPT/Gemini responses, two ten-item quizzes and keys, and two fifteen-question discussion lists.",
+        "Separated traditional two-premise syllogisms from extended deductions; removed unsupported 7±2 and four/five-premise ceilings, distinguished proof search from checking and language models from formal verification.",
+        "Repaired medical example while retaining its three-stage progression: explicitly hypothetical review rules now conclude a workflow requirement, not a diagnosis from symptoms/SSA alone. Restored missing family-history condition and qualified claims of clinical utility.",
+        "Repaired Drug X ethical example with explicit benefit–harm, alternatives and voluntary-consent assumptions; kept it fictional and conditional, avoiding a treatment recommendation.",
+        "Corrected deduction/general-to-specific confusion, uncertain-premise validity/soundness distinction, erroneous least-certain-premise ceiling, counterexamples, statistical scope and induction-to-deduction translation.",
+        "Updated dependent quiz wording/keys and scope discussion question, retaining effective lists and examples."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/syllogistic-complexity/",
+        "sourceSha256": "1c5448bcb5ecacaa1972fb838c4b680f308b22121a66d8382890dce0522e780a",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 128,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 70,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section4 column1": [
+            10
+          ],
+          "section4 column2": [
+            10,
+            10
+          ],
+          "section5 column1": [
+            15
+          ],
+          "section5 column2": [
+            15
+          ]
+        },
+        "sha256": "ecca163555b7c096129005c7932522c15bc6a4847926e53e2133261263b52500",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Syllogistic Complexity",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "quiz",
+          "discussion"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 434,
+          "ranges": [
+            [
+              1,
+              145
+            ],
+            [
+              146,
+              290
+            ],
+            [
+              291,
+              434
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/syllogistic-complexity-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 424,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              230
+            ],
+            [
+              231,
+              330
+            ],
+            [
+              331,
+              424
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/syllogistic-complexity-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://www.niams.nih.gov/health-topics/sjogrens-disease/diagnosis-treatment-and-steps-to-take",
+        "https://pubmed.ncbi.nlm.nih.gov/11515286/"
+      ]
+    },
+    {
+      "title": "What is Epistemology?",
+      "pagePath": "/epistemology/what-is-epistemology/",
+      "source": "http://byteseismic.com/2024/02/10/what-is-epistemology/",
+      "wordpressId": 390,
+      "decisions": [
+        "Read complete source/current; restored all five prompts, ten responses, two ten-question quizzes with keys and two fifteen-question discussions, including original curator notes.",
+        "Corrected knowledge/JTB, fallibilism, internalism and a priori distinctions; qualified practical success guarantees.",
+        "Corrected Curie attribution with original lecture, replaced unverifiable quotation-driven portraits with bounded historical illustrations, and retained all six named individuals without inventing anecdotes.",
+        "Repaired Gettier wrong answer, Eurocentric father label, Euclidean scope, Popper and internalism quiz items and dependent keys."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/what-is-epistemology/",
+        "sourceSha256": "a5b34b5da557b486be0920851c9f6d8b4ecaefb909fa4646207759c1105a7ff5",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 133,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 47,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            4
+          ],
+          "section1 column2 ul": [
+            3,
+            5,
+            4
+          ],
+          "section4 column1 ul": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "section4 column2 ol": [
+            10,
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            15
+          ]
+        },
+        "sha256": "efd1d1255a08efb35402dff851c5f65e26efde1c09ec087cbc3752cd31983ff5",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "What is Epistemology?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 411,
+          "ranges": [
+            [
+              1,
+              145
+            ],
+            [
+              146,
+              280
+            ],
+            [
+              281,
+              411
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/what-is-epistemology-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 372,
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              250
+            ],
+            [
+              251,
+              372
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/what-is-epistemology-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://openbooks.library.umass.edu/giftsofspeech/chapter/marie-curie-radium-and-the-new-concepts-in-chemistry-december-11-1911/",
+        "https://server.fourmilab.ch/etexts/einstein/specrel/www/",
+        "https://home.cern/science/physics/higgs-boson"
+      ]
+    },
+    {
+      "title": "What is Knowledge?",
+      "pagePath": "/epistemology/what-is-knowledge/",
+      "source": "http://byteseismic.com/2024/02/11/what-is-knowledge/",
+      "wordpressId": 459,
+      "decisions": [
+        "Read all source/current text; preserved five main prompts, all six curator pushbacks and their exact wording, split quotation continuation and meta-discussion question, twelve response columns, two ten-item quizzes/keys and two fifteen-question discussion lists.",
+        "Restored full continued exchanges, replacing current truncated excerpts; retained curator preference for rational credence and explicit semantic separation.",
+        "Corrected truth versus infallible access, conditions of knowing versus warranted assertion, JTB circularity claim, subjective-truth substitution and probability versus truth.",
+        "Removed unsupported continual-learning/self-awareness promises, qualified alleged field-wide epistemic turn, repaired Gettier key and dependent quiz/discussion items."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/what-is-knowledge/",
+        "sourceSha256": "726f115d4829858566861b67af8ef58d85270a23437ce9df34b0ef275448d658",
+        "originalPrompts": 19,
+        "curatorProsePrompts": 8,
+        "originalHeadings": 5,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 237,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 66,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ul": [
+            3
+          ],
+          "section1 column2 ul": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "section2 column2 ul": [
+            3,
+            3,
+            3,
+            1
+          ],
+          "section2 column3 ul": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "section2 column4 ul": [
+            3,
+            2,
+            2,
+            1,
+            3,
+            3
+          ],
+          "section3 column2 ul": [
+            3,
+            3,
+            2
+          ],
+          "section4 column1 ul": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "section4 column2 ol": [
+            10,
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            5,
+            5,
+            5
+          ]
+        },
+        "sha256": "2750930019bd99622a9f23aa8fa4bff2f6b5a739552139e102432e18f20c212a",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "What is Knowledge?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 769,
+          "ranges": [
+            [
+              1,
+              150
+            ],
+            [
+              151,
+              320
+            ],
+            [
+              321,
+              490
+            ],
+            [
+              491,
+              650
+            ],
+            [
+              651,
+              769
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/what-is-knowledge-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 528,
+          "ranges": [
+            [
+              1,
+              120
+            ],
+            [
+              121,
+              255
+            ],
+            [
+              256,
+              390
+            ],
+            [
+              391,
+              528
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/what-is-knowledge-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": []
+    },
+    {
+      "title": "&#8216;A Priori&#8217; Knowledge Issues",
+      "pagePath": "/epistemology/a-priori-knowledge-issues/",
+      "source": "http://byteseismic.com/2024/03/06/a-priori-knowledge-issues/",
+      "wordpressId": 2642,
+      "decisions": [
+        "Read complete original/current; recovered wrapped first prompt/response pair using exact leaf columns, preserving all five prompts, ten responses, Gemini misunderstanding note, extra fifteen-question list, both ten-item quizzes/keys and final two fifteen-item lists.",
+        "Separated origins, truth-makers and justification; explained limits of innateness, intuition, consistency, necessity and Platonism as grounds.",
+        "Developed skeptical arguments without equating concept acquisition with justification; corrected Quine, Sellars, geometry/incommensurability and unsupported Feyerabend attribution.",
+        "Updated dependent quizzes and discussions while preserving curator skeptical stance and effective source questions."
+      ],
+      "verification": {
+        "pagePath": "/epistemology/a-priori-knowledge-issues/",
+        "sourceSha256": "ac11d719056a90bb2e8bb1de7f7b98a4b8067abb3b7818e6b6297560d377ed88",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 96,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 49,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            5
+          ],
+          "section1 column1 ul": [
+            2,
+            2,
+            2,
+            1,
+            2
+          ],
+          "section1 column2 ol": [
+            15
+          ],
+          "section2 column1 ol": [
+            6
+          ],
+          "section3 column1 ol": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "section3 column1 ul": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "section3 column2 ol": [
+            5
+          ],
+          "section4 column1 ol": [
+            10,
+            10
+          ],
+          "section4 column2 ol": [
+            10,
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            15
+          ]
+        },
+        "sha256": "8fa9f8936e7b405452d7a6c2771af98186f000e173db09d14cadea5728d01691",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "&#8216;A Priori&#8217; Knowledge Issues",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 302,
+          "ranges": [
+            [
+              1,
+              165
+            ],
+            [
+              166,
+              302
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/a-priori-knowledge-issues-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 394,
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              260
+            ],
+            [
+              261,
+              394
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/a-priori-knowledge-issues-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://ditext.com/quine/quine.html",
+        "https://www.ditext.com/sellars/epm0.html"
+      ]
+    },
+    {
+      "title": "Circularity in Moral Realism",
+      "pagePath": "/ethics/circularity-in-moral-realism/",
+      "source": "http://byteseismic.com/2024/07/03/circularity-in-moral-realism/",
+      "wordpressId": 12573,
+      "decisions": [
+        "Read complete original/current; preserved all five headings/prompts and curator caveat, seven excerpts with explicit provenance qualifications, seven conditional reductios, seven three-paragraph essays, ten quiz answers and fifteen questions.",
+        "Located Moore passage and corrected indefinability versus circular definition. Six other source excerpts remain unverified and explicitly labeled at every occurrence; no fabricated quotation authentication.",
+        "Reconstructed valid conditional contradictions with clear additional premises and limits, not assertions that the thinkers accept them; preserved anti-realist grounding challenge.",
+        "Corrected Boyd/consensus, Nagel/objectivity, Parfit overlap, Smith idealization, Mackie error theory and Gibbard expressivism distinctions; replaced unsupported extra quiz accusations with evidence-assessment questions."
+      ],
+      "verification": {
+        "pagePath": "/ethics/circularity-in-moral-realism/",
+        "sourceSha256": "7a29327a44c5bd51a8590dc33c4cbefc73d064c686329685cf2359bfb2f78fc8",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 5,
+        "modelResponses": 5,
+        "blocksRetainedVerbatim": 25,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 126,
+        "bareAnswersExplicitlyRevised": 10,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section2 column1 ol": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "section5 column1 ol": [
+            15
+          ]
+        },
+        "sha256": "a2e1ebba9c547b4d9215ba628428a17c801f795579d1413d3c5e30870b8bc965",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Circularity in Moral Realism",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 443,
+          "ranges": [
+            [
+              1,
+              155
+            ],
+            [
+              156,
+              300
+            ],
+            [
+              301,
+              443
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/circularity-in-moral-realism-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 531,
+          "ranges": [
+            [
+              1,
+              120
+            ],
+            [
+              121,
+              255
+            ],
+            [
+              256,
+              400
+            ],
+            [
+              401,
+              531
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/circularity-in-moral-realism-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit.",
+        "Unverified original attributions or historical assertions are explicitly identified or qualified in the revised responses; curator wording is preserved."
+      ],
+      "supportingSources": [
+        "https://www.gutenberg.org/cache/epub/53430/pg53430-images.html",
+        "https://philosophysmith.com/wp-content/uploads/2018/07/richard-boyd-22how-to-be-a-moral-realist22.pdf",
+        "https://www.homepages.ucl.ac.uk/~uctytho/dfwVariousNagel.htm",
+        "https://www.cambridge.org/core/books/abs/ethics-and-the-a-priori/in-defence-of-the-moral-problem-a-reply-to-brink-copp-and-sayremccord/8AE05FE3E417D11AF892996EF2EBB6CC",
+        "https://academic.oup.com/book/50177/chapter-abstract/422656029"
+      ]
+    },
+    {
+      "title": "Harris&#8217; Notion of Morality",
+      "pagePath": "/ethics/harris-notion-of-morality/",
+      "source": "http://byteseismic.com/2024/07/03/harris-notion-of-morality/",
+      "wordpressId": 12588,
+      "decisions": [
+        "Read full original/current including curator essay; retained five exact prompts/headings, seven model response columns, complete curator essay/two illustrations, six argument reconstructions, ten quiz answers and fifteen discussions.",
+        "Checked linked Harris transcript in full (web lines17–186 across overlapping reads); corrected title, objections that ignore his replies, foundation-versus-circularity, objectivity and motivation distinctions.",
+        "Preserved anti-realist semantic/grounding challenge while correcting unsupported motive claims and genetic inferences; repaired all six argument reconstructions and two answer keys.",
+        "Recovered both original illustrations from WordPress mirror after original domain404; viewed both. Minimal renderer extension permits only exact host substitution, source URLs remain immutable."
+      ],
+      "verification": {
+        "pagePath": "/ethics/harris-notion-of-morality/",
+        "sourceSha256": "a539499d2c0cdaa0ab90cd22b336b7032b9b62c59fd542c96156a2449e340659",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 7,
+        "modelResponses": 7,
+        "blocksRetainedVerbatim": 62,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 74,
+        "bareAnswersExplicitlyRevised": 2,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "section1 column2 ol": [
+            3,
+            3,
+            5,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "section2 column2 ol": [
+            8
+          ],
+          "section3 column1 ol": [
+            3,
+            3
+          ],
+          "section3 column1 ul": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section5 column1 ol": [
+            15
+          ]
+        },
+        "sha256": "da8cd457f512b89a4b9d78baab072bbffd7f3e83d4625af402587777e79a91cb",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Harris&#8217; Notion of Morality",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 403,
+          "ranges": [
+            [
+              1,
+              155
+            ],
+            [
+              156,
+              210
+            ],
+            [
+              211,
+              290
+            ],
+            [
+              291,
+              403
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/harris-notion-of-morality-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 497,
+          "ranges": [
+            [
+              1,
+              120
+            ],
+            [
+              121,
+              255
+            ],
+            [
+              256,
+              380
+            ],
+            [
+              381,
+              497
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/harris-notion-of-morality-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://www.samharris.org/blog/facts-values-clarifying-the-moral-landscape"
+      ]
+    },
+    {
+      "title": "Morality &amp; Human Rights",
+      "pagePath": "/ethics/morality-human-rights/",
+      "source": "http://byteseismic.com/2024/05/05/morality-human-rights/",
+      "wordpressId": 8079,
+      "decisions": [
+        "Restored five prompts and all 15 response columns, three ten-question quizzes/keys and three fifteen-question discussion lists.",
+        "Distinguished moral rights, legal recognition and enforcement; corrected UDHR treaty status and absolute-prohibition versus balancing claims.",
+        "Corrected legal-positivism/anti-realism conflation, disagreement and consensus fallacies, unsupported compromise conclusion and contract-theory caricature.",
+        "Added concrete justification exercises, corrected Shafer-Landau title/authorship and Moral Foundations Theory scope; corrected quiz claims and ambiguous pragmatism question."
+      ],
+      "verification": {
+        "pagePath": "/ethics/morality-human-rights/",
+        "sourceSha256": "3b991d8e52ef5326df819a37d91a4c3e41c114c88c0e5d399392fa40d7e1273e",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 195,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 56,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            3,
+            3
+          ],
+          "section1 column1 ul": [
+            3
+          ],
+          "section1 column2 ul": [
+            4
+          ],
+          "section2 column1 ol": [
+            3,
+            3
+          ],
+          "section2 column1 ul": [
+            2
+          ],
+          "section2 column2 ul": [
+            2,
+            2,
+            2
+          ],
+          "section2 column3 ul": [
+            3,
+            3,
+            3
+          ],
+          "section3 column1 ol": [
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "section3 column2 ul": [
+            1,
+            3,
+            2,
+            2,
+            2
+          ],
+          "section3 column3 ol": [
+            3,
+            3,
+            4
+          ],
+          "section3 column3 ul": [
+            4,
+            3,
+            2,
+            2,
+            2,
+            3
+          ],
+          "section4 column1 ol": [
+            10,
+            10
+          ],
+          "section4 column2 ol": [
+            10,
+            10
+          ],
+          "section4 column3 ol": [
+            10,
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            15
+          ],
+          "section5 column3 ol": [
+            15
+          ]
+        },
+        "sha256": "bfd9d77409565cb1e4fd2afd94f7b40c625d38571b4424e0cf8622403d86b070",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Morality &amp; Human Rights",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 673,
+          "ranges": [
+            [
+              1,
+              165
+            ],
+            [
+              166,
+              365
+            ],
+            [
+              366,
+              529
+            ],
+            [
+              530,
+              673
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/morality-human-rights-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 589,
+          "ranges": [
+            [
+              1,
+              145
+            ],
+            [
+              146,
+              300
+            ],
+            [
+              301,
+              589
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/morality-human-rights-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://research.un.org/en/docs/humanrights/",
+        "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+        "https://moralfoundations.org/",
+        "https://academic.oup.com/book/32534",
+        "https://yalebooks.yale.edu/book/9780300189759/the-moral-foundations-of-politics/"
+      ]
+    },
+    {
+      "title": "Anthropomorphized Gods.",
+      "pagePath": "/humanistic-philosophies/anthropomorphized-gods/",
+      "source": "http://byteseismic.com/2024/05/25/anthropomorphized-gods/",
+      "wordpressId": 10022,
+      "decisions": [
+        "Restored all five prompts, fifteen responses, three ten-item quizzes/keys and three fifteen-item discussion lists.",
+        "Separated anthropocentrism from geocentrism and psychological explanation from truth; retained critical projection thesis without universal causal assertions.",
+        "Qualified myth variants, coercion and symbolic readings; corrected Ganesha heads and unsupported golden Osiris reconstruction using Plutarch section18.",
+        "Replaced unsupported racial/body generalizations and Korean Buddhist hairstyle claim with explicit evidence limits; used identified Michelangelo work, corrected erroneous quiz keys and premises."
+      ],
+      "verification": {
+        "pagePath": "/humanistic-philosophies/anthropomorphized-gods/",
+        "sourceSha256": "eeb925baae0d6478cca713fd2e44f5599fdab0b41ed49ddb6dc6bba05627fe50",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 177,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 60,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column2 ul": [
+            2,
+            3,
+            2,
+            2,
+            1
+          ],
+          "section1 column3 ol": [
+            5
+          ],
+          "section2 column1 ul": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "section2 column2 ul": [
+            3,
+            2,
+            2,
+            2
+          ],
+          "section3 column1 ul": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "section3 column2 ul": [
+            4
+          ],
+          "section4 column1 ol": [
+            10,
+            10
+          ],
+          "section4 column2 ol": [
+            10,
+            10
+          ],
+          "section4 column3 ol": [
+            10,
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            15
+          ],
+          "section5 column3 ol": [
+            15
+          ]
+        },
+        "sha256": "fb90b9aed941f05443a6316900a5dca4e34930015349c61dc52d0fffd1821eb0",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Anthropomorphized Gods.",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 610,
+          "ranges": [
+            [
+              1,
+              155
+            ],
+            [
+              156,
+              340
+            ],
+            [
+              341,
+              485
+            ],
+            [
+              486,
+              610
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/anthropomorphized-gods-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 415,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              240
+            ],
+            [
+              241,
+              415
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/anthropomorphized-gods-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://adfonteslibrary.org/work-plutarch-moralia-isis-osiris",
+        "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/giudizio-universale.html"
+      ]
+    },
+    {
+      "title": "Religions",
+      "pagePath": "/humanistic-philosophies/religions/",
+      "source": "http://byteseismic.com/2024/04/20/religions/",
+      "wordpressId": 6757,
+      "decisions": [
+        "Recovered complete first prompt with all seven requested criteria using preserved preamble; all five prompts and ten model responses restored.",
+        "Replaced circular universal definition with explicit working definition and seven individually answered dimensions; separated ontological complexity, testability and empirical implications.",
+        "Preserved eight/eight first-track and seven/eight second-track goods/harms; distinguished mechanisms, mixed causes, evidence and benefits from truth.",
+        "Analyzed curator critique into calibration, conscious intent and greatest-harm ranking; retained force of dogmatism objection while stating evidence limits. Corrected quizzes without losing ten questions/keys each or fifteen discussions each."
+      ],
+      "verification": {
+        "pagePath": "/humanistic-philosophies/religions/",
+        "sourceSha256": "39b7fc14521ef98f047147cd2375aad9d1a3ee8181ec09ee45fb375ea6e18a9e",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 10,
+        "modelResponses": 10,
+        "blocksRetainedVerbatim": 120,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 40,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            7
+          ],
+          "section2 column1 ol": [
+            8,
+            8
+          ],
+          "section2 column1 ul": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "section3 column1 ol": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "section3 column1 ul": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2
+          ],
+          "section3 column2 ol": [
+            4
+          ],
+          "section4 column1 ol": [
+            10,
+            10
+          ],
+          "section4 column1 ul": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "section5 column1 ol": [
+            15
+          ]
+        },
+        "sha256": "57cd7aaf9ac42789f331cc88406f920b869cb6eca15237ceb87a22ce6959c559",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Religions",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 459,
+          "ranges": [
+            [
+              1,
+              150
+            ],
+            [
+              151,
+              310
+            ],
+            [
+              311,
+              459
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/religions-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 448,
+          "ranges": [
+            [
+              1,
+              135
+            ],
+            [
+              136,
+              290
+            ],
+            [
+              291,
+              448
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/religions-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": []
+    },
+    {
+      "title": "Shoe-Tips &amp; Hiddenness",
+      "pagePath": "/humanistic-philosophies/shoe-tips-hiddenness/",
+      "source": "http://byteseismic.com/2024/05/26/shoe-tips-hiddenness/",
+      "wordpressId": 10219,
+      "decisions": [
+        "Recovered entire curator Sally dialogue including exact hat/name inconsistencies and choose-your-ending invitation; restored original illustration through same-path WordPress host after404, downloaded and viewed.",
+        "Preserved all five prompts, fifteen responses, three essays, three ten-question quizzes/keys and three fifteen-question discussions.",
+        "Sharpened hiddenness to conditional relationship/nonresistant-nonbelief argument; distinguished existence from compelled affection and indirect evidence from proof of identity/love.",
+        "Analyzed blame tactic without inferring dishonest motives or converting evidence inquiry into recruitment advice; corrected ambiguous quiz options and unsupported inherently-unknowable description."
+      ],
+      "verification": {
+        "pagePath": "/humanistic-philosophies/shoe-tips-hiddenness/",
+        "sourceSha256": "1b7ec6be053378cf9d5ed4941c0ac2a6c196def55768d4fecfb8ee2a0fa9b204",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 227,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 46,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "section1 column1 ul": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "section1 column2 ul": [
+            5,
+            5,
+            3
+          ],
+          "section1 column3 ol": [
+            4
+          ],
+          "section2 column1 ol": [
+            3
+          ],
+          "section3 column2 ul": [
+            3,
+            3,
+            3
+          ],
+          "section3 column3 ol": [
+            5
+          ],
+          "section4 column1 ol": [
+            10,
+            10
+          ],
+          "section4 column1 ul": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "section4 column2 ol": [
+            10,
+            10
+          ],
+          "section4 column3 ol": [
+            10,
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            15
+          ],
+          "section5 column3 ol": [
+            15
+          ]
+        },
+        "sha256": "2dee20a3d7ceddb9e9ed74948acb940a6219fa544d18c070e8707adc96203f66",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Shoe-Tips &amp; Hiddenness",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 737,
+          "ranges": [
+            [
+              1,
+              180
+            ],
+            [
+              181,
+              318
+            ],
+            [
+              319,
+              485
+            ],
+            [
+              486,
+              650
+            ],
+            [
+              651,
+              737
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/shoe-tips-hiddenness-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 364,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              235
+            ],
+            [
+              236,
+              364
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/shoe-tips-hiddenness-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://www.jlschellenberg.com/uploads/8/5/6/1/8561683/divine_hiddenness--part_1.pdf"
+      ]
+    },
+    {
+      "title": "What is Stoicism?",
+      "pagePath": "/humanistic-philosophies/what-is-stoicism/",
+      "source": "http://byteseismic.com/2024/03/11/what-is-stoicism/",
+      "wordpressId": 3053,
+      "decisions": [
+        "Restored six prompts and twelve full responses, including lost second prompt; two twenty-entry quotation sets, two five-question quizzes and two ten-question discussions.",
+        "Clarified preferred indifferents, judgment versus involuntary emotion, acceptance versus passivity, rational/social nature versus ecology and virtue versus personal preference. Corrected chronology and marked Zeno shipwreck as later testimony.",
+        "Replaced unsupported or modernized quotations with source-identified short passages in public-domain translations; corrected two-ears attribution to Zeno and substituted Epictetus for unverified Chrysippus saying with explicit notice. Zeno wellbeing attribution remains qualified because ancient witness records Socrates alternative.",
+        "Preserved quotation entry counts/order while documenting replacements; removed Gemini inline answer spoilers and supplied all five answers at the end; quiz now tests authenticated text and qualifies later amor-fati label."
+      ],
+      "verification": {
+        "pagePath": "/humanistic-philosophies/what-is-stoicism/",
+        "sourceSha256": "7c913ccdd521e1af88b5b9b609e88a7bad8a10986b8a0495e7a12875f8eb2218",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 6,
+        "sourceColumns": 12,
+        "modelResponses": 12,
+        "blocksRetainedVerbatim": 98,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 70,
+        "bareAnswersExplicitlyRevised": 0,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column2 ul": [
+            3
+          ],
+          "section2 column1 ul": [
+            4
+          ],
+          "section2 column2 ol": [
+            1,
+            1
+          ],
+          "section2 column2 ul": [
+            4
+          ],
+          "section3 column2 ul": [
+            6
+          ],
+          "section4 column1 ol": [
+            1,
+            1,
+            1,
+            4,
+            4,
+            9
+          ],
+          "section4 column2 ol": [
+            20
+          ],
+          "section5 column1 ol": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            5
+          ],
+          "section5 column1 ul": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "section5 column2 ol": [
+            5
+          ],
+          "section6 column1 ol": [
+            10
+          ],
+          "section6 column2 ol": [
+            10
+          ]
+        },
+        "sha256": "5ad24138a86b11ccb42f397b313d0687ce88973593bf0759c4d464591231b0ab",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "What is Stoicism?",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 344,
+          "ranges": [
+            [
+              1,
+              165
+            ],
+            [
+              166,
+              344
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/what-is-stoicism-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 402,
+          "ranges": [
+            [
+              1,
+              120
+            ],
+            [
+              121,
+              265
+            ],
+            [
+              266,
+              402
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/what-is-stoicism-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_VII",
+        "https://classics.mit.edu/Epictetus/epicench.html",
+        "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_2",
+        "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_13",
+        "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_77",
+        "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_101",
+        "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+        "https://classics.mit.edu/Antoninus/meditations.6.six.html",
+        "https://classics.mit.edu/Antoninus/meditations.7.seven.html",
+        "https://classics.mit.edu/Antoninus/meditations.8.eight.html",
+        "https://classics.mit.edu/Antoninus/meditations.10.ten.html"
+      ]
+    },
+    {
+      "title": "Philosophical Maturity",
+      "pagePath": "/introduction/philosophical-maturity/",
+      "source": "http://byteseismic.com/2024/05/30/philosophical-maturity/",
+      "wordpressId": 10730,
+      "decisions": [
+        "Restored complete first and third curator prompts including all domain and measurement suggestions; preserved five headings, fifteen responses, three ten-question quizzes/answers and three fifteen-question discussions.",
+        "Separated reflective judgment from calmness, happiness, disability, social ease and lack of distress; qualified conflict, authenticity, objectivity and false dichotomies.",
+        "Replaced misleading raw-count claims with explicit denominators, roles, quality checks and unvalidated-rubric limits; rejected sleep onset as a maturity measure rather than endorsing the prompt suggestion.",
+        "Corrected quiz claim that sleep was never mentioned, synchronized ten bare answers and other answer keys, and revised discussion false premises."
+      ],
+      "verification": {
+        "pagePath": "/introduction/philosophical-maturity/",
+        "sourceSha256": "ab5d0d5cb0cdeccebcfa23318e27d93ca7b77c98ed6a2354ef487ee1555d2a86",
+        "originalPrompts": 5,
+        "curatorProsePrompts": 0,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 226,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 86,
+        "bareAnswersExplicitlyRevised": 10,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section1 column2 ul": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section1 column3 ul": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            3,
+            3
+          ],
+          "section2 column1 ol": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section2 column2 ul": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section2 column3 ul": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section3 column1 ol": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "section3 column2 ol": [
+            3
+          ],
+          "section3 column2 ul": [
+            2,
+            2,
+            1,
+            3
+          ],
+          "section3 column3 ol": [
+            10
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            15
+          ],
+          "section5 column3 ol": [
+            15
+          ]
+        },
+        "sha256": "b3792c1d5f653b9d36e915bd6a9cd1a1e9a5d6295e0e289cb3c853574ff25c60",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Philosophical Maturity",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 723,
+          "ranges": [
+            [
+              1,
+              175
+            ],
+            [
+              176,
+              360
+            ],
+            [
+              361,
+              525
+            ],
+            [
+              526,
+              625
+            ],
+            [
+              626,
+              723
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/philosophical-maturity-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 428,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              245
+            ],
+            [
+              246,
+              335
+            ],
+            [
+              336,
+              428
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/philosophical-maturity-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://www.nhlbi.nih.gov/health/insomnia/causes"
+      ]
+    },
+    {
+      "title": "Minimal Entities to reach Unfalsifiability",
+      "pagePath": "/metaphysics/minimal-entities-to-reach-unfalsifiability/",
+      "source": "http://byteseismic.com/2024/08/30/minimal-entities-to-reach-unfalsifiability/",
+      "wordpressId": 13232,
+      "decisions": [
+        "Restored first prompt clarification and the exact embedded curator challenge including its quoted sentence; preserved five section headings, fifteen responses, three sets of five edge cases, three ten-question quizzes and three fifteen-question discussions.",
+        "Answered minimum directly with explicit counting/task constraints: no new entity for an empirically empty claim, one unrestricted agent for a stipulated agent story; two-component construction sufficient but not proven minimal.",
+        "Distinguished substantiation, indirect observation, empirical falsifiability, logical consistency, emotional satisfaction and prediction; removed automatic claims about souls, free will and survival.",
+        "Revised all edge-case reasoning where it overstated inference and all three religion comparisons; corrected formal-tautology concession while honoring the curator’s substantive criticism.",
+        "Replaced unrelated memory/design quiz questions and duplicate/false-premise items; all thirty answer disclosures synchronized."
+      ],
+      "verification": {
+        "pagePath": "/metaphysics/minimal-entities-to-reach-unfalsifiability/",
+        "sourceSha256": "fd2a91416646dd648e704f2ee65f119583a5f2b38fbe5f9f5b9b7eda42d25946",
+        "originalPrompts": 6,
+        "curatorProsePrompts": 1,
+        "originalHeadings": 5,
+        "sourceColumns": 15,
+        "modelResponses": 15,
+        "blocksRetainedVerbatim": 101,
+        "tableCellsExplicitlyRevised": 0,
+        "blocksExplicitlyRevised": 122,
+        "bareAnswersExplicitlyRevised": 30,
+        "promptOrderExact": true,
+        "sourceBlockOrderExact": true,
+        "listAndTableStructuresPreserved": true,
+        "explicitListItemSplits": [],
+        "explicitResponseAppendices": [],
+        "formatChecks": {
+          "section1 column1 ol": [
+            5
+          ],
+          "section1 column1 ul": [
+            2,
+            2,
+            2
+          ],
+          "section1 column2 ul": [
+            3,
+            3
+          ],
+          "section1 column3 ol": [
+            3,
+            5,
+            2
+          ],
+          "section1 column3 ul": [
+            4,
+            3
+          ],
+          "section2 column1 ul": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "section2 column3 ol": [
+            5
+          ],
+          "section3 column2 ul": [
+            2
+          ],
+          "section3 column3 ol": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "section5 column1 ol": [
+            15
+          ],
+          "section5 column2 ol": [
+            4,
+            3,
+            3,
+            3,
+            2
+          ],
+          "section5 column3 ol": [
+            15
+          ]
+        },
+        "sha256": "f66f75c7f8909ad2eb791fa2dd0e15c630cf5cde14553bb09761bca11b4da5a3",
+        "sourceCacheExact": true,
+        "sourceUrlMatched": true,
+        "sourceTitle": "Minimal Entities to reach Unfalsifiability",
+        "rendererReproduces": true,
+        "damagedVariantsRejected": [
+          "prompt",
+          "response",
+          "last-response"
+        ],
+        "isolatedBuildVerified": true,
+        "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+        "sourceReadingCoverage": {
+          "indexedLines": 773,
+          "ranges": [
+            [
+              1,
+              170
+            ],
+            [
+              171,
+              340
+            ],
+            [
+              341,
+              505
+            ],
+            [
+              506,
+              655
+            ],
+            [
+              656,
+              773
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/minimal-entities-to-reach-unfalsifiability-source-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "currentReadingCoverage": {
+          "indexedLines": 435,
+          "ranges": [
+            [
+              1,
+              110
+            ],
+            [
+              111,
+              225
+            ],
+            [
+              226,
+              330
+            ],
+            [
+              331,
+              435
+            ]
+          ],
+          "indexFile": "quality/original-source-revisions/minimal-entities-to-reach-unfalsifiability-current-full-reading-2026-12-01.txt",
+          "complete": true
+        },
+        "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+      },
+      "remainingConcerns": [
+        "Supporting research was targeted rather than an exhaustive literature review. Visual inspection sampled selected sections; this was not a complete accessibility audit."
+      ],
+      "supportingSources": [
+        "https://tildesites.bowdoin.edu/~j.knockel/falsification/"
+      ]
+    }
+  ],
+  "cycle": 8,
+  "reviewedToday": 17,
+  "fullyReviewedInPass": 346,
+  "remainingInPass": 0,
+  "nextPage": null,
+  "verificationSummary": {
+    "fullBuildPages": 840,
+    "reviewedPagesPreserved": 346,
+    "desktopMobileChecks": 34,
+    "visuallyInspectedScreenshots": 8,
+    "damagedPageVariantsRejected": 58,
+    "recoveryGuardChecks": 6,
+    "unrelatedInheritedFilesUnchanged": 380
+  },
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "trackerEndpointVerified": true,
+  "finalBatchPathsExact": [
+    "/philosophy-of-language/language-the-brain/",
+    "/philosophy-of-language/linguistic-scaffolding/",
+    "/philosophy-of-language/needless-semantic-complexity/",
+    "/philosophy-of-language/nomological-density-of-grammar/",
+    "/philosophy-of-language/the-power-of-analogy/",
+    "/philosophy-of-language/thought-language/",
+    "/philosophy-of-mind/are-there-selfless-acts/",
+    "/philosophy-of-mind/land-ownership/",
+    "/philosophy-of-mind/philosophy-of-mind-core-concepts/",
+    "/philosophy-of-mind/preferences-pleasures/",
+    "/philosophy-of-science/confounding-variables/",
+    "/philosophy-of-science/hard-vs-soft-sciences/",
+    "/philosophy-of-science/history-as-forensic-science/",
+    "/philosophy-of-science/inductive-density/",
+    "/philosophy-of-science/philosophy-of-science-core-concepts/",
+    "/philosophy-of-science/the-notion-of-laws/",
+    "/political-philosophy/maintaining-scientific-credibility/",
+    "/political-philosophy/metrics-for-cultural-comparisons/",
+    "/rational-thought/argument-1-miraculous-event/",
+    "/rational-thought/assessing-arguments/",
+    "/rational-thought/empathy-overload/",
+    "/rational-thought/factual-disagreements-vs-semantic-misunderstandings/",
+    "/economics/can-prices-be-unfair/",
+    "/economics/deflationary-spiral-for-ai-projects/",
+    "/economics/salaries-and-public-judgment/",
+    "/economics/universal-basic-income/",
+    "/epistemology/establishing-cognitive-reliability-2/",
+    "/epistemology/faith-vs-science/",
+    "/epistemology/i-dont-know/",
+    "/epistemology/logic/",
+    "/epistemology/recent-issues-in-epistemology/",
+    "/epistemology/shades-of-certainty/",
+    "/epistemology/swapping-ideologies/",
+    "/epistemology/syllogistic-complexity/",
+    "/epistemology/what-is-epistemology/",
+    "/epistemology/what-is-knowledge/",
+    "/epistemology/a-priori-knowledge-issues/",
+    "/ethics/circularity-in-moral-realism/",
+    "/ethics/harris-notion-of-morality/",
+    "/ethics/morality-human-rights/",
+    "/humanistic-philosophies/anthropomorphized-gods/",
+    "/humanistic-philosophies/religions/",
+    "/humanistic-philosophies/shoe-tips-hiddenness/",
+    "/humanistic-philosophies/what-is-stoicism/",
+    "/introduction/philosophical-maturity/",
+    "/metaphysics/minimal-entities-to-reach-unfalsifiability/"
+  ]
+}

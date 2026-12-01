@@ -1,0 +1,156 @@
+{
+  "pageFile": "epistemology/shades-of-certainty/index.html",
+  "wordpressId": 8512,
+  "snapshot": "shades-of-certainty-wordpress-8512.html",
+  "sourceUrl": "http://byteseismic.com/2024/05/11/shades-of-certainty/",
+  "sourceLabel": "Original WordPress conversation, May 11, 2024",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "49aea0a7619bedfc364b025409719c19219646aabe4bad662f20287448e998b3",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Claude"
+  ],
+  "preambleHeadingIndexes": [
+    0
+  ],
+  "headings": [
+    "Provide a deep critique of the following short essay on the nature of belief:",
+    "Extract the primary conclusions of the essay and write up rigorous paragraph-length reformulations of those conclusions that address all possible refutations.",
+    "Create a lengthy dialogue between the author of the essay and someone who holds that one must either believe or disbelieve a given proposition.",
+    "Create a 10-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Shades of Certainty",
+  "intro": "The curator’s essay challenges the use of binary labels to conceal degrees of confidence. The original essay and graphic precede three critiques, reformulations and dialogues that distinguish confidence, categorical assent, disbelief and decisions.",
+  "description": "The original Shades of Certainty essay, image and three response tracks: belief, confidence, binary labels, dialogues, quizzes and discussion questions.",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "The essay’s strongest target is the inference from a binary label to a binary psychological reality. But “either one believes p or one does not” need not mean “either one believes p or one believes not-p.” The former can classify whether an attitude is present while leaving its strength unspecified; the latter excludes suspension of judgment. The critique should make that distinction explicit while preserving the essay’s demand for proportionate confidence.",
+    "1.1.1": "The liking analogy makes degrees easy to grasp, but liking concerns preference whereas credence concerns confidence that a proposition is true. Neither the analogy nor a numerical report proves infinitely fine psychological resolution. A continuous mathematical scale can be a useful model without establishing that every mind literally represents every point on it.",
+    "1.1.2": "The examples demonstrate differences in reporting precision. Spending $20 on beer also depends on income and competing priorities, so it is not a pure measure of liking. Reporting 60% confidence is more explicit than “I tend to believe,” but its accuracy requires calibration or justification; the historical claim about beer remains an illustrative proposition, not a finding established here.",
+    "1.1.3": "A category can be useful without exhausting the underlying reality. “Atheist” has differing uses, including absence of theistic belief and belief that no gods exist; neither usage alone specifies certainty. The important objection is to inferring a complete confidence profile from the label, not to every act of classification.",
+    "1.1.4": "The examples involve different dimensions: height is measurable, efficiency depends on a task, and “good guy” compresses many judgments. Each can be classified using a stipulated boundary, but the boundary must not be mistaken for a complete description. The source graphic illustrates this compression; its “high granularity” label refers to coarse steps, so readers should follow the depicted step size rather than assume a universal meaning for that term.",
+    "1.1.5": "The strongest objections require more than gradual evidence accumulation. Disbelief in p ordinarily means believing not-p; not believing p also includes suspension or never considering it. In a probability model, confidence in p and not-p can vary continuously. A decisive observation can also rationally produce a large, sudden update: continuity of possible confidence levels does not require slow change over time.",
+    "1.1.6": "A defensible conclusion is to communicate the confidence relevant to the decision, the evidence supporting it and the conditions for revision. This preserves the author’s priority without demanding numerical percentages in every conversation or rejecting useful categorical assent.",
+    "1.1.7": "The essay identifies a real loss of information when a label is treated as a complete account of belief. Its argument becomes stronger when it distinguishes logical negation, rejection, confidence and action, and allows abrupt rational updating. Those changes address the central objections more directly than simply adding praise or calling for more interdisciplinary work.",
+    "1.2.2": "<strong>Gradient confidence:</strong> The examples show why two people using the same belief label may have different confidence. The analogy illustrates this possibility without proving that belief and liking have identical structures.",
+    "1.2.3": "<strong>False dichotomies:</strong> Requiring either affirmation or denial excludes suspension. Classifying someone as affirming or not affirming does not necessarily exclude it, since suspension belongs to the second class.",
+    "1.2.5": "<strong>Strong beliefs:</strong> A probability scale includes endpoints zero and one as mathematical values. Whether an empirical proposition warrants either is separate from whether the scale permits them.",
+    "1.2.6": "<strong>Evidence:</strong> Strength of evidence and speed of learning differ. One highly diagnostic result may shift confidence sharply, whereas many repetitions of the same unsupported claim may justify no change.",
+    "1.2.10": "<strong>Disbelief:</strong> Asking whether rejection occurs is categorical; asking how confident the person is that the proposition is false admits degrees. Treating these as rival answers to one question repeats the ambiguity the essay seeks to expose.",
+    "1.2.12": "<strong>Different attitudes:</strong> Trust in a person, commitment to a value and confidence in a factual claim are not interchangeable. A scale suited to truth-directed confidence need not capture every dimension of faith or commitment.",
+    "1.2.15": "The useful revision preserves the author’s proportionality requirement while allowing categorical summaries where they serve a defined purpose. Neither a yes/no answer nor a percentage should conceal how the judgment was formed.",
+    "1.3.3": "The examples support reporting different strengths of confidence. They do not establish that categorical belief is unreal or that the negation of “believes p” means “believes not-p.”",
+    "1.3.4": "The warning about labels is useful when a listener infers certainty or a complete worldview from a single term. A label can remain accurate for its limited purpose while omitting other information.",
+    "1.3.5": "The granularity examples show that classification discards detail. Whether that loss is harmful depends on the question being answered and the consequences of the decision.",
+    "1.3.6": "The essay raises the right objections, but its reply to abrupt belief change is too strong: a decisive observation can justify a sudden change in confidence.",
+    "1.3.11": "Reported confidence may be coarse or imprecise. An interval, such as “between 60% and 80%,” can sometimes represent uncertainty about the estimate more honestly than a single exact percentage.",
+    "1.3.12": "The opening phrase is “fundamentally flawed,” not “entirely flawed.” Its criticism should specify the interpretation under attack: categorical classification alone does not deny differences within a category.",
+    "1.3.14": "The strongest version of the essay criticizes the substitution of a label for an evidential assessment. It can retain categorical belief and decisive action while demanding that neither erase confidence, suspension or revisability.",
+    "2.1.2": "<strong>Reformulation:</strong> Confidence and liking admit meaningful differences of degree that categorical labels alone do not capture. This does not entail that they have identical psychological structures, infinitely fine resolution or no useful thresholds. A classification can answer one question while a graded report answers another. The objection from efficient communication therefore limits when additional precision is needed, rather than defeating the importance of degrees. No finite paragraph can anticipate all possible refutations; this addresses the main distinctions raised above.",
+    "2.1.5": "<strong>Reformulation:</strong> Binary labels mislead when speakers treat them as exhaustive descriptions of a person’s confidence or commitments. Their legitimate shorthand use remains available if the criterion is clear and omitted detail is irrelevant. For example, “does not affirm p” can include both rejection and suspension; treating everyone in that category as certain of not-p adds an unsupported claim. The problem is this inference beyond the label, rather than the mere existence of a category.",
+    "2.1.8": "<strong>Reformulation:</strong> Communication should convey the precision needed for the inquiry. A qualitative confidence level, justified interval or explicit probability can improve a consequential discussion; an unsupported number may only create false precision. This principle permits ordinary shorthand while requiring greater detail when different confidence levels would change the action or interpretation. It preserves the essay’s practical priority without claiming that maximum verbal detail always helps.",
+    "2.2.0": "Two central conclusions can be reformulated defensibly, with the main objections addressed. “All possible refutations” is an open-ended demand that these paragraphs cannot guarantee.",
+    "2.2.1": "<strong>1. Confidence admits degrees:</strong> People who both affirm a proposition can differ substantially in confidence, and failure to affirm need not be active rejection. The liking analogy illustrates information lost by a binary label without showing that preferences and truth-directed beliefs are the same kind of attitude. Categorical classification and graded confidence can coexist.",
+    "2.2.2": "<strong>Objection addressed:</strong> Shorthand remains useful when omitted detail does not matter. The criterion is whether the summary answers the current question without licensing an inference to certainty or denial that the speaker has not endorsed.",
+    "2.2.3": "<strong>2. Proportion confidence to evidence:</strong> Rational revision should respond to the diagnostic force of evidence, not merely its volume or the elapsed time. A continuum of possible confidence levels allows a large jump after decisive evidence as readily as small successive changes. The proposal concerns warranted strength, not a rule that learning must always be gradual.",
+    "2.2.4": "<strong>Objection addressed:</strong> Mathematical probability zero and one belong to the scale, but assigning them to a contingent empirical claim is a separate commitment. Strong confidence need not be certainty, and uncertainty does not require indecision: action also depends on the consequences of being wrong.",
+    "2.3.0": "These reformulations address the principal objections in the exchange; they cannot guarantee immunity from every possible future refutation.",
+    "2.3.2": "<strong>Reformulation:</strong> Degrees of confidence convey information that a bare affirmation or denial does not. This allows a model in which categorical assent and graded credence describe different aspects of the same judgment. The claim requires neither infinitely granular mental states nor a one-dimensional account of every preference. The author’s strongest point is that a category should not be mistaken for all the information available about a belief.",
+    "2.3.6": "It accommodates both small revisions and large rational updates when new evidence is strongly diagnostic.",
+    "2.3.7": "It uses graded liking as an analogy while recognizing that preference and confidence have different objects and standards.",
+    "2.3.9": "<strong>Reformulation:</strong> Linguistic categories can invite mistaken conclusions when listeners assume that everyone assigned a label has the same confidence, reasons or commitments. Clarifying the criterion and reporting relevant degrees blocks that inference. This is a conceptual risk, not evidence that labels inevitably cause particular psychological effects. Binary summaries remain legitimate when their scope is understood.",
+    "2.3.13": "It identifies a possible communicative error without claiming that unspecified cognitive-science evidence establishes its prevalence or causal size.",
+    "2.3.15": "These formulations defend the value of representing degrees while acknowledging legitimate classification, uncertain measurement and rapid updating. They strengthen the author’s position by narrowing overclaims rather than declaring objections preemptively defeated.",
+    "3.1.7": "<strong>Author:</strong> A yes/no action can depend on graded confidence. Suppose I am 70% confident in a particular scientific theory. Funding also depends on costs, possible benefits and how informative the research would be; it need not be 70% of a budget. The number makes uncertainty explicit without mechanically deciding the action.",
+    "3.1.9": "<strong>Author:</strong> A snap judgment may involve categorical assent, but that need not exhaust our confidence. Someone can decide immediately and still be much less confident than someone else making the same decision. The useful question is what information our quick label leaves out.",
+    "3.1.13": "<strong>Author:</strong> Yes, provided flexibility means responding to evidence. A proposition may have a definite truth value even while our confidence is intermediate. I am describing our epistemic position, not claiming that every fact itself is a shade of gray.",
+    "3.2.2": "<strong>Author:</strong> The evidence supports Earth’s approximately spherical shape overwhelmingly; personal circumnavigation is unnecessary. My point is that categorical assent can coexist with a degree of confidence. People who both accept the proposition may still assign different confidence to it.",
+    "3.2.4": "<strong>Author:</strong> A locally flat appearance is compatible with a much larger curved surface, so that is not a good reason to split the difference about Earth’s shape. The clearer case is a proposition for which someone suspends judgment while seeking evidence: not accepting it yet does not mean accepting its negation.",
+    "3.2.6": "<strong>Author:</strong> Consider instead someone who has never encountered a particular proposition. Their absence of belief is different from rejecting it. And after encountering it they may reasonably suspend judgment rather than immediately affirm or deny it.",
+    "3.2.8": "<strong>Author:</strong> They need not choose affirmation or denial immediately. They can investigate while assigning tentative confidence or admitting that their estimate is imprecise. The dimmer analogy captures different levels, but new evidence can also move it abruptly.",
+    "3.2.10": "<strong>Author:</strong> We can reasonably believe we are conversing without claiming infallibility. Merely imagining a dream does not make it a serious evidential rival. The distinction is between justified confidence and a guarantee against every conceivable error.",
+    "3.2.12": "<strong>Author:</strong> A categorical umbrella can be useful. My objection is to making it erase confidence differences or replacing “does not believe p” with “believes not-p.” Preserving degrees and suspension answers that objection without denying every categorical description.",
+    "3.3.2": "<strong>Author:</strong> I defend degrees of confidence and the possibility of withholding judgment. I should distinguish that from the claim that a person either has or lacks a specified attitude. The latter does not by itself establish that all confidence is binary.",
+    "3.3.4": "<strong>Author:</strong> The evidence gives overwhelming reason to reject flat-Earth claims. That rejection can still be described in terms of confidence rather than infallibility. A true-or-false proposition and our degree of confidence in it are different things.",
+    "3.3.6": "<strong>Author:</strong> A threshold can be useful if you state its purpose. What it cannot do is eliminate the differences on either side of it. Two people may both count as believers while having substantially different confidence and reasons.",
+    "3.3.8": "<strong>Author:</strong> First specify the proposition. Different conceptions of God express different claims, and confidence in each may differ. That variation across claims is distinct from having intermediate confidence in one fixed claim.",
+    "3.3.10": "<strong>Author:</strong> Believing in a deistic creator while rejecting an interventionist deity concerns two propositions, so it is not by itself an intermediate position on one proposition. For a specified claim, however, I can suspend judgment or assign a degree of confidence. Those are the cases your requirement must address.",
+    "3.3.12": "<strong>Author:</strong> Clear expression need not be certain expression. “I assign this claim about a three-in-four chance on the available evidence” states a position plainly while admitting uncertainty. Whether that estimate is justified remains open to assessment.",
+    "3.3.14": "<strong>Author:</strong> Consider a hypothetical forecast: I assign a 75% probability that the next draw from a specified urn will be red. That means 25% for not-red under this model, not an unexplained 25% quantity of doubt. The example illustrates graded confidence without presenting an invented climate estimate as a scientific assessment.",
+    "3.3.16": "<strong>Author:</strong> It might count as belief under your criterion, but the probability still matters. A decision with a large cost of error can differ from one with a small cost even at the same confidence. A categorical label cannot replace those inputs.",
+    "3.3.18": "<strong>Author:</strong> We can ask whether an attitude exists and separately how strong the confidence is. The first question does not erase the second. My demand is that our report retain the distinctions needed to judge the evidence and decide responsibly.",
+    "3.3.19": "<strong>Believer:</strong> Then I can keep categorical assent as long as I distinguish nonbelief from denial and leave room for confidence levels and suspension.<br/><br/><strong>Author:</strong> Yes. We can still dispute the best account of categorical belief, but we no longer infer certainty or rejection merely from a label.",
+    "4.2.4": "Which concern does the revised critique recognize about numerical reports?<br/>a) Every percentage is meaningless.<br/>b) An unsupported exact percentage can create false precision.<br/>c) Percentages always eliminate uncertainty.",
+    "4.2.5": "What qualification does the revised critique add to the essay’s gradual-change claim?<br/>a) Every change must be slow.<br/>b) Strongly diagnostic evidence can justify a sudden large update.<br/>c) Sudden updates are always irrational.",
+    "4.2.6": "What distinction emerges in the revised dialogue?<br/>a) Categorical assent can coexist with graded confidence, and nonbelief need not be denial.<br/>b) Every absence of belief is disbelief.<br/>c) Every proposition has an intermediate truth value.",
+    "4.2.8": "Why does the revised Author discuss someone who has never encountered a proposition?<br/>a) To rank cultures by rationality.<br/>b) To distinguish absence of belief from rejection.<br/>c) To deny that evidence matters.",
+    "4.2.9": "What does the conversation example clarify?<br/>a) Reasonable belief need not guarantee immunity from every conceivable error.<br/>b) Imagining a dream makes it equally probable.<br/>c) Conversation proves infallibility.",
+    "4.2.14": "(c)",
+    "4.3.20": "A hypothetical 75% probability of a red draw from a specified urn, with 25% probability of not-red under the model.",
+    "4.3.21": "That whether an attitude exists and how strong its confidence is are different questions; responsible reports preserve the relevant distinctions."
+  },
+  "countChecks": [
+    {
+      "name": "section4 column1",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section4 column2",
+      "selector": "#prompt-4 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section4 column3",
+      "selector": "#prompt-4 .original-response[data-source-column=\"3\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section5 column1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column3",
+      "selector": "#prompt-5 .original-response[data-source-column=\"3\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "preambleImageOrigins": {
+    "1.7": {
+      "sourceAttribute": "src",
+      "url": "https://byteseismic.wordpress.com/wp-content/uploads/2024/05/image-1.png?w=745",
+      "alt": "Original diagram comparing binary, four-level and finer verbal descriptions with a continuous belief scale.",
+      "maxWidth": "100%"
+    }
+  }
+}

@@ -544,7 +544,11 @@ def render(config):
                 el.attrs = {key: value for key, value in el.attrs.items() if key in kept_attributes}
             if image_origin:
                 assert original_preamble.img[image_origin['sourceAttribute']] == image_origin['url']
-                preamble.img['src'] = image_origin['url']
+                rendered_url = image_origin.get('recoveredUrl', image_origin['url'])
+                if 'recoveredUrl' in image_origin:
+                    assert image_origin['url'].startswith('https://byteseismic.com/wp-content/uploads/')
+                    assert rendered_url == image_origin['url'].replace('https://byteseismic.com/', 'https://byteseismic.wordpress.com/', 1)
+                preamble.img['src'] = rendered_url
                 preamble.img['alt'] = image_origin['alt']
                 max_width = image_origin.get('maxWidth', '189px')
                 assert max_width in ('189px', '100%')
@@ -720,7 +724,7 @@ def verify(config, rendered):
             image_origin = config.get('preambleImageOrigins', {}).get(p['data-source-preamble'])
             if image_origin:
                 assert p.img is not None, 'Original preamble illustration missing'
-                assert p.img['src'] == image_origin['url'] and p.img['alt'] == image_origin['alt']
+                assert p.img['src'] == image_origin.get('recoveredUrl', image_origin['url']) and p.img['alt'] == image_origin['alt']
                 assert p.img['style'] == f"max-width:{image_origin.get('maxWidth', '189px')};height:auto"
     assert prompts == [n.get_text() for n in soup.select('.original-prompt-text')]
     assert prompts == [n.get_text() for n in soup.select('.prompt-ledger__text')]

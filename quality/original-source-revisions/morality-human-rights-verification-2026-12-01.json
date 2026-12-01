@@ -1,0 +1,151 @@
+{
+  "pagePath": "/ethics/morality-human-rights/",
+  "sourceSha256": "3b991d8e52ef5326df819a37d91a4c3e41c114c88c0e5d399392fa40d7e1273e",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 195,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 56,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column1 ol": [
+      3,
+      3
+    ],
+    "section1 column1 ul": [
+      3
+    ],
+    "section1 column2 ul": [
+      4
+    ],
+    "section2 column1 ol": [
+      3,
+      3
+    ],
+    "section2 column1 ul": [
+      2
+    ],
+    "section2 column2 ul": [
+      2,
+      2,
+      2
+    ],
+    "section2 column3 ul": [
+      3,
+      3,
+      3
+    ],
+    "section3 column1 ol": [
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "section3 column2 ul": [
+      1,
+      3,
+      2,
+      2,
+      2
+    ],
+    "section3 column3 ol": [
+      3,
+      3,
+      4
+    ],
+    "section3 column3 ul": [
+      4,
+      3,
+      2,
+      2,
+      2,
+      3
+    ],
+    "section4 column1 ol": [
+      10,
+      10
+    ],
+    "section4 column2 ol": [
+      10,
+      10
+    ],
+    "section4 column3 ol": [
+      10,
+      10
+    ],
+    "section5 column1 ol": [
+      15
+    ],
+    "section5 column2 ol": [
+      15
+    ],
+    "section5 column3 ol": [
+      15
+    ]
+  },
+  "sha256": "bfd9d77409565cb1e4fd2afd94f7b40c625d38571b4424e0cf8622403d86b070",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Morality &amp; Human Rights",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 673,
+    "ranges": [
+      [
+        1,
+        165
+      ],
+      [
+        166,
+        365
+      ],
+      [
+        366,
+        529
+      ],
+      [
+        530,
+        673
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/morality-human-rights-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 589,
+    "ranges": [
+      [
+        1,
+        145
+      ],
+      [
+        146,
+        300
+      ],
+      [
+        301,
+        589
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/morality-human-rights-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

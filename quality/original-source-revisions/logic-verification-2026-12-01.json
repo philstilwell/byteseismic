@@ -1,0 +1,86 @@
+{
+  "pagePath": "/epistemology/logic/",
+  "sourceSha256": "31939fa86d535b9179d477c50621ac7d4609530d9a6521da10ccbf00f34dfa2f",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 55,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 37,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "ChatGPT quiz and answers": [
+      7,
+      7
+    ],
+    "ChatGPT discussions": [
+      15
+    ]
+  },
+  "sha256": "97645158ceaf953839879033bac43cc31c059215cf1552367dfffb4fda5c101e",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Logic",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 320,
+    "ranges": [
+      [
+        1,
+        120
+      ],
+      [
+        121,
+        230
+      ],
+      [
+        231,
+        320
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/logic-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 381,
+    "ranges": [
+      [
+        1,
+        140
+      ],
+      [
+        141,
+        265
+      ],
+      [
+        266,
+        381
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/logic-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "manualFormatChecks": {
+    "ClaudeQuiz": 7,
+    "ClaudeAnswerKey": 7,
+    "ClaudeDiscussionQuestions": 15,
+    "bothThreeCaseSequences": true,
+    "originalBookLinkPreserved": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

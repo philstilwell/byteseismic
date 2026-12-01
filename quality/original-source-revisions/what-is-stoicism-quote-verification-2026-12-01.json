@@ -1,0 +1,67 @@
+{
+  "publicDomainTranslations": [
+    "R. D. Hicks 1925",
+    "Elizabeth Carter 1758",
+    "George Long 1862",
+    "Richard M. Gummere 1917\u20131925"
+  ],
+  "firstTrack": [
+    "z",
+    "cl",
+    "e1",
+    "s2",
+    "s13",
+    "s77",
+    "s101",
+    "e49",
+    "e5",
+    "e8",
+    "ears",
+    "m516",
+    "m511",
+    "m747",
+    "m1016",
+    "m58",
+    "m66",
+    "m767",
+    "m847",
+    "m50"
+  ],
+  "secondTrack": [
+    "z",
+    "z2",
+    "e1",
+    "e5",
+    "s13",
+    "s101",
+    "m516",
+    "m511",
+    "m50",
+    "e8",
+    "e49",
+    "s2",
+    "s77",
+    "m1016",
+    "s101",
+    "e5",
+    "m66",
+    "s2",
+    "s13",
+    "m847"
+  ],
+  "secondTrackReplacementIndexes": [
+    14,
+    15,
+    17,
+    18
+  ],
+  "entriesPerTrack": [
+    20,
+    20
+  ],
+  "basis": "Targeted passages read in linked texts; not a full reading of every cited ancient work.",
+  "limitations": [
+    "Zeno wellbeing saying has alternative Socrates attribution in Diogenes VII.26.",
+    "MIT Carter transcription uses final-section number52 and numeral0 in Cleanthes invocation."
+  ]
+}

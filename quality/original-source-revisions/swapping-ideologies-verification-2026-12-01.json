@@ -1,0 +1,99 @@
+{
+  "pagePath": "/epistemology/swapping-ideologies/",
+  "sourceSha256": "aa0bc07b84760e50e97326ba92b94463bc0cd12e2debb2b812dd6b5249ef55f6",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 127,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 54,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section4 column1": [
+      10,
+      10
+    ],
+    "section4 column2": [
+      10,
+      10
+    ],
+    "section4 column3": [
+      10,
+      10
+    ],
+    "section5 column1": [
+      15
+    ],
+    "section5 column2": [
+      15
+    ],
+    "section5 column3": [
+      15
+    ]
+  },
+  "sha256": "561cefc743313a7b0e696780a0a601b7d214173390a310243d8820d60b364029",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Swapping Ideologies",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "curator",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 391,
+    "ranges": [
+      [
+        1,
+        125
+      ],
+      [
+        126,
+        255
+      ],
+      [
+        256,
+        391
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/swapping-ideologies-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 430,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        220
+      ],
+      [
+        221,
+        330
+      ],
+      [
+        331,
+        430
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/swapping-ideologies-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "additionalCuratorQuestionPreserved": true,
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

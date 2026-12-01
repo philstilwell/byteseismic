@@ -1,0 +1,39 @@
+{
+  "originalHttpStatus": 404,
+  "recoveredHttpStatus": 200,
+  "visuallyInspected": true,
+  "images": [
+    {
+      "index": 0,
+      "sha256": "03f93fe52372b89c046d8e61300234a1479582256aac3b7064d6ac23dcac133e"
+    },
+    {
+      "index": 1,
+      "sha256": "91e9b65d69ff94db27863acc33653af68d620e528ba098d65163615f5734ecdf"
+    }
+  ],
+  "rendererNegativeChecks": [
+    "2.1 unrelated host rejected",
+    "2.1 damaged rendered URL rejected",
+    "2.5 unrelated host rejected",
+    "2.5 damaged rendered URL rejected"
+  ],
+  "linkedHarrisTranscript": {
+    "url": "https://www.samharris.org/blog/facts-values-clarifying-the-moral-landscape",
+    "readWebLines": [
+      [
+        17,
+        81
+      ],
+      [
+        82,
+        87
+      ],
+      [
+        88,
+        186
+      ]
+    ],
+    "completeArticle": true
+  }
+}

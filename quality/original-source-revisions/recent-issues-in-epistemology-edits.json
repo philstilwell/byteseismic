@@ -1,0 +1,122 @@
+{
+  "pageFile": "epistemology/recent-issues-in-epistemology/index.html",
+  "wordpressId": 1824,
+  "snapshot": "recent-issues-in-epistemology-wordpress-1824.html",
+  "sourceUrl": "http://byteseismic.com/2024/03/02/recent-issues-in-epistemology/",
+  "sourceLabel": "Original WordPress conversation, March 2, 2024",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "b1a5ef0b0e1839fc921ad3b665e1fa45f52aed807d24a92f260e855146080d91",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "headings": [
+    "Name a few recent issues in epistemology that philosophers are currently grappling with.",
+    "Present a few recent trends or new concepts in decision theory or game theory.",
+    "Has there been an uptick in public or academic interest in epistemology since the advent of the information age?",
+    "Create a 5-item quiz on the discussion above with answers at the end.",
+    "Provide 15 discussion questions based on the content above."
+  ],
+  "introHeading": "Recent Issues in Epistemology",
+  "intro": "This March 2024 exchange surveys epistemology and strategic decision-making before asking whether digital information has increased interest in knowledge itself. The responses distinguish longstanding research from new applications and intellectual relevance from measured public attention.",
+  "description": "Epistemology and decision theory in a March 2024 exchange: research themes, digital information, evidence of public interest, quizzes and discussion.",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "In the context of this March 2024 question, these are continuing research themes, not all newly invented issues. Epistemology studies knowledge and justification; changes in information technology create new settings in which older problems become pressing.",
+    "1.1.1": "<strong>Skepticism:</strong> Skeptical arguments challenge whether our evidence establishes knowledge in a given domain. Lack of certainty is not automatically lack of knowledge: fallibilist responses allow knowledge without ruling out every possibility of error.",
+    "1.1.2": "<strong>Analysis of knowledge:</strong> Gettier-style cases challenge the sufficiency of justified true belief because the truth can arise through luck. Proposed repairs appeal to reliability, safety or intellectual achievement, but listing these candidates does not establish a settled definition.",
+    "1.1.3": "<strong>Epistemic injustice:</strong> Miranda Fricker’s <a href=\"https://academic.oup.com/book/32817\">2007 book</a> examines prejudice-driven credibility deficits and unfair gaps in shared interpretive resources. The issue is a wrong to someone as a knower, not simply every unequal distribution of information.",
+    "1.1.5": "<strong>Virtue epistemology:</strong> Some versions emphasize reliable cognitive abilities; others emphasize cultivated traits such as humility and intellectual courage. They ask how a knower’s capacities or conduct contribute to success, rather than replacing evidence with a favorable character judgment.",
+    "1.1.6": "<strong>Epistemic relativism:</strong> The disputed claim is that epistemic standards or assessments depend on frameworks in a way that resists a single framework-independent verdict. Ordinary cultural disagreement does not establish relativism, and relativism about justification need not be identical to relativism about truth.",
+    "1.1.8": "<strong>Extended and distributed knowing:</strong> A notebook, database or research team can be crucial to an inquiry. Whether it merely assists an individual, forms part of a cognitive process, or supports knowledge attributable to a group is a further question. These possibilities should not be collapsed into one claim about an extended mind.",
+    "1.2.0": "Several established debates remained useful for organizing the March 2024 discussion. The headings below separate methodological questions, challenges and approaches without claiming a measured ranking of recent research activity.",
+    "1.2.2": "<strong>Particularism and methodism:</strong> In the problem of the criterion, particularism starts from putative examples of knowledge and uses them to evaluate criteria; methodism starts from a criterion and applies it to cases. The source’s domain-specific versus universal-method contrast is a different issue. Both ask how our standards can be justified without simply presupposing the disputed answer.",
+    "1.2.5": "<strong>Epistemic relativism:</strong> Does justification depend on standards internal to a framework, and can those standards themselves be assessed across frameworks? Different beliefs across cultures motivate the question but do not answer it.",
+    "1.2.6": "3. Established alternative approaches:",
+    "1.2.7": "<strong>Virtue epistemology:</strong> Reliable abilities and responsible intellectual character offer different accounts of what makes cognitive success creditable to a knower. Curiosity alone does not guarantee true belief.",
+    "1.2.10": "<strong>Ignorance:</strong> Distinguish simply not knowing from avoiding relevant evidence or participating in practices that systematically obscure it. Those differences matter for assigning responsibility and designing remedies.",
+    "1.2.12": "These categories provide a map for inquiry. They are not a forecast of which topics will dominate or evidence that every listed approach originated recently.",
+    "2.1.0": "The following research areas had substantial histories by March 2024. Their applications to digital platforms and computational systems were developing, but “recent trend” should not be read as “recent invention.”",
+    "2.1.2": "<strong>Quantum game theory:</strong> It studies strategic settings with specified quantum resources and permitted operations. Eisert, Wilkens and Lewenstein’s <a href=\"https://arxiv.org/abs/quant-ph/9806088\">1998 preprint, published in 1999</a>, already explored quantum strategies. An advantage depends on the rules and available resources; it is not a general claim that quantum choices improve ordinary decisions.",
+    "2.1.4": "<strong>Evolutionary game theory:</strong> It studies how strategies spread under specified selection or learning processes. An evolutionarily stable strategy resists rare invasion under defined conditions; existence of one does not guarantee that every dynamic converges to it or that cooperation always wins.",
+    "2.1.7": "<strong>Ambiguity:</strong> A decision-maker may lack a single well-supported probability distribution. Models can represent a range of probabilities or ambiguity-sensitive preferences. This is a longstanding issue, distinct from a risky choice with stipulated probabilities.",
+    "2.1.8": "<strong>Social preferences:</strong> A player’s utility may depend on fairness, reciprocity or another person’s outcome. Such preferences need not violate utility maximization; they change what is being valued. Empirical research asks which preferences predict behavior in a given setting.",
+    "2.1.9": "These examples broaden the questions asked about strategy, information and behavior. Some aim to describe observed choices; others characterize an ideal decision or a designed mechanism. Those purposes require different tests of success.",
+    "2.2.0": "Here are established concepts with continuing applications at the date of the original exchange, rather than six newly introduced theories:",
+    "2.2.2": "<strong>Dynamic inconsistency:</strong> An agent’s earlier plan and later choice can conflict even when the relevant information and outcomes have not changed in the way that would explain an ordinary revision. Present bias is one model. Merely learning something new and changing one’s mind is not enough to establish inconsistency.",
+    "2.2.4": "<strong>Decision-making under ambiguity:</strong> The probabilities themselves may be poorly specified. Distinguish choosing with a known chance of loss from choosing when several probability models remain plausible.",
+    "2.2.6": "<strong>Network games:</strong> The network specifies which players interact and how effects travel. Traditional game theory already permits many players; the useful addition here is explicit attention to the pattern of their connections.",
+    "2.2.7": "<strong>Evolutionary game theory:</strong> Strategies change in frequency through modeled selection or learning. Stability and convergence depend on the payoffs and dynamics, so a model can yield cycles or multiple possible outcomes as well as equilibrium.",
+    "2.2.8": "<strong>Imperfect and incomplete information:</strong> Imperfect information concerns not observing relevant earlier actions; incomplete information concerns unknown features such as other players’ payoffs or types. Classical game theory did not universally assume perfect information. Harsanyi’s <a href=\"https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.14.3.159\">1967 work</a> already developed a framework for incomplete information.",
+    "3.1.0": "Digital information makes epistemological problems conspicuous, but that does not establish a significant rise in public or academic interest. This exchange supplies no time-series data to measure that rise. The following are plausible sources of demand for epistemological thinking:",
+    "3.1.3": "<strong>Misinformation:</strong> Online circulation gives source evaluation a practical role: who produced a claim, what evidence supports it, and which independent checks are possible? Attention to misinformation may overlap with interest in epistemology, but the two should be measured separately.",
+    "3.1.4": "<strong>Epistemic injustice:</strong> Platform design can affect whose testimony is heard and credited. Fricker’s framework provides questions to ask about these patterns; it does not itself show that the internet caused the field’s growth.",
+    "3.1.7": "These connections show relevance and research possibilities. To establish an uptick, compare specified measures over time—such as course enrollment, publications as a share of philosophy, surveys or searches—with attention to changes in population and database coverage. Relevance alone is not a trend measurement.",
+    "3.2.0": "The evidence presented here does not settle whether public interest rose, how much, or when. Concern about truth online is an indirect indicator; engagement with epistemology as a discipline is a different outcome.",
+    "3.2.1": "Here are reasons growth might occur, followed by reasons to withhold a firm conclusion:",
+    "3.2.6": "Limits on the inference:",
+    "3.2.7": "<strong>Evidence not supplied:</strong> This discussion cites no comparable large-scale measurements of public interest. That is a limitation of this answer, not a finding that no such data exist anywhere. Popular books or videos alone would not establish the size of a broader trend.",
+    "3.2.8": "<strong>Specialization:</strong> Increased discussion of misinformation may coexist with limited knowledge of formal epistemology. Surveys would need to distinguish recognition of terminology, interest in questions and sustained study.",
+    "3.2.10": "Academic activity is more directly measurable, but a claim of growth still needs evidence. Possible indicators include:",
+    "3.2.11": "<strong>Publications:</strong> Compare counts across a defined period and database, while adjusting for expanding coverage and total publication volume. A raw increase could reflect growth of academic publishing generally rather than increased relative interest in epistemology.",
+    "3.2.12": "<strong>Research themes:</strong> The development of epistemic injustice and digital applications demonstrates identifiable work, but the existence of themes alone does not quantify a field-wide increase.",
+    "3.2.13": "<strong>Interdisciplinary work:</strong> Collaborations with computing, law or cognitive science can be indicators if counted consistently. They may reflect changing labels or applications as well as additional researchers.",
+    "3.2.14": "The cautious conclusion is that digital contexts give familiar epistemological questions practical urgency. Whether public and academic attention increased, and whether the information age caused it, remain empirical questions not established by the examples in this answer.",
+    "4.1.5": "C) It creates relevant problems, but this discussion supplies no measurement establishing a rise in both groups.",
+    "4.1.28": "<strong>C)</strong> It creates relevant problems, but the discussion does not establish a measured increase in both public and academic interest.",
+    "4.2.10": "(c) Greater visibility of related themes is not enough to establish a measured rise in engagement with the discipline.",
+    "4.2.13": "(a) Dynamic inconsistency, where an earlier plan conflicts with a later choice under relevantly unchanged conditions",
+    "4.2.16": "(d) A rule that more available information always eliminates uncertainty",
+    "4.2.24": "(b) Not been shown here to have increased by a defined quantitative measure.",
+    "5.1.2": "What would need to be specified before judging whether access to quantum strategies creates an unfair advantage in a game?",
+    "5.1.10": "Do digital contexts require new criteria for knowledge, or new ways of applying familiar criteria? Defend the distinction.",
+    "5.1.12": "When does having more online information reduce ambiguity, and when can conflicting models make the probabilities harder to assess?",
+    "4.1.2": "Epistemology in the information age: What does this discussion establish about public and academic interest?"
+  },
+  "countChecks": [
+    {
+      "name": "section4 column1 ordered lists",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        5
+      ]
+    },
+    {
+      "name": "section4 column2 ordered lists",
+      "selector": "#prompt-4 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        5,
+        5
+      ]
+    },
+    {
+      "name": "section5 column1 ordered lists",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column2 ordered lists",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "leadingTextReplacements": {
+    "4.2.7": "Which statement best explains why the evidence here does not establish an uptick in public interest?",
+    "4.2.12": "Which of the following is NOT one of the decision or game theory concepts discussed?",
+    "4.2.22": "What can this discussion conclude about the amount of academic interest in epistemology?"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "pagePath": "/humanistic-philosophies/shoe-tips-hiddenness/",
+  "sourceSha256": "1b7ec6be053378cf9d5ed4941c0ac2a6c196def55768d4fecfb8ee2a0fa9b204",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 227,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 46,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column1 ol": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "section1 column1 ul": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "section1 column2 ul": [
+      5,
+      5,
+      3
+    ],
+    "section1 column3 ol": [
+      4
+    ],
+    "section2 column1 ol": [
+      3
+    ],
+    "section3 column2 ul": [
+      3,
+      3,
+      3
+    ],
+    "section3 column3 ol": [
+      5
+    ],
+    "section4 column1 ol": [
+      10,
+      10
+    ],
+    "section4 column1 ul": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "section4 column2 ol": [
+      10,
+      10
+    ],
+    "section4 column3 ol": [
+      10,
+      10
+    ],
+    "section5 column1 ol": [
+      15
+    ],
+    "section5 column2 ol": [
+      15
+    ],
+    "section5 column3 ol": [
+      15
+    ]
+  },
+  "sha256": "2dee20a3d7ceddb9e9ed74948acb940a6219fa544d18c070e8707adc96203f66",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Shoe-Tips &amp; Hiddenness",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 737,
+    "ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        318
+      ],
+      [
+        319,
+        485
+      ],
+      [
+        486,
+        650
+      ],
+      [
+        651,
+        737
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/shoe-tips-hiddenness-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 364,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        235
+      ],
+      [
+        236,
+        364
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/shoe-tips-hiddenness-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

@@ -1,0 +1,91 @@
+{
+  "pageFile": "epistemology/logic/index.html",
+  "wordpressId": 6302,
+  "snapshot": "logic-wordpress-6302.html",
+  "sourceUrl": "http://byteseismic.com/2024/04/15/logic/",
+  "sourceLabel": "Original WordPress conversation, April 15, 2024",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "31939fa86d535b9179d477c50621ac7d4609530d9a6521da10ccbf00f34dfa2f",
+  "modelLabels": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "headings": [
+    "How are logic and symbolic logic normally categorized within philosophy?",
+    "Comment on the importance of logic assessments and syllogistic formulations in philosophical inquiry.",
+    "Present 3 cases in which a logical assessment revealed fatal flaws in arguments that had been largely accepted by the public.",
+    "Create a 7-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Logic",
+  "intro": "Logic tests what follows from stated assumptions. These original exchanges examine its place in philosophy, the uses of syllogisms, and examples where careful reconstruction distinguishes an invalid inference from a doubtful premise.",
+  "description": "Logic in philosophy: validity, soundness, syllogisms, probability and corrected paradoxes, with the original prompts, quizzes and discussion questions.",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "Logic is commonly treated as a major branch of philosophy in its own right, alongside epistemology, metaphysics and ethics. Symbolic logic uses explicit notation and rules to study inference; it is not simply a subdivision of epistemology or metaphysics. Its connections with those fields include:",
+    "1.1.2": "Logic helps epistemologists distinguish whether a conclusion follows from premises from whether those premises are justified. A valid deduction can begin with false or unsupported assumptions; logic alone does not establish knowledge.",
+    "1.1.7": "<strong>Philosophical logic:</strong> Formal tools, including modal and other nonclassical logics, address philosophical questions. Philosophy of logic examines issues such as what makes an inference valid and how rival logical systems should be evaluated; the labels overlap in practice.",
+    "1.2.0": "Logic is a major philosophical field with mathematical connections and applications across philosophy. The following are overlapping areas of study and application, not a single exclusive departmental classification:",
+    "1.2.6": "The distinction to retain is between studying logical systems, examining their philosophical foundations, and applying them to other problems. Symbolic methods are prominent in analytic philosophy, but the study of reasoning is not confined to that tradition.",
+    "2.1.2": "<strong>Logic assessments:</strong> Validity asks whether true premises could accompany a false conclusion. Soundness requires both validity and actually true premises. Checking the second requirement often demands evidence beyond formal logic.",
+    "2.1.3": "<strong>Syllogistic formulations:</strong> A traditional categorical syllogism has two premises and a conclusion about classes: all mammals are animals; all whales are mammals; therefore all whales are animals. Writing an argument in this shape makes its commitments visible, but does not guarantee that its premises are true or its form valid.",
+    "2.1.5": "Explicit premises make disagreement easier to locate. A critic can challenge the evidence for a premise, the meaning of a term, or the inference itself. Formal presentation supports this assessment; symbols alone cannot make a poor argument methodologically sound.",
+    "2.1.7": "Logical frameworks clarify claims about identity, existence and causality. Traditional syllogisms handle only some of these structures: relations, multiple quantifiers and necessity often require richer logical languages.",
+    "2.1.12": "The practical gain is an inspectable argument: a reader can see what must be granted and what follows. Logic supports philosophical inquiry alongside evidence, interpretation and ethical reflection; it does not certify a theory merely because it is neatly expressed.",
+    "2.2.1": "<strong>Clarity and rigor:</strong> Formalization can expose ambiguity, but choosing a translation already involves interpretation. “Everyone likes someone” need not mean there is one person whom everyone likes. Write the competing readings before deciding which represents the argument.",
+    "2.2.3": "<strong>Exposing fallacies:</strong> Formal logic detects invalid argument forms. Assessing informal fallacies also requires context: an appeal to expertise, for example, can be reasonable or misleading depending on the expertise and evidence involved.",
+    "2.2.5": "<strong>Modeling language and thought:</strong> A logical model can represent inferential commitments without describing the psychological process by which someone reached a belief. A model of correct inference is not automatically a model of actual cognition.",
+    "3.1.0": "These three original examples illustrate different kinds of criticism. The gambler’s fallacy is a clear inferential error under stated probability assumptions. Malthus and eugenics also require empirical and ethical assessment. This response does not establish that logical criticism alone overturned a belief held by most of the public.",
+    "3.1.4": "<strong>Independence:</strong> For independent tosses of a fair coin, the probability of heads on the next toss remains one half after any preceding sequence. Fairness and independence are assumptions, not consequences of calling something a coin toss.",
+    "3.1.5": "<strong>Probability:</strong> A long-run proportion approaching one half does not require an excess of tails to compensate for earlier heads. If the coin’s bias is unknown, however, past results can inform an estimate of that bias. That is learning about the mechanism, not predicting compensation.",
+    "3.1.7": "<strong>Argument:</strong> In his <a href=\"https://oll.libertyfund.org/titles/malthus-an-essay-on-the-principle-of-population-1798-1st-ed\">1798 Essay</a>, Malthus contrasted unchecked geometric population growth with arithmetic growth of subsistence. His argument included checks on population, rather than simply predicting uninterrupted exponential growth.",
+    "3.1.8": "Assumptions to assess:",
+    "3.1.9": "<strong>Food production:</strong> The arithmetic growth assumption needs empirical support. Malthus allowed improvements in production; the stronger criticism is that his proposed limit on their sustained growth is not established by logic alone.",
+    "3.1.10": "<strong>Conditional reasoning:</strong> If one positive quantity grows exponentially without limit while another grows only linearly, the first eventually exceeds the second. That mathematical implication is valid. Whether those growth laws describe population and food over the relevant period is a separate question.",
+    "3.1.11": "<strong>Scope of the conclusion:</strong> Technology, fertility changes and distribution can alter the outcome. The example exposes the risk of treating a conditional model as an unavoidable forecast; it is not a proof that population pressure or famine is impossible.",
+    "3.1.15": "<strong>Inheritance and environment:</strong> A social outcome cannot be attributed to heredity merely because it differs between groups. Education, discrimination, wealth and other environmental causes must be considered. Even heritability within a studied population would not by itself establish the cause of a difference between populations.",
+    "3.1.16": "<strong>Ethical inference:</strong> A descriptive claim about inheritance does not entail that coercive sterilization is permissible. That conclusion requires additional moral premises. Human-rights objections challenge those premises; disagreement with a moral standard is not, by itself, a formal contradiction.",
+    "3.1.17": "<strong>Human worth:</strong> Genetic differences cannot by themselves establish a ranking of people’s moral worth. Treating a contested social preference as a biological fact conceals the evaluative premise needed to justify the proposed policy.",
+    "3.1.18": "The cases show why “fatal flaw” needs qualification: an invalid inference, an unsupported empirical assumption and an unacceptable ethical premise are different faults. Identifying one defeats that argument as offered, without automatically proving every opposing claim.",
+    "4.1.1": "How is logic normally situated within philosophy, and how does symbolic logic relate to it?",
+    "4.1.4": "Why does the criticism of Malthus concern the growth assumptions rather than an invalid mathematical comparison?",
+    "4.1.9": "Logic is a major branch in its own right. Symbolic logic studies inference through explicit notation and rules and connects philosophy with mathematics.",
+    "4.1.12": "Exponential growth eventually outstrips linear growth under those assumptions. The dispute concerns whether the assumptions adequately describe population and subsistence.",
+    "4.1.14": "Group differences do not establish genetic causes, and descriptive genetic claims do not entail coercive policies or unequal moral worth without additional premises.",
+    "4.1.15": "Syllogisms expose premises and inference structure, allowing validity to be tested. They neither prove their premises nor cover every kind of reasoning.",
+    "5.1.1": "Why are “symbolic” and “classical” not opposing categories of logic?",
+    "5.1.6": "What evidence would test Malthus’s growth assumptions, and how does that differ from finding an invalid inference?",
+    "5.1.8": "Why does heritability within a population not by itself establish the cause of a difference between populations?",
+    "3.2.0": "Three familiar puzzles make useful logical case studies, although they do not establish three documented reversals of majority public opinion.<br/><br/><strong>1. The heap (sorites) paradox</strong><br/>The source mislabeled this the “Paradox of the Court,” a different dispute about payment for instruction. The heap argument starts with one grain not being a heap, then repeatedly applies the premise that adding one grain never changes a nonheap into a heap. This yields the unacceptable conclusion that even a very large collection is not a heap. The pressure falls on the unrestricted tolerance premise and the treatment of vague language. Degree-based approaches are possible responses, not an agreed demonstration that fuzzy logic has solved vagueness.<br/><br/><strong>2. The miners puzzle</strong><br/>In Kolodny and MacFarlane’s <a href=\"https://johnmacfarlane.net/ifs-and-oughts.pdf\">“Ifs and Oughts”</a>, ten miners are in one of two shafts, but we do not know which. Blocking the correct shaft saves all ten; blocking the wrong one kills all ten; blocking neither saves nine. Leaving both open seems best given the information, yet conditionals recommending A if the miners are in A and B if they are in B appear to recommend blocking one. The puzzle concerns conditionals, information and “ought,” not a proof that saving zero lives is obligatory. The authors offer a particular semantic solution; no consensus resolution is assumed here.<br/><br/><strong>3. Zeno’s dichotomy</strong><br/>Dividing a journey into successively smaller stages does not establish that its duration must be infinite. For example, 1/2 + 1/4 + 1/8 + … converges to 1. At constant speed the corresponding times also have a finite total. This answers the inference from infinitely many divisions to infinite duration. It does not by itself settle every philosophical question about continuity or completing a journey with no first member of a backward-divided sequence.<br/><br/>The benefit of analysis is locating the precise commitment under pressure. The original claims that these puzzles were straightforward fallacies conclusively resolved by formalization overstated what the examples show.",
+    "4.2.0": "<strong>1. Which distinction is correct?</strong><br/>a) Logic is only a subfield of metaphysics.<br/>b) Symbolic logic excludes classical logic.<br/>c) Logic guarantees true premises.<br/>d) Logic is a major branch with applications across philosophy.<br/><br/><strong>2. Where are formal logical systems studied?</strong><br/>a) Only ethics<br/>b) Only aesthetics<br/>c) Mathematical logic and related philosophical fields<br/>d) Only political philosophy<br/><br/><strong>3. What does a validity assessment ask?</strong><br/>a) Whether an argument is emotionally effective<br/>b) Whether true premises could coexist with a false conclusion<br/>c) Whether most people agree<br/>d) Whether its conclusion is useful<br/><br/><strong>4. Which is not one of the three puzzles discussed in the second response?</strong><br/>a) Zeno’s dichotomy<br/>b) The trolley problem<br/>c) The heap paradox<br/>d) The miners puzzle<br/><br/><strong>5. What is a disputed premise in the heap argument?</strong><br/>a) All grains are identical<br/>b) Adding one grain can never turn a nonheap into a heap<br/>c) Every word is meaningless<br/>d) Logic requires heaps<br/><br/><strong>6. What does a convergent infinite series show?</strong><br/>a) Every infinite collection is finite<br/>b) Motion requires a smallest distance<br/>c) All paradoxes are solved<br/>d) Infinitely many positive terms can have a finite sum<br/><br/><strong>7. What does the miners puzzle concern?</strong><br/>a) The interaction of information, conditionals and what ought to be done<br/>b) A proof that zero lives must be saved<br/>c) The arithmetic impossibility of saving nine<br/>d) An empirical claim about mining employment<br/><br/><strong>Answers:</strong><br/>1. d<br/>2. c<br/>3. b<br/>4. b<br/>5. b<br/>6. d<br/>7. a",
+    "5.2.0": "Here are 15 discussion questions relevant to the content above:<br/><br/>1. What do you see as the key advantages and limitations of the analytic philosophy tradition?<br/><br/>2. How important is the use of formal logic and symbolic notation in philosophical discourse? Are there areas where natural language may be more suitable?<br/><br/>3. Can you think of any contemporary examples of widely accepted arguments or beliefs that may have hidden logical flaws?<br/><br/>4. What role, if any, should intuitions play in philosophical reasoning, given the importance of logic in the analytic tradition?<br/><br/>5. How might the tools of fuzzy logic and multi-valued logics be applied to other philosophical issues beyond the paradox of the heap?<br/><br/>6. Should courses in formal logic be a required part of undergraduate philosophy curricula? Why or why not?<br/><br/>7. Are there any ethical considerations or potential dangers in overemphasizing logical rigor at the expense of other modes of philosophical inquiry?<br/><br/>8. How has the development of modern logic and model theory influenced metaphysical debates about possibility, necessity, and modality?<br/><br/>9. In what ways has the application of probability theory and formal epistemology advanced or challenged traditional theories of knowledge and justification?<br/><br/>10. Can you identify any culturally or historically specific assumptions implicit in the logical principles and systems developed within the Western analytic tradition?<br/><br/>11. How might the philosophy of language be enriched or challenged by incorporating insights from non-classical logics or category theory?<br/><br/>12. Are there aspects of human reasoning or cognition that cannot be fully captured or modeled by formal logical systems? If so, what are the implications for logic’s role in philosophy of mind?<br/><br/>13. Should the methods of analytic philosophy be more widely adopted in other areas of philosophy, such as continental philosophy or non-Western traditions?<br/><br/>14. How might developments in fields like computational logic, automated reasoning, and artificial intelligence impact the future of logic and analytic philosophy?<br/><br/>15. How does information change the advice in the miners puzzle, and what does a convergent series answer—and leave open—in Zeno’s dichotomy?"
+  },
+  "countChecks": [
+    {
+      "name": "ChatGPT quiz and answers",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        7,
+        7
+      ]
+    },
+    {
+      "name": "ChatGPT discussions",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "sourceSectionAttachments": {
+    "5": [
+      {
+        "siblingIndex": 2,
+        "sha256": "5bc55647fd612bcbfb0abba853f35ff586143470c0e17a0e83d2c4afc136d1fc"
+      }
+    ]
+  }
+}

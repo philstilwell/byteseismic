@@ -1,0 +1,188 @@
+{
+  "pageFile": "epistemology/a-priori-knowledge-issues/index.html",
+  "wordpressId": 2642,
+  "snapshot": "a-priori-knowledge-issues-wordpress-2642.html",
+  "sourceUrl": "http://byteseismic.com/2024/03/06/a-priori-knowledge-issues/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "ac11d719056a90bb2e8bb1de7f7b98a4b8067abb3b7818e6b6297560d377ed88",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "introHeading": "‘A Priori’ Knowledge Issues",
+  "highlights": [],
+  "replacements": {
+    "1.1.2": "<strong>Empirical knowledge:</strong> Experience supplies evidence for claims about the world. Empiricists disagree about its scope; neither Locke nor Hume is adequately described as denying every role to reasoning or treating every truth as a simple sensory generalization.",
+    "1.1.3": "<strong>Rationalist approaches:</strong> Reason is held to supply independent justification in at least some domains. An innate idea, an innate capacity and a justified belief are different things: being born with a disposition does not establish its truth.",
+    "1.1.5": "<strong>A priori knowledge:</strong> The proposed distinction concerns justification independent of experience, not a person never having had experience. Learning mathematical concepts can require experience even if a proof, once understood, supplies non-observational justification.",
+    "1.1.8": "<strong>Analytic truths:</strong> “All bachelors are unmarried,” under the relevant meanings, is a standard example of truth through meaning. Analyticity, necessity and a priori justification ask different questions—meaning, possibility and evidence—and should not simply be defined as equivalent.",
+    "1.1.9": "<strong>Synthetic judgments:</strong> Their truth is not established merely by unpacking meanings. Kant’s claim that some are knowable a priori is a proposal to defend, not something settled by labeling mathematics a priori.",
+    "1.1.11": "Pragmatist approaches investigate meaning, inquiry and practical consequences. James and Peirce developed different accounts; neither is fairly summarized as making whatever happens to be useful automatically true. The relevant dispute is how inquiry earns warrant and what role practical success plays.",
+    "1.1.13": "<strong>Constructivist approaches:</strong> Some emphasize how concepts and standards are formed through human activity. That does not by itself imply that every truth is subjective. Wittgenstein’s attention to language-use should not be treated as a blanket endorsement of social construction of reality.",
+    "2.1.0": "Several proposed grounds answer different parts of the question. Distinguish why a proposition is true, how we came to think it and what justifies believing it. A theory that addresses only one may leave the curator’s grounding challenge unanswered.",
+    "2.1.1": "<strong>Innate ideas:</strong> Rationalists may appeal to built-in capacities or ideas. But innateness alone is an origin story, not a justification: an inherited disposition could mislead. An account must explain why the relevant exercise of reason warrants belief.",
+    "2.1.2": "<strong>Intuition and deduction:</strong> Intellectual seeming is proposed as non-inferential support, while deduction transmits support from premises. A skeptic can ask why the seeming is trustworthy and why the inference rules are warranted; simply naming intuition does not settle either issue.",
+    "2.1.4": "<strong>Necessity and conditions of experience:</strong> Necessary truth concerns what could be otherwise; a priori justification concerns how a claim is supported. Kant’s strategy argues that some structures are required for possible experience. Its force depends on defending those claimed requirements, not merely calling them innate.",
+    "2.1.6": "<strong>Mathematical Platonism:</strong> Mind-independent abstract objects could explain what mathematical claims concern. Their existence alone does not explain our epistemic access to them. A Platonist still owes an account of why mathematical reasoning tracks those objects or truths.",
+    "2.1.7": "These are candidate accounts, not six established foundations. The strongest answer must connect its proposed source of support to truth while distinguishing concept acquisition from justification.",
+    "2.2.1": "<strong>1. Innate structures:</strong> Such structures might enable reasoning, but a causal explanation of our capacities is not yet a reason to trust their outputs. That additional step is the grounding problem.",
+    "2.2.2": "<strong>2. Logical principles:</strong> In classical logic, non-contradiction rules out a proposition and its negation both being true in the same respect. Calling the rule self-evident states an epistemic claim that a skeptic can challenge; necessity is not itself an explanation of access.",
+    "2.2.4": "<strong>4. Non-inferential justification:</strong> Some accounts allow understanding or rational insight to supply initial support without inference from another belief. Coherence alone is insufficient: incompatible systems can each be internally consistent. The account needs standards for when apparent insight is warranted or defeated.",
+    "2.2.5": "<strong>5. Skepticism:</strong> A skeptic may argue that purported independent justification is really dependent on experience. Showing that experience caused us to acquire a concept is weaker than showing that it supplies the evidence for every judgment using it.",
+    "3.1.2": "In <a href=\"https://ditext.com/quine/quine.html\">“Two Dogmas of Empiricism”</a>, Quine challenges proposed explanations of analyticity and treats confirmation as holistic. He allows revision even in logic when adjusting a theoretical system. This challenges a sharp immunity from experience; it does not demonstrate that every mathematical proof is an induction from observations.",
+    "3.1.4": "Non-Euclidean geometry separates a theorem derived from axioms from the empirical question of which geometry describes physical space. Physics can challenge the latter without refuting the former. The stronger skeptical question is whether choosing and justifying the framework can be wholly independent of experience.",
+    "3.1.6": "Cognitive science can investigate reasoning mechanisms and their errors. An evolutionary origin neither guarantees truth nor establishes unreliability: accurate representation can aid survival. A serious debunking argument needs evidence that the specific mechanism is insensitive to the truths at issue, plus an explanation of why corrective reasoning does not restore warrant.",
+    "3.1.8": "Historical variation in concepts and standards motivates caution about treating familiar intuitions as universal. The source invokes Foucault and Kuhn, but their different projects should not be collapsed into a single proof against a priori justification. Variation in acquisition or acceptance alone does not show that a reasoned judgment lacks independent support.",
+    "3.1.10": "A regress challenge asks whether reasons continue indefinitely, circle back or stop without support. Foundationalists, coherentists and infinitists contest the assumptions behind that trilemma. The challenge applies to empirical reasoning too; it is not automatically a selective defeat of a priori justification.",
+    "3.1.12": "A pragmatic challenge asks what explanatory work the a priori distinction performs in actual inquiry. The source associates this approach with Rorty, but “believe whatever works” is too crude. A critic must show that the distinction is dispensable, rather than infer its uselessness from a preference for practical problems.",
+    "3.1.13": "The strongest skeptical case targets the warrant of purported rational insight, the stability of analyticity and the justification of frameworks. It is weaker when it merely points out that people learn, evolve or live in cultures. Those facts need an argument connecting origin to evidential dependence.",
+    "3.2.1": "<strong>Quine’s web of belief:</strong> On his holistic proposal, experience can prompt adjustments across a connected theory, including logical commitments. The original discrete-objects story is not an adequate explanation of excluded middle, which is a principle about propositions and negation, not a census of physical objects.",
+    "3.2.2": "<strong>Sellars and the Given:</strong> <a href=\"https://www.ditext.com/sellars/epm0.html\">Sellars’s argument</a> challenges the idea that a bare sensation can supply epistemic authority without the relevant conceptual capacities. Raw sensory data would ordinarily be invoked as an empirical foundation, not an a priori one. Rejecting the Given is not, by itself, rejecting all a priori justification or all non-inferential knowledge.",
+    "3.2.3": "<strong>Drawing the distinction:</strong> Learning “bachelor” through experience does not settle whether a later inference about bachelors is justified by observation or by understanding. A skeptic needs to show that the purportedly independent justification depends on empirical evidence, not merely that learning the language did.",
+    "3.2.4": "<strong>Framework comparison:</strong> Different geometries can be studied and compared mathematically. They are not automatically untranslatable or rivals over one unqualified theorem. Which models physical space is an empirical question. Kuhnian incommensurability should not be used as a shortcut to declaring such mathematical comparison impossible.",
+    "3.2.5": "<strong>Evolutionary debunking:</strong> Ask whether a belief-forming mechanism would yield the same judgment regardless of the relevant truth. If so, its output may lose evidential force. The source’s attribution to Feyerabend is unsupported here and is withdrawn; the argument must stand on specified mechanisms and evidence, not a name.",
+    "3.2.6": "These objections sharpen the curator’s skepticism without assuming the conclusion. An account of a priori warrant must explain why its methods deserve trust; a skeptical critique must show why empirical origins, revisability or error defeat that warrant rather than merely describe its context.",
+    "4.1.5": "What distinction does non-Euclidean geometry reveal between mathematical proof and physical application?",
+    "4.1.7": "Why does historical variation in accepted concepts not by itself refute a priori justification?",
+    "4.1.9": "What does a pragmatic challenge ask about the usefulness of the a priori distinction?",
+    "4.1.10": "Why is “whatever works is true” an inadequate summary of pragmatist approaches?",
+    "4.1.16": "A theorem follows from stated axioms; whether those axioms model physical space is a separate empirical question.",
+    "4.1.18": "The history of acquiring or accepting a concept is different from the evidence that justifies a judgment using it.",
+    "4.1.20": "It asks what explanatory or practical work the distinction does and whether inquiry needs it.",
+    "4.1.21": "Usefulness alone does not settle truth, and pragmatists differ about inquiry, warrant and practical consequences.",
+    "4.1.22": "Quine permits revision of central commitments within a connected theory. This challenges immunity from experience without proving that every mathematical theorem is an empirical generalization.",
+    "4.2.2": "What is the curator’s central question in this exchange? (a) Which theorem is shortest? (b) What could justify a priori knowledge? (c) Which philosopher was richest? (d) Which religion uses mathematics?",
+    "4.2.7": "What further step does an evolutionary debunking argument need? (a) Merely noting that people evolved (b) Showing why the relevant mechanism fails to track truth (c) Treating survival as proof of truth (d) Denying that beliefs have causes",
+    "4.2.8": "In Quine’s holistic view, what can prompt revision of a connected theory? (a) A guarantee of innate truth (b) Conflict with experience (c) A rule that logic cannot change (d) Complete independence of all beliefs",
+    "4.2.9": "What does Sellars’s critique challenge? (a) Every use of observation (b) Bare sensation supplying epistemic authority without relevant conceptual capacities (c) The existence of sensory events (d) Every mathematical proof",
+    "4.2.11": "What does an evolutionary origin alone establish about a belief’s truth? (a) It proves the belief true (b) Neither truth nor falsity without further argument (c) It proves the belief false (d) It proves certainty",
+    "5.1.2": "How does distinguishing a theorem within a geometry from its application to physical space affect the skeptical argument?",
+    "5.1.3": "What evidence would a naturalistic challenge need to show that a particular reasoning method lacks a priori warrant?",
+    "5.2.6": "How could either innate capacities or learning contribute to survival, and why does that not by itself settle a priori justification?",
+    "5.2.8": "Why does Sellars’s rejection of the Given not automatically refute a priori justification or all non-inferential knowledge?",
+    "5.2.10": "What must an evolutionary explanation establish before it undermines the reliability of a particular belief-forming process?"
+  },
+  "countChecks": [
+    {
+      "name": "section1 column1 ol",
+      "selector": "#prompt-1 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        5
+      ]
+    },
+    {
+      "name": "section1 column1 ul",
+      "selector": "#prompt-1 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        2,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "section1 column2 ol",
+      "selector": "#prompt-1 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section2 column1 ol",
+      "selector": "#prompt-2 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        6
+      ]
+    },
+    {
+      "name": "section3 column1 ol",
+      "selector": "#prompt-3 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "section3 column1 ul",
+      "selector": "#prompt-3 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "section3 column2 ol",
+      "selector": "#prompt-3 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        5
+      ]
+    },
+    {
+      "name": "section4 column1 ol",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section4 column2 ol",
+      "selector": "#prompt-4 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section5 column1 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column2 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ],
+  "explicitSourceColumnIndexes": {
+    "0": [
+      4,
+      5
+    ]
+  },
+  "headings": [
+    "What major disagreements exist among philosophers on the proposed types of knowledge?",
+    "If A Priori knowledge is not actually grounded through empirical experience, what else could ground this class of knowledge?",
+    "I’m currently skeptical on there being a coherent grounding for A Priori knowledge. Can you elaborate on the more sophisticated arguments from those taking this position?",
+    "Create a 10-item quiz on the discussion above with answers at the end.",
+    "Provide 15 discussion questions based on the content above."
+  ],
+  "intro": "The exchange surveys kinds of knowledge, asks what could justify a priori claims and develops the curator’s skeptical challenge. The original note identifying Gemini’s mistaken first response and its fifteen questions remain part of the conversation.",
+  "description": "Grounding a priori knowledge: reason, concepts, skeptical arguments, Quine and Sellars, with original prompts, quizzes and discussion lists."
+}

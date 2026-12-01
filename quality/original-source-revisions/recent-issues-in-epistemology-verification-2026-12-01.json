@@ -1,0 +1,94 @@
+{
+  "pagePath": "/epistemology/recent-issues-in-epistemology/",
+  "sourceSha256": "b1a5ef0b0e1839fc921ad3b665e1fa45f52aed807d24a92f260e855146080d91",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 110,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 53,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section4 column1 ordered lists": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      5
+    ],
+    "section4 column2 ordered lists": [
+      5,
+      5
+    ],
+    "section5 column1 ordered lists": [
+      15
+    ],
+    "section5 column2 ordered lists": [
+      15
+    ]
+  },
+  "sha256": "48c27dbbe34322426d12dd1e6c38e6727465d7022434e4a2ee5c972d1586f331",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Recent Issues in Epistemology",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 355,
+    "ranges": [
+      [
+        1,
+        125
+      ],
+      [
+        126,
+        250
+      ],
+      [
+        251,
+        355
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/recent-issues-in-epistemology-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 457,
+    "ranges": [
+      [
+        1,
+        125
+      ],
+      [
+        126,
+        250
+      ],
+      [
+        251,
+        360
+      ],
+      [
+        361,
+        457
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/recent-issues-in-epistemology-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

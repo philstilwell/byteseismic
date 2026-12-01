@@ -1,0 +1,236 @@
+{
+  "pageFile": "epistemology/what-is-knowledge/index.html",
+  "wordpressId": 459,
+  "snapshot": "what-is-knowledge-wordpress-459.html",
+  "sourceUrl": "http://byteseismic.com/2024/02/11/what-is-knowledge/",
+  "sourceLabel": "Original WordPress conversation",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "726f115d4829858566861b67af8ef58d85270a23437ce9df34b0ef275448d658",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini"
+  ],
+  "introHeading": "What is Knowledge?",
+  "highlights": [],
+  "replacements": {
+    "1.1.2": "People differ in when they are willing to say “I know,” and context can change that willingness. The proposed 80% and 95% thresholds illustrate the curator’s view; they are not established measurements of ordinary usage. Variation in assertion does not by itself show that knowledge means only confidence. We also ordinarily distinguish “I thought I knew” from “I knew,” when a belief turns out false.",
+    "1.1.13": "The curator’s objection identifies a real obligation: explain whether a definition describes existing usage or proposes a replacement, and avoid moving between the two without notice. It does not yet establish that every truth-requiring analysis is an arbitrary stipulation. Ordinary corrections after error are one reason to examine a truth condition alongside confidence.",
+    "1.2.0": "Separate three questions: how confident people feel, when they claim knowledge, and what makes a knowledge claim correct. The curator prioritizes the first two; a truth-requiring analysis also addresses the third. Calling one subjective and the other objective can conceal those different tasks.",
+    "1.2.5": "<strong>Innate and acquired capacities:</strong> Possessing a perceptual ability is different from knowing a proposition. Whether an ability is innate does not settle the meaning of knowledge or whether a particular judgment is true.",
+    "1.2.7": "<strong>Justification:</strong> A person can guess a true proposition without good reasons, or hold a well-supported belief that turns out false. Justification and truth therefore do different work; comparing a round Earth with a flat Earth confuses this distinction with the separate question of which claim is true.",
+    "1.2.12": "<strong>Degrees of confidence:</strong> Credence measures how strongly a person believes a claim. A binary account of whether someone knows can coexist with graded credence; neither vocabulary automatically replaces the other.",
+    "2.1.0": "The concern about practical use deserves a direct answer, but the proposed circularity does not follow merely from requiring truth. JTB states conditions under which a belief is knowledge; it need not require the believer to certify those conditions infallibly.",
+    "2.1.2": "A belief can be true even when the believer has only fallible evidence for it. Truth as a condition of knowledge is different from certainty about truth as a condition of claiming knowledge. The latter is an extra requirement, not contained simply in “justified true belief.”",
+    "2.1.6": "“I know it will rain tomorrow” can express strong practical confidence. If it does not rain, a speaker may retract “know” while maintaining that the forecast justified the earlier belief. This distinction is available within ordinary language itself, although people differ about when the original assertion was warranted.",
+    "2.1.12": "Your proposed focus on what a person can responsibly assess remains useful. The response should not defend JTB by quietly replacing “true” with “seems true,” nor reject it by adding an infallible-verification requirement. Whether a truth-requiring concept earns its place in everyday inquiry is a further substantive question.",
+    "2.2.0": "A definition is circular if its defining terms presuppose what it seeks to define. JTB is not shown circular merely because evaluating justification is difficult. Questions about regress, truth-access and Gettier luck are related challenges but should be examined separately.",
+    "2.2.3": "<strong>Justification:</strong> People can disagree about evidence or standards without justification becoming whatever each person chooses. A theory must explain which disagreements are reasonable and why.",
+    "2.2.6": "<strong>Refining the account:</strong> Anti-luck and reliable-process conditions seek to explain why some justified true beliefs still fail to count as knowledge. Merely adding awareness of one’s reasons does not generally remove Gettier luck.",
+    "2.2.7": "<strong>Alternative accounts:</strong> Reliabilist approaches connect knowledge with reliable belief formation. Warranted assertibility addresses when an assertion is warranted. These are distinct proposals, not interchangeable names for the same condition.",
+    "2.2.10": "A stipulated definition may exclude some ordinary uses, but that must be shown by examining those uses; lack of infallible access alone does not show that all ordinary knowledge is excluded.",
+    "2.2.14": "JTB may be studied as a proposed analysis or used as an explicitly limited checklist. Those are different roles. Treating it as an unattainable ideal misrepresents fallibilist accounts that allow genuine knowledge without absolute certainty.",
+    "2.3.1": "Not necessarily. A requirement that the belief be true does not itself require direct, infallible recognition of its truth. Your objection becomes decisive against an account only if that account adds the stronger access requirement. My earlier response blurred those conditions.",
+    "2.3.13": "No: substituting “subjectively assessed to be true” changes the proposed definition. Your question exposes a shift I should not make. If that phrase means merely accepting the proposition, it largely repeats the belief component; if it means possessing good reasons, it may overlap justification. Neither meaning supplies the original truth condition.",
+    "2.3.17": "Assessing a claim as true is an event in a person’s reasoning; the claim’s being true is what the assessment aims to get right. Fallibility separates them. Calling the assessment subjective does not make all assessments equally good.",
+    "2.3.19": "<strong>Justification and acceptance:</strong> A belief can be confidently accepted for poor reasons, so acceptance and evidential support are distinguishable. This distinction does not turn acceptance into truth.",
+    "2.3.20": "<strong>Redundancy depends on the wording:</strong> “Subjectively assessed to be true” may repeat belief, or justification if it is defined to include adequate reasons. Either way, it cannot be used as a silent substitute for objective truth in JTB.",
+    "2.3.22": "The practical project can assess reasons and confidence without claiming infallibility. If that is the target, call it rational belief or warranted assertion and state the standards. Its value does not depend on relabeling it as JTB knowledge.",
+    "2.3.24": "You are right to resist that substitution. JTB retains truth; a standard of justified acceptance answers a different question. Keeping the terms separate makes the disagreement about usefulness clearer.",
+    "2.3.26": "Yes. In the JTB proposal, truth is not merely the believer’s assessment. My previous response wrongly conceded a replacement and then tried to defend it as though it were unchanged. That correction leaves open whether the original truth condition is useful for your preferred practical project.",
+    "2.3.34": "<strong>Epistemic access:</strong> Evaluating whether a belief is true can be difficult without making certainty a defining requirement. Gettier cases raise the additional problem of inappropriate luck, not simply imperfect access.",
+    "2.3.35": "<strong>Social influences:</strong> Social conditions shape what people accept and who is heard. That observation alone does not imply that truth is relative to those acceptances; a stronger relativist thesis needs a separate argument.",
+    "2.3.39": "If “no access” means no evidence at all, a justified knowledge claim would be hard to defend. If it means no infallible access, the conclusion does not follow without an additional requirement that legitimate assertion be infallible. Your practical concern is how to assess claims responsibly from the evidence actually available.",
+    "2.3.41": "There is no contradiction simply in a true belief supported by fallible evidence. A knower need not also possess an infallible proof that they know. Whether a particular assertion is warranted remains a question about its evidence and context.",
+    "2.3.44": "Knowledge claims and probabilistic confidence",
+    "2.3.45": "A high probability can support a rational belief without making a false proposition partly true or guaranteeing knowledge. Fallibilism permits knowledge supported by less than conclusive evidence; it does not replace the truth condition with a numerical threshold.",
+    "2.3.49": "The dispute should therefore remain explicit: the curator favors a directly assessable standard of rational confidence, while a fallibilist truth-requiring account distinguishes justified belief from successful knowing. Neither side should win by silently changing what “access,” “truth” or “know” means.",
+    "2.4.3": "I agree that genuinely different criteria must be distinguished. But it remains an open question whether every ordinary use is purely confidence-based and whether every philosophical account introduces a wholly unrelated concept. Semantic clarity requires examining those claims, not presuming them.",
+    "2.4.10": "<strong>State the purpose:</strong> Say whether a definition aims to describe usage, analyze a concept or propose a more useful replacement. A philosophical analysis need not announce itself as a stipulation unless it actually is one.",
+    "2.4.15": "Agreed on the conditional point: conflating distinct concepts can obscure an argument. If two concepts have different conditions of application, an argument must not substitute one for the other. Your insistence on separate labels makes that discipline concrete.",
+    "2.4.24": "<strong>Acknowledge divergence:</strong> Where confidence-based acceptance and truth-requiring knowledge differ, state the difference instead of treating them as interchangeable.",
+    "2.4.28": "For this exchange, we can use “rational credence” for an evidence-sensitive degree of belief and “JTB” for the proposed truth-requiring conditions. This respects your request for separate concepts while leaving the empirical and philosophical questions about ordinary “know” open.",
+    "2.4.29": "The remaining disagreement concerns whether analyzing knowledge is useful, not whether distinct meanings may be silently interchanged.",
+    "2.4.31": "This transcript cannot establish that the exchange will alter future public responses. A model can use earlier messages within the present conversation, while later training, storage and product behavior depend on the provider’s actual systems and policies.",
+    "2.4.32": "<strong>1. Language within this conversation:</strong> The distinction you introduced can guide subsequent replies while it remains available in context. That is not evidence of a permanent change to the model.",
+    "2.4.33": "<strong>2. Possible later evaluation:</strong> A conversation could be examined as feedback if an authorized process uses it. This response has no basis to promise that such review will occur or that it will change public behavior.",
+    "2.4.34": "<strong>3. Model limitations:</strong> Describing an error is not evidence of self-awareness or autonomous improvement. The useful result here is a corrected explanation that can be inspected.",
+    "2.4.36": "A generated response depends on a trained system and its supplied context; the transcript does not identify the full mechanism or establish a live training update.",
+    "2.4.38": "The earlier claim of constant learning from this exchange was unsupported. No future model update is verified here.",
+    "2.4.39": "This exchange supplies an example of a correction within a conversation. Any claim about its later use requires evidence outside the conversation.",
+    "3.1.0": "For your goal of comparing evidence and guiding decisions, rational belief is a productive focus. That practical case does not require proving that every analysis of knowledge is circular or obsolete. Here are six ways to make the proposed project concrete.",
+    "3.1.2": "A credence represents a degree of belief. Assess whether it fits the evidence, whether related credences are consistent and how it should change when new information arrives. Describing how people actually believe is separate from judging how they ought to believe.",
+    "3.1.7": "4. Compatibility with graded belief:",
+    "3.1.8": "Formal approaches to graded belief can support the curator’s project, but the phrase “epistemic turn” does not establish a field-wide abandonment of knowledge. Work on credence and knowledge can proceed together.",
+    "3.1.10": "Explicit standards make disagreements assessable: evidence quality, coherent probabilities and responsiveness to counterevidence. Choosing priors or handling disputed evidence remains difficult; adopting numbers alone does not resolve skepticism or relativism.",
+    "3.1.14": "A useful next step is to specify rational credence and compare alternative updating rules on concrete cases. That directly serves the curator’s aim. Whether knowledge analysis should be abandoned is a further methodological judgment, not a conclusion forced by the existence of graded confidence.",
+    "3.2.2": "<strong>Graded belief:</strong> Credences let us distinguish modest support from strong support without declaring certainty. Binary belief and knowledge can still serve other explanatory roles.",
+    "3.2.3": "<strong>Explicit standards:</strong> Rational belief can be evaluated through evidence and consistency, but these notions also need explanation. Changing the subject does not automatically escape circularity; the alleged circularity of JTB must itself be demonstrated.",
+    "3.2.6": "<strong>Disagreement about rationality:</strong> Standards may be disputed, but epistemic support is not simply personal preference. Distinguish believing for good evidence from acting prudently given one’s values and risks.",
+    "4.1.26": "<strong>Question 6:</strong> Why distinguish what a witness observed from an inference drawn from it?",
+    "4.1.28": "B) The distinction helps evaluate the basis and limits of the claim.",
+    "4.1.41": "<strong>Question 9:</strong> What practical difficulty motivates the curator’s concern about objective truth?",
+    "4.1.46": "<strong>Question 10:</strong> What can nuanced expressions of belief acknowledge?",
+    "4.1.57": "<strong>Answer 6:</strong> B) The distinction helps evaluate the basis and limits of the claim; an inference can also support knowledge.",
+    "4.2.2": "Which statement best reflects the curator’s proposed confidence-based use of “knowledge”? a) Knowledge always requires infallible proof. b) A speaker applies the term when confidence exceeds a subjectively chosen threshold. c) All philosophical definitions have identical meanings. d) Every person uses the same threshold.",
+    "4.2.4": "Which is the Gettier challenge to JTB? a) Its wording explicitly contains the word knowledge. b) A justified true belief can still depend on epistemically problematic luck. c) It applies only to scientific findings. d) It excludes all human experience.",
+    "4.2.5": "What does the curator propose emphasizing? a) Rejecting all evidence b) Rational degrees of belief and confidence c) Absolute certainty alone d) Personal preference over evidence",
+    "4.2.6": "Which alone supplies the weakest basis for confidence in an external factual claim? a) Reliable relevant evidence b) Consistency with well-supported background information c) Careful assessment of counterevidence d) A strong feeling unaccompanied by evidence",
+    "4.2.8": "What is a limitation of reporting a numerical credence without its reasons? a) The number alone does not show whether it is justified. b) Probabilities cannot be updated. c) Every numerical belief is false. d) Confidence must equal certainty.",
+    "5.1.2": "What role does justification play in JTB, and why does adding justification to a belief not by itself establish truth or eliminate Gettier luck?",
+    "5.1.9": "How can graded credences complement or compete with binary accounts of belief and knowledge, without assuming that one has replaced the other?",
+    "4.2.16": "b) A justified true belief can still depend on epistemically problematic luck."
+  },
+  "countChecks": [
+    {
+      "name": "section1 column1 ul",
+      "selector": "#prompt-1 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        3
+      ]
+    },
+    {
+      "name": "section1 column2 ul",
+      "selector": "#prompt-1 .original-response[data-source-column=\"2\"] ul",
+      "child": "li",
+      "expected": [
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "section2 column2 ul",
+      "selector": "#prompt-2 .original-response[data-source-column=\"2\"] ul",
+      "child": "li",
+      "expected": [
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "section2 column3 ul",
+      "selector": "#prompt-2 .original-response[data-source-column=\"3\"] ul",
+      "child": "li",
+      "expected": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "section2 column4 ul",
+      "selector": "#prompt-2 .original-response[data-source-column=\"4\"] ul",
+      "child": "li",
+      "expected": [
+        3,
+        2,
+        2,
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "section3 column2 ul",
+      "selector": "#prompt-3 .original-response[data-source-column=\"2\"] ul",
+      "child": "li",
+      "expected": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "section4 column1 ul",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ul",
+      "child": "li",
+      "expected": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "section4 column2 ol",
+      "selector": "#prompt-4 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section5 column1 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column2 ol",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "siblingColumnHeadingIndexes": [
+    1
+  ],
+  "sectionModelLabels": {
+    "2": [
+      "ChatGPT",
+      "Gemini",
+      "ChatGPT · continued",
+      "Gemini · continued"
+    ]
+  },
+  "headings": [
+    "We have already discussed the notion that “knowledge” is simply a degree of confidence that is subjectively determined. One person might consider a 95% level of confidence to be the threshold above which they consider something “knowledge,” and another person may consider an 80% level of confidence a sufficient threshold at which the credence is considered “knowledge.” Yet, some epistemologists treat knowledge as something that can be more objective, such as in the notion that “knowledge” is “justified, true belief.” Is this attempt to elevate the notion of “knowledge” to a more objective status justified when considering the conventional usage of “knowledge” that has much subjective variance in its definition and application? It appears some epistemologists are attempting to wrest the term “knowledge” away from its conventional usage and coerce the term into a stipulated definition. Is this correct?",
+    "Let’s take a closer look at the notion that “knowledge” is “justified, true belief”. This definition appears circular. Based on this definition, in order for someone to say they “know” something, the person must have assessed the knowledge as objectively true. However, this ability to objectively perceive something as true is not available to the subjectivity-bound person hoping to claim to “know” something. Once we take away the ability to use the term “know” in its most useful context in which we can subjectively claim we “know” it will rain tomorrow without needing access to the objective truth of the claim, then we have, indeed, wrest away the term from its conventional usage, and are providing a stipulation that has no relevance in daily life, right?",
+    "I suggest we abandon the highly problematic and tired project of finding a rigorous and coherent non-conventional definition of “knowledge”, and to instead focus on defining rational belief? Do you not think this would be a more successful focus, especially since the “epistemic turn” away from binary notions of belief and knowledge and towards more nuanced expressions of belief, such as credences and degrees of confidence? ",
+    "Create a ten-item quiz on our discussion on “knowledge” with the answers at the end.",
+    "Provide 15 discussion questions based on our discussion of “knowledge”."
+  ],
+  "embeddedPrompts": {
+    "2.3": [
+      "Phil’s Pushback:",
+      "Phil’s Pushback:",
+      "Phil’s Pushback:",
+      "Phil’s Pushback:"
+    ],
+    "2.4": [
+      "Phil’s Pushback:",
+      "Phil’s Pushback:"
+    ]
+  },
+  "curatorPromptNodes": {
+    "2.3.0": "If you claim knowledge must be “justified, true belief”, then you are removing it from everyday claims of knowledge by disallowing cases in which the person with the belief does not have access to the objective truth of their belief, that is to say, all cases. Right?",
+    "2.3.12": "Then it appears the actual definition of knowledge you are arguing for is as follows:“Justified, subjectively assessed to be true belief”Right?And if this is correct, the “justified” component and the “subjectively assessed to be true” component are redundant, right?",
+    "2.3.25": "However, epistemologists are not themselves suggesting that the “true” component in the “justified, true belief” definition of knowledge is anything less than objective, right?",
+    "2.3.38": "Then, if the standard for the “true” component remains objective, and the believer of a claim has no access to the objective status of the truth of his belief, then the believer cannot legitimately claim they “know” as they are not privy to the objective truth of the claim, right?",
+    "2.4.0": "You said, “However, the goal of epistemology isn’t necessarily to mimic daily language but to analyze the concept of knowledge rigorously.” ",
+    "2.4.1": "This appears to be an equivocation. You can have a conventional, non-rigorous, subjective notion of “knowledge” and at the same time stipulate multiple definitions of “knowledge” that include any conditions one desires. My point is that, if you choose to do so, you will need to make it abundantly clear that the conventional definition of “knowledge” and your stipulated definitions of “knowledge” no longer bear any useful resemblance, and you’d be better off assigning a different linguistic tag to your stipulated definition of “knowledge” to avoid semantic confusion. Would you not agree?",
+    "2.4.14": "I actually disagree. The reason is that you no longer have a single concept you are referring to once the conventional denotation and the stipulated denotation can no longer be coherently employed in identical contexts. Once you have two disparate concepts, acknowledge that you have two disparate concepts and treat them individually rather than suggesting they can somehow be used interchangeably. Agreed?",
+    "2.4.30": "Meta-Discussion: Will this exchange be used to refine your public responses in the future?"
+  },
+  "intro": "The curator challenges whether philosophical definitions of knowledge preserve ordinary usage and proposes focusing on rational confidence. The complete objections, replies and meta-discussion are retained, with clearer distinctions between truth, evidence, assertion and certainty.",
+  "description": "Knowledge, confidence and justified true belief: the full curator exchange, rational credence, semantic distinctions, quizzes and discussion questions."
+}

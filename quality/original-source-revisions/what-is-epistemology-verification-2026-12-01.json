@@ -1,0 +1,101 @@
+{
+  "pagePath": "/epistemology/what-is-epistemology/",
+  "sourceSha256": "a5b34b5da557b486be0920851c9f6d8b4ecaefb909fa4646207759c1105a7ff5",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 133,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 47,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column1 ol": [
+      4
+    ],
+    "section1 column2 ul": [
+      3,
+      5,
+      4
+    ],
+    "section4 column1 ul": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "section4 column2 ol": [
+      10,
+      10
+    ],
+    "section5 column1 ol": [
+      15
+    ],
+    "section5 column2 ol": [
+      15
+    ]
+  },
+  "sha256": "efd1d1255a08efb35402dff851c5f65e26efde1c09ec087cbc3752cd31983ff5",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "What is Epistemology?",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 411,
+    "ranges": [
+      [
+        1,
+        145
+      ],
+      [
+        146,
+        280
+      ],
+      [
+        281,
+        411
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/what-is-epistemology-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 372,
+    "ranges": [
+      [
+        1,
+        125
+      ],
+      [
+        126,
+        250
+      ],
+      [
+        251,
+        372
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/what-is-epistemology-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

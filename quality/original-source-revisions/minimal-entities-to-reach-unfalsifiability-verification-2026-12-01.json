@@ -1,0 +1,136 @@
+{
+  "pagePath": "/metaphysics/minimal-entities-to-reach-unfalsifiability/",
+  "sourceSha256": "fd2a91416646dd648e704f2ee65f119583a5f2b38fbe5f9f5b9b7eda42d25946",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 1,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 101,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 122,
+  "bareAnswersExplicitlyRevised": 30,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column1 ol": [
+      5
+    ],
+    "section1 column1 ul": [
+      2,
+      2,
+      2
+    ],
+    "section1 column2 ul": [
+      3,
+      3
+    ],
+    "section1 column3 ol": [
+      3,
+      5,
+      2
+    ],
+    "section1 column3 ul": [
+      4,
+      3
+    ],
+    "section2 column1 ul": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "section2 column3 ol": [
+      5
+    ],
+    "section3 column2 ul": [
+      2
+    ],
+    "section3 column3 ol": [
+      3,
+      3,
+      3,
+      4
+    ],
+    "section5 column1 ol": [
+      15
+    ],
+    "section5 column2 ol": [
+      4,
+      3,
+      3,
+      3,
+      2
+    ],
+    "section5 column3 ol": [
+      15
+    ]
+  },
+  "sha256": "f66f75c7f8909ad2eb791fa2dd0e15c630cf5cde14553bb09761bca11b4da5a3",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Minimal Entities to reach Unfalsifiability",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 773,
+    "ranges": [
+      [
+        1,
+        170
+      ],
+      [
+        171,
+        340
+      ],
+      [
+        341,
+        505
+      ],
+      [
+        506,
+        655
+      ],
+      [
+        656,
+        773
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/minimal-entities-to-reach-unfalsifiability-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 435,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        225
+      ],
+      [
+        226,
+        330
+      ],
+      [
+        331,
+        435
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/minimal-entities-to-reach-unfalsifiability-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

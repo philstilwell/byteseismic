@@ -1,0 +1,116 @@
+{
+  "pagePath": "/epistemology/shades-of-certainty/",
+  "sourceSha256": "49aea0a7619bedfc364b025409719c19219646aabe4bad662f20287448e998b3",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 15,
+  "modelResponses": 15,
+  "blocksRetainedVerbatim": 169,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 64,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section4 column1": [
+      10,
+      10
+    ],
+    "section4 column2": [
+      10,
+      10
+    ],
+    "section4 column3": [
+      10,
+      10
+    ],
+    "section5 column1": [
+      15
+    ],
+    "section5 column2": [
+      15
+    ],
+    "section5 column3": [
+      15
+    ]
+  },
+  "sha256": "2b578eb9893226af66e2d65a6cc0108389081eb32dc2e5e2ef64c7d90d65fa25",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Shades of Certainty",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "dialogue",
+    "quiz",
+    "discussion"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 590,
+    "ranges": [
+      [
+        1,
+        130
+      ],
+      [
+        131,
+        255
+      ],
+      [
+        256,
+        390
+      ],
+      [
+        391,
+        490
+      ],
+      [
+        491,
+        590
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/shades-of-certainty-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 485,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        220
+      ],
+      [
+        221,
+        330
+      ],
+      [
+        331,
+        425
+      ],
+      [
+        426,
+        485
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/shades-of-certainty-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "originalImageReview": {
+    "url": "https://byteseismic.wordpress.com/wp-content/uploads/2024/05/image-1.png?w=745",
+    "downloadSha256": "1bf735b495320f765939e689207f14f45e956ab147633d3bfce79ac8fc6f0aee",
+    "visuallyInspected": true,
+    "description": "Three panels contrast binary, four-level and finer verbal steps with the underlying belief continuum; original granularity terminology retained and clarified in critique."
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

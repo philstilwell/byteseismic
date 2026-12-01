@@ -1,0 +1,118 @@
+{
+  "pagePath": "/humanistic-philosophies/what-is-stoicism/",
+  "sourceSha256": "7c913ccdd521e1af88b5b9b609e88a7bad8a10986b8a0495e7a12875f8eb2218",
+  "originalPrompts": 6,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 6,
+  "sourceColumns": 12,
+  "modelResponses": 12,
+  "blocksRetainedVerbatim": 98,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 70,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column2 ul": [
+      3
+    ],
+    "section2 column1 ul": [
+      4
+    ],
+    "section2 column2 ol": [
+      1,
+      1
+    ],
+    "section2 column2 ul": [
+      4
+    ],
+    "section3 column2 ul": [
+      6
+    ],
+    "section4 column1 ol": [
+      1,
+      1,
+      1,
+      4,
+      4,
+      9
+    ],
+    "section4 column2 ol": [
+      20
+    ],
+    "section5 column1 ol": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      5
+    ],
+    "section5 column1 ul": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "section5 column2 ol": [
+      5
+    ],
+    "section6 column1 ol": [
+      10
+    ],
+    "section6 column2 ol": [
+      10
+    ]
+  },
+  "sha256": "5ad24138a86b11ccb42f397b313d0687ce88973593bf0759c4d464591231b0ab",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "What is Stoicism?",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 344,
+    "ranges": [
+      [
+        1,
+        165
+      ],
+      [
+        166,
+        344
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/what-is-stoicism-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 402,
+    "ranges": [
+      [
+        1,
+        120
+      ],
+      [
+        121,
+        265
+      ],
+      [
+        266,
+        402
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/what-is-stoicism-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

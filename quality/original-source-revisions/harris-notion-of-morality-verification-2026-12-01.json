@@ -1,0 +1,113 @@
+{
+  "pagePath": "/ethics/harris-notion-of-morality/",
+  "sourceSha256": "a539499d2c0cdaa0ab90cd22b336b7032b9b62c59fd542c96156a2449e340659",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 7,
+  "modelResponses": 7,
+  "blocksRetainedVerbatim": 62,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 74,
+  "bareAnswersExplicitlyRevised": 2,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column1 ol": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "section1 column2 ol": [
+      3,
+      3,
+      5,
+      3,
+      3,
+      4,
+      3,
+      3
+    ],
+    "section2 column2 ol": [
+      8
+    ],
+    "section3 column1 ol": [
+      3,
+      3
+    ],
+    "section3 column1 ul": [
+      4,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "section5 column1 ol": [
+      15
+    ]
+  },
+  "sha256": "da8cd457f512b89a4b9d78baab072bbffd7f3e83d4625af402587777e79a91cb",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Harris&#8217; Notion of Morality",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 403,
+    "ranges": [
+      [
+        1,
+        155
+      ],
+      [
+        156,
+        210
+      ],
+      [
+        211,
+        290
+      ],
+      [
+        291,
+        403
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/harris-notion-of-morality-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 497,
+    "ranges": [
+      [
+        1,
+        120
+      ],
+      [
+        121,
+        255
+      ],
+      [
+        256,
+        380
+      ],
+      [
+        381,
+        497
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/harris-notion-of-morality-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

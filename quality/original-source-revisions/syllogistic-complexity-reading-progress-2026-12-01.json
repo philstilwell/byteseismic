@@ -1,0 +1,43 @@
+{
+  "pagePath": "/epistemology/syllogistic-complexity/",
+  "sourceReadingCoverage": {
+    "indexedLines": 434,
+    "ranges": [
+      [
+        1,
+        145
+      ],
+      [
+        146,
+        290
+      ],
+      [
+        291,
+        434
+      ]
+    ]
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 424,
+    "ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        230
+      ],
+      [
+        231,
+        330
+      ],
+      [
+        331,
+        424
+      ]
+    ]
+  },
+  "status": "Reading, editorial revision and fidelity verification complete; final isolated build evidence is recorded separately.",
+  "verification": "quality/original-source-revisions/syllogistic-complexity-verification-2026-12-01.json"
+}

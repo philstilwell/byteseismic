@@ -1,0 +1,87 @@
+{
+  "pagePath": "/ethics/circularity-in-moral-realism/",
+  "sourceSha256": "7a29327a44c5bd51a8590dc33c4cbefc73d064c686329685cf2359bfb2f78fc8",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 5,
+  "modelResponses": 5,
+  "blocksRetainedVerbatim": 25,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 126,
+  "bareAnswersExplicitlyRevised": 10,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section2 column1 ol": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "section5 column1 ol": [
+      15
+    ]
+  },
+  "sha256": "a2e1ebba9c547b4d9215ba628428a17c801f795579d1413d3c5e30870b8bc965",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "Circularity in Moral Realism",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 443,
+    "ranges": [
+      [
+        1,
+        155
+      ],
+      [
+        156,
+        300
+      ],
+      [
+        301,
+        443
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/circularity-in-moral-realism-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 531,
+    "ranges": [
+      [
+        1,
+        120
+      ],
+      [
+        121,
+        255
+      ],
+      [
+        256,
+        400
+      ],
+      [
+        401,
+        531
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/circularity-in-moral-realism-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

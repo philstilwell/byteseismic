@@ -1,0 +1,116 @@
+{
+  "pagePath": "/epistemology/a-priori-knowledge-issues/",
+  "sourceSha256": "ac11d719056a90bb2e8bb1de7f7b98a4b8067abb3b7818e6b6297560d377ed88",
+  "originalPrompts": 5,
+  "curatorProsePrompts": 0,
+  "originalHeadings": 5,
+  "sourceColumns": 10,
+  "modelResponses": 10,
+  "blocksRetainedVerbatim": 96,
+  "tableCellsExplicitlyRevised": 0,
+  "blocksExplicitlyRevised": 49,
+  "bareAnswersExplicitlyRevised": 0,
+  "promptOrderExact": true,
+  "sourceBlockOrderExact": true,
+  "listAndTableStructuresPreserved": true,
+  "explicitListItemSplits": [],
+  "explicitResponseAppendices": [],
+  "formatChecks": {
+    "section1 column1 ol": [
+      5
+    ],
+    "section1 column1 ul": [
+      2,
+      2,
+      2,
+      1,
+      2
+    ],
+    "section1 column2 ol": [
+      15
+    ],
+    "section2 column1 ol": [
+      6
+    ],
+    "section3 column1 ol": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "section3 column1 ul": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "section3 column2 ol": [
+      5
+    ],
+    "section4 column1 ol": [
+      10,
+      10
+    ],
+    "section4 column2 ol": [
+      10,
+      10
+    ],
+    "section5 column1 ol": [
+      15
+    ],
+    "section5 column2 ol": [
+      15
+    ]
+  },
+  "sha256": "8fa9f8936e7b405452d7a6c2771af98186f000e173db09d14cadea5728d01691",
+  "sourceCacheExact": true,
+  "sourceUrlMatched": true,
+  "sourceTitle": "&#8216;A Priori&#8217; Knowledge Issues",
+  "rendererReproduces": true,
+  "damagedVariantsRejected": [
+    "prompt",
+    "response",
+    "last-response"
+  ],
+  "isolatedBuildVerified": true,
+  "verifiedAt": "2026-12-01T15:30:18.224586+00:00",
+  "sourceReadingCoverage": {
+    "indexedLines": 302,
+    "ranges": [
+      [
+        1,
+        165
+      ],
+      [
+        166,
+        302
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/a-priori-knowledge-issues-source-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "currentReadingCoverage": {
+    "indexedLines": 394,
+    "ranges": [
+      [
+        1,
+        125
+      ],
+      [
+        126,
+        260
+      ],
+      [
+        261,
+        394
+      ]
+    ],
+    "indexFile": "quality/original-source-revisions/a-priori-knowledge-issues-current-full-reading-2026-12-01.txt",
+    "complete": true
+  },
+  "isolatedBuildRecord": "quality/original-source-revisions/batch-verification-2026-12-01.json"
+}

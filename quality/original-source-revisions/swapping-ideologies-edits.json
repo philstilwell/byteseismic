@@ -1,0 +1,139 @@
+{
+  "pageFile": "epistemology/swapping-ideologies/index.html",
+  "wordpressId": 6182,
+  "snapshot": "swapping-ideologies-wordpress-6182.html",
+  "sourceUrl": "http://byteseismic.com/2024/04/14/swapping-ideologies/",
+  "sourceLabel": "Original WordPress conversation, April 14, 2024",
+  "shellRevision": "505a7a255c6e1bcbf661f9edf3a1878b95226d96",
+  "date": "2026-12-01",
+  "sourceSha256": "aa0bc07b84760e50e97326ba92b94463bc0cd12e2debb2b812dd6b5249ef55f6",
+  "modelLabels": [
+    "ChatGPT",
+    "Gemini",
+    "Unattributed third source column"
+  ],
+  "preambleHeadingIndexes": [
+    0,
+    1
+  ],
+  "headings": [
+    "In the context of dealing with doubt about an ideology, someone offered the statement below. Is there any logical reason we must find another ideology before we dismiss our current ideology?",
+    "Wouldn’t the proper epistemic response be to increase or decrease our degree of certainty to map to the level of confirming or disconfirming evidence we encounter? ",
+    "What might cause individuals to irrationally conclude they cannot relinquish their current ideology unless they replace it with a new ideology?",
+    "Create a 10-item quiz on the entire thread above.",
+    "Provide 15 discussion questions relevant to the content above. "
+  ],
+  "introHeading": "Swapping Ideologies",
+  "intro": "Must abandoning an ideology require adopting another? The original quoted passage and the curator’s probability example are preserved below. The responses defend suspension of judgment while correcting the distinction between available alternatives and an exhaustive probability model. The source identifies two model logos; its third response column is left unattributed.",
+  "description": "Leaving an ideology, suspending judgment and revising probabilities: original curator challenges, three responses, quizzes and discussions.",
+  "highlights": [],
+  "replacements": {
+    "1.1.0": "No logical rule requires replacing an entire ideology before withdrawing assent from it. The quoted passage also says that lack of certainty alone is not sufficient reason to abandon a belief; that is a defensible point. The disputed step is moving from comparative justification to a requirement that one endorse a replacement system.",
+    "1.1.1": "<strong>Nonacceptance and rejection:</strong> One may stop affirming a system, suspend judgment about its claims, or believe that some claims are false. These are different responses. None by itself requires adopting another complete worldview, although each changes one’s overall set of attitudes.",
+    "1.1.3": "<strong>Independence:</strong> Withdrawing from a package of beliefs may permit more selective assessment, but it does not make anyone assumption-free or automatically more rational. The claims retained and the standards used still need scrutiny.",
+    "1.1.4": "<strong>Alternatives:</strong> Two named ideologies need not exhaust the possibilities. One may accept some claims from each, reject both as packages, or leave questions open. If two propositions really are exhaustive complements, however, denying one commits one to the other; that special case must be distinguished from whole ideologies.",
+    "1.1.5": "<strong>Practical considerations:</strong> A person may need community, routines or a provisional plan before changing their way of life. Those needs can justify transition planning without making the ideology true or requiring continued intellectual assent.",
+    "1.2.2": "<strong>No comprehensive allegiance:</strong> One can assess claims separately without subscribing to a named ideology. This does not mean having no beliefs, values or background assumptions at all.",
+    "1.2.4": "The false dilemma arises if the choice is restricted to retaining the whole system or endorsing another whole system, excluding suspension and selective revision. The quotation does not say that replacement must be blind; indeed, it asks for stronger justification. The critique should target the requirement of replacement rather than add a position the quotation does not state.",
+    "1.3.0": "There is no general requirement to adopt a new comprehensive ideology before withdrawing assent from an old one. Calling any changed attitude “something else” makes the quotation trivially true in one sense, but does not establish that “something else” must be another ideology.",
+    "1.3.3": "For example, discovering that a central claim lacks support can justify withholding belief while one investigates alternatives. That conceptual possibility suffices to challenge a purported logical necessity; a list of unnamed historical thinkers is not needed to prove it.",
+    "1.3.4": "Comparing alternatives can be useful, especially when action cannot wait. Yet the best-supported available system may still be poorly supported in absolute terms. The quoted passage’s comparative advice therefore does not by itself establish that full endorsement is warranted. Its attribution is preserved from the WordPress source; this review does not independently authenticate the podcast excerpt.",
+    "2.1.0": "Your central point—that one need not adopt another ideology when abandoning the first—is sound, but the numerical example needs a qualification. “Only two available ideologies” can mean only two currently proposed systems, or two mutually exclusive and exhaustive possibilities. Those interpretations have different probability consequences.",
+    "2.1.1": "<strong>Coherent updating:</strong> Probability assessments depend on the relations among hypotheses. For mutually exclusive, exhaustive A and B, P(A)+P(B)=1. If revised P(A)=0.05, revised P(B)=0.95. Evidence against A is then evidence for its complement B even without a separate observation labeled “evidence for B.”",
+    "2.1.3": "<strong>Prior credences:</strong> If A and B are mutually exclusive and their prior probabilities are 0.95 and 0.05, no probability remains for neither. Ordinary conditioning cannot turn a zero-prior “neither” event into a positive posterior; recognizing a previously excluded alternative requires revising the model or its prior commitments.",
+    "2.1.4": "<strong>Disconfirming evidence:</strong> How much P(A) should fall depends on how likely the evidence is under A and its alternatives. “Strong” alone does not determine a numerical posterior.",
+    "2.1.5": "<strong>A coherent final distribution:</strong> If A and B are mutually exclusive but not exhaustive, the following distribution can describe the revised position. It does not follow by ordinary conditioning from the original exhaustive 95/5 model:",
+    "2.1.8": "Neither A nor B — 90%. This is an event in the expanded hypothesis space, not a free-floating reserve called uncertainty.",
+    "2.1.9": "<strong>No forced ideological adoption:</strong> With a “neither” possibility, low confidence in A need not make B credible enough to endorse. Even if B’s relative probability rises, it may remain low. Its exact posterior cannot be fixed merely by saying there is no separate new observation about B.",
+    "2.1.10": "<strong>Suspension:</strong> “I don’t know” describes an attitude, not an additional mutually exclusive world state. One may suspend judgment while distributing probabilities over A, B and neither. If the numbers are not defensible, a qualitative or imprecise assessment can be more honest.",
+    "2.1.11": "<strong>Model limits:</strong> Real ideologies contain many claims and can overlap. Before assigning probabilities, specify whether A means the entire package is true, a central thesis is true, or the package is best for some purpose. Overlapping events need a joint model rather than a simple exclusive list.",
+    "2.1.12": "Thus your opposition to compulsory replacement survives, while the unchanged 5% for B requires additional assumptions. Leaving the original numerical example visible helps expose the distinction between rejecting a package, revising a probability model and adopting an alternative.",
+    "2.2.0": "The principle of matching confidence to evidence is right. My unqualified agreement with the 95/5 → 5/5 example would be mistaken if A and B were exhaustive, exclusive alternatives.",
+    "2.2.1": "<strong>Evidence-based revision:</strong> Evidence can support one hypothesis indirectly by weakening its rivals. Its relevance is assessed comparatively, so the absence of a separate direct observation about B does not guarantee unchanged P(B).",
+    "2.2.2": "<strong>Dependencies matter:</strong> If B means not-A, its probability must rise when A’s falls. If A and B are merely two proposals among possibilities that include neither, no automatic endorsement of B follows. “Independent treatment” is justified only by an appropriate model, not by using two different labels.",
+    "2.2.3": "<strong>Agnosticism:</strong> One can withhold endorsement from both named ideologies while acknowledging that one may be more probable than the other. Being the odds-on favorite among a poor menu is not the same as being well supported overall.",
+    "2.2.4": "The proposed final 5/5 distribution is coherent for exclusive A and B only with 90% assigned to neither. But that neither-event had zero prior probability in the stated exclusive 95/5 distribution. The example therefore needs a changed model or revised priors; it is not an ordinary Bayesian update as written.",
+    "2.2.5": "Your practical conclusion remains: inquiry need not end with selecting a new ideological package. The mathematical correction prevents that conclusion from being defended using an incoherent probability assignment.",
+    "2.3.0": "Adjust confidence in light of evidence, but do not assume hypotheses can always be updated independently. Whether evidence against A affects B depends on their logical and probabilistic relations.",
+    "2.3.1": "If A and B exhaust mutually exclusive possibilities, 5% for each is impossible: their total must be 100%. If they are only the available proposed ideologies, both can be improbable because neither may be true. That is the distinction needed to preserve your point.",
+    "2.3.2": "One can decline both ideological packages without adopting a new one. Distinguish the following epistemic options from the separate question of how probabilities over possibilities must add up:",
+    "2.3.5": "Suspension is compatible with rational inquiry, but it is not a probability category that fills any unexplained gap. Specify the alternatives and revise a model that omitted live possibilities. This strengthens the case against compulsory replacement without endorsing the numerical example unconditionally.",
+    "3.1.0": "The following are possible mechanisms, not diagnoses of a particular person. The mistake to explain is treating a desire for replacement as a logical requirement. Wanting social support or a workable plan during a transition can itself be reasonable.",
+    "3.1.4": "<strong>Compartmentalization:</strong> Keeping conflicting commitments apart can prevent someone from assessing them together. This might sustain an ideology, but it does not by itself explain why a replacement is thought necessary; that further claim would need evidence about the individual case.",
+    "3.1.5": "<strong>Sunk cost:</strong> Past investment cannot make an unsupported claim true. Future costs of leaving—loss of housing, relationships or employment, for example—are different: they can be relevant to practical planning even though they do not justify the belief as true.",
+    "3.1.9": "These possibilities suggest questions to ask, not reasons to dismiss a person’s argument by speculating about their motives. Assess the claimed logical requirement separately from the social and emotional costs of changing commitments.",
+    "3.2.0": "Several pressures might make replacement feel necessary. None can be inferred merely from a person’s disagreement with this page:",
+    "3.2.6": "The feeling of uncertainty or need for belonging is not itself irrational. The epistemic error occurs when comfort substitutes for evidence or a practical need is presented as a proof. A responsible transition can combine provisional action, support and suspended judgment.",
+    "3.3.0": "Possible explanations include the following. They do not show that everyone who prefers an orderly ideological transition reasons badly:",
+    "3.3.3": "<strong>Identity and belonging:</strong> A worldview may be intertwined with relationships and self-understanding. “Identity fusion” is a more specific research concept; ordinary attachment alone should not be labeled as such without evidence.",
+    "3.3.5": "<strong>Confused alternatives:</strong> Someone may mistake two named systems for the only logically possible options. Conversely, if A and B really are complements, rejecting A does support B. Recognizing which case applies is more useful than describing disagreement as lack of sophistication.",
+    "3.3.8": "The key error is inferring a requirement of truth or justification from a desire for certainty, belonging or continuity. These influences are hypotheses about motivation; the actual arguments and evidence still deserve independent assessment.",
+    "4.1.2": "When does evidence against A necessarily increase the probability of B?",
+    "4.1.9": "If A and B are exclusive and exhaustive, can a rational final distribution assign 5% to each? Explain.",
+    "4.1.13": "When B is the complement of A in an exhaustive two-option model. For a wider hypothesis space the effect depends on the evidence and model.",
+    "4.1.20": "No. They must sum to 100%. A 5/5 final distribution needs another possibility; it is not ordinary conditioning from an exclusive 95/5 prior that assigned that possibility zero.",
+    "4.2.1": "When would a requirement to replace one ideology with another create a false dilemma?",
+    "4.2.4": "Does the absence of a separate new observation about B guarantee that P(B) stays at 5% after evidence against A?",
+    "4.2.12": "When it excludes live options such as suspension or selective revision without justification.",
+    "4.2.15": "No. Evidence against an exhaustive rival can support B indirectly; with other possibilities, the posterior depends on the whole model.",
+    "4.3.2": "What determines whether evidence against Ideology A changes credence in Ideology B?",
+    "4.3.9": "Which is not an error supporting compulsory ideological replacement?<br/>a) Treating comfort as proof<br/>b) Distinguishing practical transition costs from evidence of truth<br/>c) Assuming two named systems exhaust all possibilities<br/>d) Forbidding questions about core beliefs",
+    "4.3.13": "The logical relations among hypotheses, prior probabilities and likelihood of the evidence under the alternatives; lack of separate direct evidence for B is insufficient.",
+    "4.3.20": "b) Distinguishing practical transition costs from evidence of truth",
+    "5.1.1": "How does evidence against A affect B when A and B are complements, and how can that differ when neither is a live possibility?",
+    "5.2.5": "How can a person preserve social support while independently assessing the truth of a group’s claims?"
+  },
+  "countChecks": [
+    {
+      "name": "section4 column1",
+      "selector": "#prompt-4 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section4 column2",
+      "selector": "#prompt-4 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section4 column3",
+      "selector": "#prompt-4 .original-response[data-source-column=\"3\"] ol",
+      "child": "li",
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "section5 column1",
+      "selector": "#prompt-5 .original-response[data-source-column=\"1\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column2",
+      "selector": "#prompt-5 .original-response[data-source-column=\"2\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    },
+    {
+      "name": "section5 column3",
+      "selector": "#prompt-5 .original-response[data-source-column=\"3\"] ol",
+      "child": "li",
+      "expected": [
+        15
+      ]
+    }
+  ]
+}
