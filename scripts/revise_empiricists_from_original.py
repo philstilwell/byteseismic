@@ -14,6 +14,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup, Comment
 
+from dialogue_speakers import format_speakers, verify_and_remove_speaker_formatting
+
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = 'philosophers/empiricists/index.html'
 DATA = ROOT / 'quality/original-source-revisions'
@@ -146,6 +148,7 @@ def render():
         if data.get('@type') == 'Article':
             data.update(dateModified='2026-09-07', description=description)
             node.string = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    format_speakers(soup, 'empiricists')
     return '\n'.join(line.rstrip() for line in str(soup).splitlines()) + '\n'
 
 
@@ -153,6 +156,7 @@ def verify(rendered):
     source = BeautifulSoup((DATA / 'empiricists-wordpress-7744.html').read_text(), 'html.parser')
     original = source_sections(source)
     soup = BeautifulSoup(rendered, 'html.parser')
+    verify_and_remove_speaker_formatting(soup, 'empiricists')
     edits = json.loads((DATA / 'empiricists-edits.json').read_text())
     assert [h.get_text() for h, _ in original] == [n.get_text() for n in soup.select('.original-prompt-text')]
     assert [h.get_text() for h, _ in original] == [n.get_text() for n in soup.select('.prompt-ledger__text')]

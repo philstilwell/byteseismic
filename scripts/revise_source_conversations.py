@@ -14,6 +14,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup, Comment
 
+from dialogue_speakers import format_speakers, verify_and_remove_speaker_formatting
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'quality/original-source-revisions'
 TAGS = ['p', 'li', 'h3', 'h4']
@@ -668,6 +670,7 @@ def render(config):
         if data.get('@type') == 'Article':
             data.update(dateModified=config['date'], description=description)
             node.string = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    format_speakers(soup, Path(config['pageFile']).parent.name)
     return '\n'.join(line.rstrip() for line in str(soup).splitlines()) + '\n'
 
 
@@ -677,6 +680,7 @@ def verify(config, rendered):
     source = BeautifulSoup(raw, 'html.parser')
     original = sections(source, config)
     soup = BeautifulSoup(rendered, 'html.parser')
+    verify_and_remove_speaker_formatting(soup, Path(config['pageFile']).parent.name)
     if config.get('highlights'):
         assert [x.get_text() for x in soup.select('.source-highlights > li')] == config['highlights']
     prompts = [original_prompt(h, config, n) for n, (h, _) in enumerate(original, 1)]
