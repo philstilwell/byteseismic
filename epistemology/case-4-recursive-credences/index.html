@@ -149,10 +149,10 @@
 <p data-source-node="1.2.0">The recursion can be modeled, but the diagram does not determine a unique probability for the claim. In particular, a friend’s stated confidence in another person is not that person’s measured truthfulness. Before solving equations we must decide what their variables mean.</p>
 <p data-source-node="1.2.1">Let’s define the variables:</p>
 <ul>
-<li data-source-node="1.2.2">p: An assessor’s probability that “I have 15 brothers” is true, conditional on the supplied information and a specified evidential model.</li>
-<li data-source-node="1.2.3">a: Alex’s actual reliability in a defined class of reports; not established by Carl’s 20% trust report.</li>
-<li data-source-node="1.2.4">b: Ben’s actual reliability in a defined class of reports; not established by Alex’s 40% trust report.</li>
-<li data-source-node="1.2.5">c: Carl’s actual reliability in a defined class of reports; not established by Ben’s 70% trust report.</li>
+<li data-source-node="1.2.2"><strong>p:</strong> An assessor’s probability that “I have 15 brothers” is true, conditional on the supplied information and a specified evidential model.</li>
+<li data-source-node="1.2.3"><strong>a:</strong> Alex’s actual reliability in a defined class of reports; not established by Carl’s 20% trust report.</li>
+<li data-source-node="1.2.4"><strong>b:</strong> Ben’s actual reliability in a defined class of reports; not established by Alex’s 40% trust report.</li>
+<li data-source-node="1.2.5"><strong>c:</strong> Carl’s actual reliability in a defined class of reports; not established by Ben’s 70% trust report.</li>
 </ul>
 <p data-source-node="1.2.6">The original response proposed the following equations. They are retained here as the attempted model to be checked, not as justified consequences of the diagram:</p>
 <p data-source-node="1.2.7">1) a = 0.2<br/>2) b = 0.4<br/>3) c = 0.7<br/>4) p = 0.75a + 0.5(1−a)<br/>5) p = 0.3b + 0.5(1−b)<br/>6) p = 0.5c + 0.5(1−c)<br/>Equations 1–3 substitute reported trust for actual reliability. Equations 5–6 also swap Ben’s and Carl’s priors: the diagram gives Ben 0.50 and Carl 0.30. The fallback 0.5 is an additional, unsupported assumption; being unreliable does not mean reporting by a fair coin.</p>
@@ -163,21 +163,21 @@
 </div></section><section class="article-section article-section--prompt" id="prompt-2"><div class="article-section__meta"><span aria-hidden="true" class="prompt-number article-section__number">2</span><span>Original prompt · edited responses</span></div><p class="article-section__prompt"><span>Prompt 2:</span> <span class="original-prompt-text">Please attempt to calculate a solution.</span></p><h2>Calculating with explicit assumptions</h2><div class="original-response" data-source-column="1"><h3>ChatGPT response · editorial edition</h3>
 <p data-source-node="2.1.0">An illustrative calculation is possible if we explicitly add a rule. Let A, B and C denote the three evolving opinions. Suppose each person repeatedly blends a fixed original prior with the current opinion of the next friend, using the stated trust as the blending weight. This convention is not entailed by “I believe 40% of what Ben says.” At a fixed point:</p>
 <ul>
-<li data-source-node="2.1.1">Original challenged result: <q>Alex’s adjusted belief (pa) converges to approximately <strong>109.53%</strong><mark>(?)</mark>.</q> This is not a valid probability. Under the explicit illustrative rule instead: A = 0.60 × 0.75 + 0.40B = 0.45 + 0.40B.</li>
-<li data-source-node="2.1.2">Ben: B = 0.30 × 0.50 + 0.70C = 0.15 + 0.70C.</li>
-<li data-source-node="2.1.3">Carl: C = 0.80 × 0.30 + 0.20A = 0.24 + 0.20A.</li>
+<li data-source-node="2.1.1"><strong>Original challenged result:</strong> <q>Alex’s adjusted belief (pa) converges to approximately <strong>109.53%</strong><mark>(?)</mark>.</q> This is not a valid probability. Under the explicit illustrative rule instead: A = 0.60 × 0.75 + 0.40B = 0.45 + 0.40B.</li>
+<li data-source-node="2.1.2"><strong>Ben:</strong> B = 0.30 × 0.50 + 0.70C = 0.15 + 0.70C.</li>
+<li data-source-node="2.1.3"><strong>Carl:</strong> C = 0.80 × 0.30 + 0.20A = 0.24 + 0.20A.</li>
 </ul>
 <p data-source-node="2.1.4">Substitution gives A = 0.5772 + 0.056A, so A = 0.5772/0.944 ≈ 0.611441. Then C ≈ 0.362288 and B ≈ 0.403602. Starting from (0.75, 0.50, 0.30), simultaneous updates give (0.65, 0.36, 0.39), then (0.594, 0.423, 0.37), and converge to those values. Each step is a weighted average of valid probabilities. Differences between two starting states shrink by at least a factor of 0.70 per round, so this particular rule has a unique stable result.</p>
 <p data-source-node="2.1.5">These are three model-dependent opinions, not one established probability of the claim. The original response reported 109.53%, 86.33% and 51.91% without a reproducible rule. Its 109.53% cannot be a probability, and relabeling it “very confident” does not repair the calculation. The example above answers the request to attempt calculation while making the added convention visible; another defensible convention could produce a different result.</p>
 </div><div class="original-response" data-source-column="2"><h3>Gemini response · editorial edition</h3>
 <p data-source-node="2.2.0">We can calculate whether the original proposed equations have a solution. This is a separate task from determining the truth probability. Keep the proposed symbols visible so the error can be located:</p>
-<p data-source-node="2.2.1">p: one claimed probability of the event; a, b, c: purported actual reliabilities of Alex, Ben and Carl. The original attempt assigned these from others’ opinions without justification.</p>
+<p data-source-node="2.2.1"><strong>p:</strong> one claimed probability of the event; a, b, c: purported actual reliabilities of Alex, Ben and Carl. The original attempt assigned these from others’ opinions without justification.</p>
 <p data-source-node="2.2.2">Here is the original system, retained for diagnosis:</p>
 <p data-source-node="2.2.3">a = 0.2; b = 0.4; c = 0.7.<br/>p = 0.75a + 0.5(1−a).<br/>p = 0.3b + 0.5(1−b).<br/>p = 0.5c + 0.5(1−c).</p>
 <p data-source-node="2.2.4">Because a, b and c are already fixed, no initial guesses or iterative updating are needed. Direct substitution settles whether the equations agree.</p>
-<p data-source-node="2.2.5">First constraint: p = 0.75(0.2) + 0.5(0.8) = 0.15 + 0.40 = 0.55.</p>
-<p data-source-node="2.2.6">Second constraint: p = 0.3(0.4) + 0.5(0.6) = 0.12 + 0.30 = 0.42.</p>
-<p data-source-node="2.2.7">Third constraint: p = 0.5(0.7) + 0.5(0.3) = 0.35 + 0.15 = 0.50.</p>
+<p data-source-node="2.2.5"><strong>First constraint:</strong> p = 0.75(0.2) + 0.5(0.8) = 0.15 + 0.40 = 0.55.</p>
+<p data-source-node="2.2.6"><strong>Second constraint:</strong> p = 0.3(0.4) + 0.5(0.6) = 0.12 + 0.30 = 0.42.</p>
+<p data-source-node="2.2.7"><strong>Third constraint:</strong> p = 0.5(0.7) + 0.5(0.3) = 0.35 + 0.15 = 0.50.</p>
 <p data-source-node="2.2.8">The three required values differ. The original “Iteration 1” used a = b = 0.5 after declaring a = 0.2 and b = 0.4, so it was not evaluating its own stated constraints.</p>
 <p data-source-node="2.2.9">Its later iterations also evaluated 0.3(0.4) + 0.5(0.6) as 0.47. The correct result is 0.42.</p>
 <p data-source-node="2.2.10">Repeating an unchanged expression does not update the evidence or resolve the contradiction. The original 0.47, 0.47 and 0.50 were not within the stated tolerance of 0.01 either: their spread was 0.03.</p>
@@ -211,15 +211,15 @@
 <p data-source-node="3.2.0">This example illustrates two burdens: keeping track of interdependent reports and deciding what the reports justify. The first can often be delegated to arithmetic; the second requires explicit assumptions. Three people do not automatically create a nonlinear or computationally difficult system.</p>
 <p data-source-node="3.2.1">This difficulty stems from several factors:</p>
 <ol>
-<li data-source-node="3.2.2">Cognitive limitations: Our ability to perform intricate probabilistic calculations, especially those involving recursive dependencies, is limited by the constraints of human cognitive architecture and working memory capacity.</li>
+<li data-source-node="3.2.2"><strong>Cognitive limitations:</strong> Our ability to perform intricate probabilistic calculations, especially those involving recursive dependencies, is limited by the constraints of human cognitive architecture and working memory capacity.</li>
 <li data-source-node="3.2.3"><strong>Combinatorial growth:</strong> A general model of many interacting uncertain variables can require a very large number of joint possibilities. Complexity depends on the representation and dependency structure; a simple linear averaging network is much easier than an unrestricted probability model.</li>
-<li data-source-node="3.2.4">Opacity of inductive dependencies: In real-world situations, the inductive dependencies between beliefs and reliabilities are often opaque or implicit, making it challenging to explicitly represent them in a formal probabilistic framework.</li>
+<li data-source-node="3.2.4"><strong>Opacity of inductive dependencies:</strong> In real-world situations, the inductive dependencies between beliefs and reliabilities are often opaque or implicit, making it challenging to explicitly represent them in a formal probabilistic framework.</li>
 <li data-source-node="3.2.5"><strong>Uncertainty and incomplete information:</strong> The diagram gives precise reported beliefs, but not verified reliabilities, the evidence behind the priors, or the extent to which the friends share information.</li>
 </ol>
 <p data-source-node="3.2.6">To overcome these deficiencies and better handle complex inductive dependencies, several heuristics and potential solutions can be employed:</p>
 <ol>
-<li data-source-node="3.2.7">Decomposition and simplification: Break down the problem into more manageable sub-components, make simplifying assumptions, or identify and focus on the most critical dependencies.</li>
-<li data-source-node="3.2.8">Computational aids: Leverage computational tools, simulations, and numerical methods to offload the intricate calculations and explore different scenarios or parameter values.</li>
+<li data-source-node="3.2.7"><strong>Decomposition and simplification:</strong> Break down the problem into more manageable sub-components, make simplifying assumptions, or identify and focus on the most critical dependencies.</li>
+<li data-source-node="3.2.8"><strong>Computational aids:</strong> Leverage computational tools, simulations, and numerical methods to offload the intricate calculations and explore different scenarios or parameter values.</li>
 <li data-source-node="3.2.9"><strong>Graphical representations:</strong> Draw the communication loop first. A standard Bayesian network represents conditional dependencies with a directed graph without directed cycles; a cyclic conversation cannot simply be copied into it. If modeling successive rounds, distinguish each person’s state at each time.</li>
 <li data-source-node="3.2.10"><strong>Bounded rationality:</strong> For a practical decision, compare plausible assumptions and ask whether they change the action. If they do, report that sensitivity. An unsupported precise number is not a useful approximation merely because it is easy to calculate.</li>
 <li data-source-node="3.2.11"><strong>Heuristic reasoning:</strong> Trace claims to their earliest available source, flag shared sources, and separate “three people repeat it” from “three independent observations support it.”</li>
@@ -230,44 +230,44 @@
 </div></section><section class="article-section article-section--prompt" id="prompt-4"><div class="article-section__meta"><span aria-hidden="true" class="prompt-number article-section__number">4</span><span>Original prompt · edited responses</span></div><p class="article-section__prompt"><span>Prompt 4:</span> <span class="original-prompt-text">Provide a list of resources that might assess someone who wishes to explore this quandary further.</span></p><h2>Resources for probability, consensus and judgment</h2><div class="original-response" data-source-column="1"><h3>ChatGPT response · editorial edition</h3>
 <p data-source-node="4.1.0">The original list included loosely identified videos and blogs. These five specific alternatives provide a checkable route through the problem; a programming recursion lesson alone does not justify probabilistic updating.</p>
 <ol>
-<li data-source-node="4.1.1"><a href="https://www.youtube.com/watch?v=j9WZyLZCBzs">MIT: Probability Models and Axioms</a> — a video introduction to specifying a probability model before calculating.</li>
-<li data-source-node="4.1.2"><a href="https://www.ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/876348c652c5353daccc96e1b7d577bb_MIT6_0001F16_Lec6.pdf">MIT: Recursion and Dictionaries</a> — lecture slides on programming recursion, useful background but distinct from probabilistic dependence.</li>
-<li data-source-node="4.1.3"><a href="https://plato.stanford.edu/entries/epistemology-bayesian/">Stanford Encyclopedia of Philosophy: Bayesian Epistemology</a> — conceptual context for credence and updating; replaces the unspecified blog.</li>
-<li data-source-node="4.1.4"><a href="https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_concensus.pdf">Morris H. DeGroot: Reaching a Consensus (1974)</a> — a mathematical opinion-pooling model; replaces the unidentified shortcut video. Read with Berger’s correction listed below.</li>
-<li data-source-node="4.1.5"><a href="https://www.pymc.io/projects/docs/en/stable/learn.html">PyMC: Learn Bayesian Modeling</a> — worked computational material for explicitly specified models; replaces the generic recursion tutorial.</li>
+<li data-source-node="4.1.1"><strong><a href="https://www.youtube.com/watch?v=j9WZyLZCBzs">MIT: Probability Models and Axioms</a></strong> — a video introduction to specifying a probability model before calculating.</li>
+<li data-source-node="4.1.2"><strong><a href="https://www.ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/876348c652c5353daccc96e1b7d577bb_MIT6_0001F16_Lec6.pdf">MIT: Recursion and Dictionaries</a></strong> — lecture slides on programming recursion, useful background but distinct from probabilistic dependence.</li>
+<li data-source-node="4.1.3"><strong><a href="https://plato.stanford.edu/entries/epistemology-bayesian/">Stanford Encyclopedia of Philosophy: Bayesian Epistemology</a></strong> — conceptual context for credence and updating; replaces the unspecified blog.</li>
+<li data-source-node="4.1.4"><strong><a href="https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_concensus.pdf">Morris H. DeGroot: Reaching a Consensus (1974)</a></strong> — a mathematical opinion-pooling model; replaces the unidentified shortcut video. Read with Berger’s correction listed below.</li>
+<li data-source-node="4.1.5"><strong><a href="https://www.pymc.io/projects/docs/en/stable/learn.html">PyMC: Learn Bayesian Modeling</a></strong> — worked computational material for explicitly specified models; replaces the generic recursion tutorial.</li>
 </ol>
 <p data-source-node="4.1.6">Start with probability models, then compare the consensus paper with the philosophical discussion of justification. For practice, reproduce the three-person calculation above and change one assumption at a time. A numerical output should always travel with its assumptions.</p>
 </div><div class="original-response" data-source-column="2"><h3>Gemini response · editorial edition</h3>
 <p data-source-node="4.2.0">The original five resource groups are retained. The three research-paper titles and three online-entry titles previously supplied were not established as reliable citations here; the entries below replace them with identifiable sources. Books and courses are retained with corrected descriptions and links.</p>
-<p data-source-node="4.2.1">Books:</p>
+<p data-source-node="4.2.1"><strong>Books:</strong></p>
 <ol>
-<li data-source-node="4.2.2"><a href="https://www.cambridge.org/core/books/judgment-under-uncertainty/6F9E814794E08EC43D426E480A4B412C">Judgment under Uncertainty: Heuristics and Biases</a> — edited by Daniel Kahneman, Paul Slovic and Amos Tversky; background on intuitive probability judgment.</li>
-<li data-source-node="4.2.3"><a href="https://us2.sagepub.com/en-us/nam/rational-choice-in-an-uncertain-world/book231783">Rational Choice in an Uncertain World</a> — Reid Hastie and Robyn M. Dawes; rational standards and actual decision behavior.</li>
+<li data-source-node="4.2.2"><strong><a href="https://www.cambridge.org/core/books/judgment-under-uncertainty/6F9E814794E08EC43D426E480A4B412C">Judgment under Uncertainty: Heuristics and Biases</a></strong> — edited by Daniel Kahneman, Paul Slovic and Amos Tversky; background on intuitive probability judgment.</li>
+<li data-source-node="4.2.3"><strong><a href="https://us2.sagepub.com/en-us/nam/rational-choice-in-an-uncertain-world/book231783">Rational Choice in an Uncertain World</a></strong> — Reid Hastie and Robyn M. Dawes; rational standards and actual decision behavior.</li>
 <li data-source-node="4.2.4">Judea Pearl, <a href="https://bayes.cs.ucla.edu/csl_papers.html">Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference</a> (1988) — foundations of graphical probabilistic reasoning. This is background for constructing a model, not a solution determined by the three trust reports.</li>
 </ol>
-<p data-source-node="4.2.5">Online Courses:</p>
+<p data-source-node="4.2.5"><strong>Online Courses:</strong></p>
 <ol>
-<li data-source-node="4.2.6"><a href="https://www.coursera.org/specializations/probabilistic-graphical-models">Probabilistic Graphical Models</a> — Daphne Koller’s Stanford specialization on representing and reasoning with probability distributions.</li>
-<li data-source-node="4.2.7"><a href="https://www.coursera.org/learn/bayesian-statistics">Bayesian Statistics: From Concept to Data Analysis</a> — Herbert Lee’s course on Bayesian statistical reasoning.</li>
-<li data-source-node="4.2.8"><a href="https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/">Probabilistic Systems Analysis and Applied Probability</a> — MIT OpenCourseWare, including John Tsitsiklis’s lectures; probability models and inference.</li>
+<li data-source-node="4.2.6"><strong><a href="https://www.coursera.org/specializations/probabilistic-graphical-models">Probabilistic Graphical Models</a></strong> — Daphne Koller’s Stanford specialization on representing and reasoning with probability distributions.</li>
+<li data-source-node="4.2.7"><strong><a href="https://www.coursera.org/learn/bayesian-statistics">Bayesian Statistics: From Concept to Data Analysis</a></strong> — Herbert Lee’s course on Bayesian statistical reasoning.</li>
+<li data-source-node="4.2.8"><strong><a href="https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/">Probabilistic Systems Analysis and Applied Probability</a></strong> — MIT OpenCourseWare, including John Tsitsiklis’s lectures; probability models and inference.</li>
 </ol>
-<p data-source-node="4.2.9">Research Papers:</p>
+<p data-source-node="4.2.9"><strong>Research Papers:</strong></p>
 <ol>
-<li data-source-node="4.2.10"><a href="https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_concensus.pdf">Morris H. DeGroot, Reaching a Consensus (1974)</a> — formalizes repeated opinion pooling; convergence is a property to establish, not assume.</li>
+<li data-source-node="4.2.10"><strong><a href="https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_concensus.pdf">Morris H. DeGroot, Reaching a Consensus (1974)</a></strong> — formalizes repeated opinion pooling; convergence is a property to establish, not assume.</li>
 <li data-source-node="4.2.11"><a href="https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/degroot_method-berger_jasa81.pdf">Roger L. Berger, A Necessary and Sufficient Condition for Reaching a Consensus Using DeGroot’s Method (1981)</a> — corrects a condition in the original consensus analysis.</li>
 <li data-source-node="4.2.12"><a href="https://personal.lse.ac.uk/vayanos/papers/persu_qje03.pdf">Peter M. DeMarzo, Dimitri Vayanos and Jeffrey Zwiebel, Persuasion Bias, Social Influence, and Unidimensional Opinions (2003)</a> — examines social influence when repeated information is not properly discounted.</li>
 </ol>
-<p data-source-node="4.2.13">Software Tools:</p>
+<p data-source-node="4.2.13"><strong>Software Tools:</strong></p>
 <ol>
-<li data-source-node="4.2.14"><a href="https://www.hugin.com/">HUGIN</a> — tools for Bayesian network modeling; requires a specified model.</li>
-<li data-source-node="4.2.15"><a href="https://www.bayesfusion.com/genie/">GeNIe Modeler</a> — graphical model construction and inference.</li>
-<li data-source-node="4.2.16"><a href="https://www.pymc.io/projects/docs/en/stable/learn.html">PyMC</a> — Bayesian modeling tutorials and examples; software cannot supply missing assumptions.</li>
+<li data-source-node="4.2.14"><strong><a href="https://www.hugin.com/">HUGIN</a></strong> — tools for Bayesian network modeling; requires a specified model.</li>
+<li data-source-node="4.2.15"><strong><a href="https://www.bayesfusion.com/genie/">GeNIe Modeler</a></strong> — graphical model construction and inference.</li>
+<li data-source-node="4.2.16"><strong><a href="https://www.pymc.io/projects/docs/en/stable/learn.html">PyMC</a></strong> — Bayesian modeling tutorials and examples; software cannot supply missing assumptions.</li>
 </ol>
-<p data-source-node="4.2.17">Online Resources:</p>
+<p data-source-node="4.2.17"><strong>Online Resources:</strong></p>
 <ol>
-<li data-source-node="4.2.18"><a href="https://plato.stanford.edu/entries/epistemology-bayesian/">Stanford Encyclopedia of Philosophy: Bayesian Epistemology</a> — credence, rational constraints and updating.</li>
-<li data-source-node="4.2.19"><a href="https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/">MIT OpenCourseWare probability materials</a> — lectures and exercises for checking calculations.</li>
-<li data-source-node="4.2.20"><a href="https://www.pymc.io/projects/docs/en/stable/learn.html">PyMC learning documentation</a> — examples for examining models and their predictions.</li>
+<li data-source-node="4.2.18"><strong><a href="https://plato.stanford.edu/entries/epistemology-bayesian/">Stanford Encyclopedia of Philosophy: Bayesian Epistemology</a></strong> — credence, rational constraints and updating.</li>
+<li data-source-node="4.2.19"><strong><a href="https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/">MIT OpenCourseWare probability materials</a></strong> — lectures and exercises for checking calculations.</li>
+<li data-source-node="4.2.20"><strong><a href="https://www.pymc.io/projects/docs/en/stable/learn.html">PyMC learning documentation</a></strong> — examples for examining models and their predictions.</li>
 </ol>
 <p data-source-node="4.2.21">These resources address distinct tasks: calculating within a model, studying how opinions circulate, and assessing whether confidence is justified. No listed resource turns the diagram’s six reported percentages into a uniquely warranted probability without additional assumptions.</p>
 </div></section><section class="article-section" id="future-branches">

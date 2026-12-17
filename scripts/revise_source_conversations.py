@@ -17,7 +17,8 @@ from bs4 import BeautifulSoup, Comment
 
 from prose_punctuation import display_html, display_node, prompt_text, prose
 from quiz_formatting import format_quizzes
-from dialogue_speakers import format_speakers, verify_and_remove_speaker_formatting
+from response_headings import format_block, format_response_headings
+from dialogue_speakers import CASTS, format_speakers, verify_and_remove_speaker_formatting
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'quality/original-source-revisions'
@@ -479,6 +480,9 @@ def edited_column(original, n, c, config):
         col.clear()
         col.append(paragraph)
     format_quizzes(col)
+    turns = config.get('dialogues', {}).get(f'{n}.{c}', {}).get('sourceTurnNodes', [])
+    speakers = CASTS.get(Path(config.get('pageFile', '')).parent.name, {}).get(n)
+    format_response_headings(col, original, TAGS, turns, speakers)
     return col
 
 
@@ -584,6 +588,11 @@ def render(config):
                 preamble.iframe['title'] = 'Video included in the original WordPress post'
                 preamble.iframe['style'] = 'border:0;max-width:100%'
             preamble['data-source-preamble'] = f'{n}.{k}'
+            if preamble.name == 'p' and n not in CASTS.get(Path(config['pageFile']).parent.name, {}):
+                format_block(preamble)
+            if preamble.name in ('ul', 'ol'):
+                for item in preamble.find_all('li'):
+                    format_block(item)
             section.append(preamble)
         for c, col in enumerate(cols, 1):
             edited = edited_column(col, n, c, config)

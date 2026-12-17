@@ -109,7 +109,7 @@
 <p data-source-node="1.1.0">This is a conceptual model, not a validated predictor. Define the target as the prevalence or intensity of one specified disposition in a specified population and time period. A number must not be read as a society’s objective moral worth. The thirteen proposed factors can organize hypotheses before data determine their useful measurements and relationships.</p>
 <h4 data-source-node="1.1.1">Step 1: Define the Components</h4>
 <ul>
-<li data-source-node="1.1.2">Ethical Disposition (ED): initially a toy composite score; later a bounded index for a specified target disposition. Keep a vector of separate attitudes when one scalar would hide opposing commitments. Neither survival-focused nor idealistic is automatically a higher moral rank.</li>
+<li data-source-node="1.1.2"><strong>Ethical Disposition (ED):</strong> initially a toy composite score; later a bounded index for a specified target disposition. Keep a vector of separate attitudes when one scalar would hide opposing commitments. Neither survival-focused nor idealistic is automatically a higher moral rank.</li>
 <li data-source-node="1.1.3"><strong>Factors</strong>: We’ll assign each of the 13 factors a variable and a normalized range (0 to 1) to quantify their influence.</li>
 </ul>
 <h5 data-source-node="1.1.4">Emotional factors (held fixed only within the first illustration)</h5>
@@ -150,20 +150,20 @@
 <p data-source-node="1.1.31"><span>E = \alpha_C × C + \alpha_{RI} × RI + \alpha_F × F + \alpha_B × B</span></p>
 <ul>
 <li data-source-node="1.1.32"><span>\alpha</span> coefficients (e.g., 0.3, 0.3, 0.2, 0.2) reflect relative influence of each emotion, summing to 1.</li>
-<li data-source-node="1.1.33">Example: High C pushes ED toward care-based ethics; high RI toward justice-based ethics.</li>
+<li data-source-node="1.1.33"><strong>Example:</strong> High C pushes ED toward care-based ethics; high RI toward justice-based ethics.</li>
 </ul>
 <h5 data-source-node="1.1.34">Variable Contribution (V)</h5>
 <p data-source-node="1.1.35"><span>V = \beta_{FT} × FT + \beta_R × R + \beta_{CC} × CC + \beta_{ES} × ES + \beta_{IF} × IF + \beta_{PS} × PS + \beta_{EP} × EP + \beta_{TC} × TC + \beta_{NF} × NF</span></p>
 <ul>
 <li data-source-node="1.1.36">The example beta coefficients total 1.10, not 1. Treat V here as an unnormalized weighted sum. A normalized version would divide both V and its example value by 1.10 and yield a different score.</li>
-<li data-source-node="1.1.37">Example: High R and TC enable “luxury” ethics; high EP constrains them.</li>
+<li data-source-node="1.1.37"><strong>Example:</strong> High R and TC enable “luxury” ethics; high EP constrains them.</li>
 </ul>
 <h5 data-source-node="1.1.38">Interaction Effects (I)</h5>
 <p data-source-node="1.1.39">The interaction is I = 0.3 RI×ES + 0.3 C×NF + 0.2 FT×IF − 0.2 PS×CC. With inputs in [0,1], it ranges from −0.2 to 0.8, not 0 to 1.</p>
 <span>I = \gamma_1 × (RI × ES) + \gamma_2 × (C × NF) + \gamma_3 × (FT × IF) - \gamma_4 × (PS × CC)</span>
 <ul>
 <li data-source-node="1.1.40"><span>\gamma</span> coefficients (e.g., 0.3, 0.3, 0.2, 0.2) sum to 1.</li>
-<li data-source-node="1.1.41">Examples:<br/>
+<li data-source-node="1.1.41"><strong>Examples:</strong><br/>
 <ul>
 <li data-source-node="1.1.42"><span>RI × ES</span>: Indignation amplifies with exposure to injustice.</li>
 <li data-source-node="1.1.43"><span>C × NF</span>: Compassion grows when narratives highlight suffering.</li>
@@ -183,12 +183,12 @@
 <li data-source-node="1.1.51"><strong>E</strong> = <span>(0.3 × 0.7) + (0.3 × 0.6) + (0.2 × 0.4) + (0.2 × 0.5) = 0.21 + 0.18 + 0.08 + 0.1 = 0.57</span></li>
 <li data-source-node="1.1.52">V = 0.12 + 0.09 + 0.03 + 0.105 + 0.09 + 0.02 + 0.04 + 0.07 + 0.12 = 0.685.</li>
 <li data-source-node="1.1.53"><strong>I</strong> = <span>(0.3 × 0.6 × 0.7) + (0.3 × 0.7 × 0.8) + (0.2 × 0.8 × 0.9) - (0.2 × 0.2 × 0.3) = 0.126 + 0.168 + 0.144 - 0.012 = 0.426</span></li>
-<li data-source-node="1.1.54">ED = 0.4×0.57 + 0.4×0.685 + 0.2×0.426 = 0.228 + 0.274 + 0.0852 = 0.5872. This corrects the original arithmetic and is an index value, not a measured population percentage.</li>
+<li data-source-node="1.1.54"><strong>ED</strong> = 0.4×0.57 + 0.4×0.685 + 0.2×0.426 = 0.228 + 0.274 + 0.0852 = 0.5872. This corrects the original arithmetic and is an index value, not a measured population percentage.</li>
 </ol>
 <p data-source-node="1.1.55">The stipulated values produce 0.5872 in this formula. No observed threshold has been supplied that would make that value “moderately idealistic.” Interpretation requires an independently defined outcome and calibration.</p>
 <h4 data-source-node="1.1.56">Step 4: Interpretation and Refinement</h4>
 <ul>
-<li data-source-node="1.1.57">Range: because the initial interaction can be negative and V is unnormalized, the claimed [0,1] range is not guaranteed. A conservative bound for this weighted construction is [−0.04,1]. The later affordability specification supplies explicit clipping.</li>
+<li data-source-node="1.1.57"><strong>Range:</strong> because the initial interaction can be negative and V is unnormalized, the claimed [0,1] range is not guaranteed. A conservative bound for this weighted construction is [−0.04,1]. The later affordability specification supplies explicit clipping.</li>
 <li data-source-node="1.1.58"><strong>Limits</strong>: This is linear and assumes equal scaling—real dynamics might need exponential terms or thresholds (e.g., RI only kicks in above 0.5 ES).</li>
 <li data-source-node="1.1.59"><strong>Tuning</strong>: Weights (<span>w</span>, <span>\alpha</span>, <span>\beta</span>, <span>\gamma</span>) need historical data or expert input to reflect reality.</li>
 </ul>
@@ -227,7 +227,7 @@
 <h5 data-source-node="3.1.2">1. Definitions and Variables</h5>
 <p data-source-node="3.1.3">We’ll use the following variables, normalized to a range of [0, 1] for consistency:</p>
 <ul>
-<li data-source-node="3.1.4">ED: a bounded, uncalibrated index for a specified target disposition or behavior. Its definition must remain constant across observations. Zero and one do not rank survival against idealism or measure objective morality.</li>
+<li data-source-node="3.1.4"><strong>ED:</strong> a bounded, uncalibrated index for a specified target disposition or behavior. Its definition must remain constant across observations. Zero and one do not rank survival against idealism or measure objective morality.</li>
 <li data-source-node="3.1.5"><strong>Total Ethical Cost (TEC)</strong>: The cumulative cost of sustaining an <strong>ethical disposition</strong>, broken into <strong>psychological expenses (PE)</strong>, <strong>social expenses (SE)</strong>, and <strong>lifestyle expenses (LE)</strong>.</li>
 <li data-source-node="3.1.6"><strong>Affordability Threshold (AT)</strong>: The maximum capacity of a society to “pay” for <strong>ethics</strong>, determined by enabling and constraining factors.</li>
 </ul>
@@ -348,7 +348,7 @@
 <ul>
 <li data-source-node="4.1.14"><strong>Suppression Under Survival Pressure</strong>: When <strong>resources (R)</strong>, <strong>free time (FT)</strong>, and <strong>technological capacity (TC)</strong> are extremely low, and <strong>environmental pressures (EP)</strong> are high, survival becomes the immediate priority. In such contexts, <strong>compassion</strong> and <strong>empathy</strong>—while potentially present—may be suppressed or redirected. For example, a famine-stricken community might focus on securing food for immediate family members, sidelining broader altruistic impulses. This reflects a shift in <strong>lifestyle expenses (LE)</strong>, where the cost of acting compassionately (e.g., sharing scarce food) outweighs the psychological or social benefits, pushing <strong>ethical dispositions</strong> toward pragmatism or even self-preservation over care. The <strong>affordability threshold (AT)</strong> shrinks, making idealistic ethics unaffordable, and <strong>ED</strong> drops as <strong>TEC</strong> rises.</li>
 <li data-source-node="4.1.15"><strong>Adaptation and Hardening</strong>: Over time, prolonged scarcity can harden <strong>compassion</strong> or <strong>empathy</strong>, not because they disappear, but because they adapt to the context. People might develop a form of “selective empathy,” prioritizing those closest to them (e.g., kin or in-group members) over outsiders, as a survival strategy. This aligns with <strong>cultural conditioning (CC)</strong> and <strong>desire for belonging (B)</strong>, where norms evolve to favor in-group loyalty, reducing the psychological cost (<strong>PE</strong>) of excluding others. For instance, historical accounts of siege or drought often show communities becoming more insular, with <strong>compassion</strong> reserved for the “deserving” few, reflecting a malleable ethical stance shaped by <strong>resource scarcity</strong>.</li>
-<li data-source-node="4.1.16">Resilience: scarcity can coexist with solidarity and mutual aid. Its effects are not uniformly suppressive, and the model supplies no evidence that such responses are rare. Institutions, trust and perceived common fate may change the direction of effects.</li>
+<li data-source-node="4.1.16"><strong>Resilience:</strong> scarcity can coexist with solidarity and mutual aid. Its effects are not uniformly suppressive, and the model supplies no evidence that such responses are rare. Institutions, trust and perceived common fate may change the direction of effects.</li>
 <li data-source-node="4.1.17"><strong>Long-Term Malleability</strong>: Over generations, extremely low <strong>resources</strong> can reshape <strong>cultural conditioning (CC)</strong>, embedding pragmatic or survivalist ethics into societal norms, potentially diminishing baseline <strong>compassion</strong>. But exposure to external aid, technological breakthroughs, or shifts in <strong>information flow (IF)</strong> could rekindle <strong>empathy</strong>, as people reconnect with broader human concerns. This suggests <strong>C</strong> isn’t fixed—it’s highly flexible, shaped by both immediate pressures and long-term societal adaptations.</li>
 </ul>
 <p data-source-node="4.1.18">In our model, the malleability of <strong>compassion/empathy</strong> under low <strong>resources</strong> has significant implications:</p>
@@ -462,7 +462,7 @@
 <li data-source-node="6.1.19">Weights <span>w_{FT}, w_R, w_{EP}, w_{TC}, w_{IF}, w_{ARP}</span> (e.g., 0.15, 0.15, 0.15, 0.15, 0.15, 0.25) sum to 1.</li>
 </ul>
 </li>
-<li data-source-node="6.1.20">Use the same corrected capacity and target rules: AT = clip(0.25(R+FT+TC+IF−EP),0,1); ED* = clip(AT E_base/TEC,0,1) when TEC&gt;0 and ED*=E_base otherwise. The original separate PE/SE/LE weights remain as illustrative assumptions.</li>
+<li data-source-node="6.1.20"><strong>Use the same corrected capacity and target rules:</strong> AT = clip(0.25(R+FT+TC+IF−EP),0,1); ED* = clip(AT E_base/TEC,0,1) when TEC&gt;0 and ED*=E_base otherwise. The original separate PE/SE/LE weights remain as illustrative assumptions.</li>
 <li data-source-node="6.1.21"><strong>Dynamic Interactions</strong>: <strong>ARP</strong> can create new feedback loops, such as:<br/>
 <ul>
 <li data-source-node="6.1.22">A possible bounded update is ARP(t+1)=clip((1−delta_A)ARP(t)+beta(CC(t)+PS(t))/2,0,1). This is one specified feedback hypothesis; its coefficients and direction need independent evidence.</li>
@@ -542,17 +542,17 @@
 <li data-source-node="7.1.7"><strong>Total Ethical Cost (TEC)</strong>: <span>TEC = PE + SE + LE</span></li>
 <li data-source-node="7.1.8"><strong>Psychological Expenses (PE)</strong>: <span>PE = w_C × C^2 + w_{RI} × RI^2 + w_F × F + w_B × B + w_{ARP} × ARP^2</span><br/>
 <ul>
-<li data-source-node="7.1.9">Weights: <span>w_C = 0.3</span>, <span>w_{RI} = 0.25</span>, <span>w_F = 0.15</span>, <span>w_B = 0.1</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
+<li data-source-node="7.1.9"><strong>Weights:</strong> <span>w_C = 0.3</span>, <span>w_{RI} = 0.25</span>, <span>w_F = 0.15</span>, <span>w_B = 0.1</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
 </ul>
 </li>
 <li data-source-node="7.1.10"><strong>Social Expenses (SE)</strong>: <span>SE = w_{CC} × CC + w_{PS} × PS + w_{ES} × ES^2 + w_{NF} × NF^2 + w_{ARP} × ARP</span><br/>
 <ul>
-<li data-source-node="7.1.11">Weights: <span>w_{CC} = 0.15</span>, <span>w_{PS} = 0.15</span>, <span>w_{ES} = 0.25</span>, <span>w_{NF} = 0.25</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
+<li data-source-node="7.1.11"><strong>Weights:</strong> <span>w_{CC} = 0.15</span>, <span>w_{PS} = 0.15</span>, <span>w_{ES} = 0.25</span>, <span>w_{NF} = 0.25</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
 </ul>
 </li>
 <li data-source-node="7.1.12"><strong>Lifestyle Expenses (LE)</strong>: <span>LE = w_{FT} × (1 - FT) + w_R × (1 - R) + w_{EP} × EP + w_{TC} × (1 - TC) + w_{IF} × IF + w_{ARP} × ARP</span><br/>
 <ul>
-<li data-source-node="7.1.13">Weights: <span>w_{FT} = 0.15</span>, <span>w_R = 0.15</span>, <span>w_{EP} = 0.15</span>, <span>w_{TC} = 0.15</span>, <span>w_{IF} = 0.15</span>, <span>w_{ARP} = 0.25</span> (summing to 1).</li>
+<li data-source-node="7.1.13"><strong>Weights:</strong> <span>w_{FT} = 0.15</span>, <span>w_R = 0.15</span>, <span>w_{EP} = 0.15</span>, <span>w_{TC} = 0.15</span>, <span>w_{IF} = 0.15</span>, <span>w_{ARP} = 0.25</span> (summing to 1).</li>
 </ul>
 </li>
 <li data-source-node="7.1.14"><strong>Affordability Threshold (AT)</strong>: <span>AT = clip(k × (R + FT + TC + IF − EP), 0, 1)</span><br/>
@@ -598,9 +598,9 @@
 <hr/>
 <h4 data-source-node="7.1.43">2. Prose Explanation</h4>
 <p data-source-node="7.1.44">In this hypothetical application, resource constraints and hostile norms make the selected alternative costly within the equation. Establishing why historical practices occurred would require independent evidence about places, periods, households, institutions and dissent.</p>
-<p data-source-node="7.1.45">Psychological interpretation: the low C and RI and higher F and B are assumptions that produce the result, not discoveries made by the model. The ARP term assumes a conflict with prevailing religiously aligned norms; attributing a specific demand to Zeus or Apollo was unsupported.</p>
-<p data-source-node="7.1.46">Social interpretation: the chosen high CC and PS raise SE by construction. Historical evidence would have to establish the relevant pressures and who faced them. An aggregate value cannot show that every family accepted the practice.</p>
-<p data-source-node="7.1.47">Lifestyle interpretation: the stipulated R, FT, EP and TC imply constrained capacity. They do not establish that raising a daughter was impossible or that economic pressure determined individual behavior. Such conclusions would confuse a chosen input with evidence.</p>
+<p data-source-node="7.1.45"><strong>Psychological interpretation:</strong> the low C and RI and higher F and B are assumptions that produce the result, not discoveries made by the model. The ARP term assumes a conflict with prevailing religiously aligned norms; attributing a specific demand to Zeus or Apollo was unsupported.</p>
+<p data-source-node="7.1.46"><strong>Social interpretation:</strong> the chosen high CC and PS raise SE by construction. Historical evidence would have to establish the relevant pressures and who faced them. An aggregate value cannot show that every family accepted the practice.</p>
+<p data-source-node="7.1.47"><strong>Lifestyle interpretation:</strong> the stipulated R, FT, EP and TC imply constrained capacity. They do not establish that raising a daughter was impossible or that economic pressure determined individual behavior. Such conclusions would confuse a chosen input with evidence.</p>
 <p data-source-node="7.1.48">The calculation has AT=0.075 and TEC=1.5025. Their ratio, multiplied by E_base=0.25, yields the low target index. This explains the arithmetic only; it does not explain or justify the historical practice.</p>
 <ul>
 <li data-source-node="7.1.49">The redrawn chart displays the stipulated values with the corrected interpretation; they are illustrative rather than historical estimates. The original diagram remains linked for comparison.</li>
@@ -672,17 +672,17 @@
 <li data-source-node="8.1.7"><strong>Total Ethical Cost (TEC)</strong>: <span>TEC = PE + SE + LE</span></li>
 <li data-source-node="8.1.8"><strong>Psychological Expenses (PE)</strong>: <span>PE = w_C × C^2 + w_{RI} × RI^2 + w_F × F + w_B × B + w_{ARP} × ARP^2</span><br/>
 <ul>
-<li data-source-node="8.1.9">Weights: <span>w_C = 0.3</span>, <span>w_{RI} = 0.25</span>, <span>w_F = 0.15</span>, <span>w_B = 0.1</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
+<li data-source-node="8.1.9"><strong>Weights:</strong> <span>w_C = 0.3</span>, <span>w_{RI} = 0.25</span>, <span>w_F = 0.15</span>, <span>w_B = 0.1</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
 </ul>
 </li>
 <li data-source-node="8.1.10"><strong>Social Expenses (SE)</strong>: <span>SE = w_{CC} × CC + w_{PS} × PS + w_{ES} × ES^2 + w_{NF} × NF^2 + w_{ARP} × ARP</span><br/>
 <ul>
-<li data-source-node="8.1.11">Weights: <span>w_{CC} = 0.15</span>, <span>w_{PS} = 0.15</span>, <span>w_{ES} = 0.25</span>, <span>w_{NF} = 0.25</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
+<li data-source-node="8.1.11"><strong>Weights:</strong> <span>w_{CC} = 0.15</span>, <span>w_{PS} = 0.15</span>, <span>w_{ES} = 0.25</span>, <span>w_{NF} = 0.25</span>, <span>w_{ARP} = 0.2</span> (summing to 1).</li>
 </ul>
 </li>
 <li data-source-node="8.1.12"><strong>Lifestyle Expenses (LE)</strong>: <span>LE = w_{FT} × (1 - FT) + w_R × (1 - R) + w_{EP} × EP + w_{TC} × (1 - TC) + w_{IF} × IF + w_{ARP} × ARP</span><br/>
 <ul>
-<li data-source-node="8.1.13">Weights: <span>w_{FT} = 0.15</span>, <span>w_R = 0.15</span>, <span>w_{EP} = 0.15</span>, <span>w_{TC} = 0.15</span>, <span>w_{IF} = 0.15</span>, <span>w_{ARP} = 0.25</span> (summing to 1).</li>
+<li data-source-node="8.1.13"><strong>Weights:</strong> <span>w_{FT} = 0.15</span>, <span>w_R = 0.15</span>, <span>w_{EP} = 0.15</span>, <span>w_{TC} = 0.15</span>, <span>w_{IF} = 0.15</span>, <span>w_{ARP} = 0.25</span> (summing to 1).</li>
 </ul>
 </li>
 <li data-source-node="8.1.14"><strong>Affordability Threshold (AT)</strong>: <span>AT = clip(k × (R + FT + TC + IF − EP), 0, 1)</span><br/>

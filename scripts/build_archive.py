@@ -16752,8 +16752,20 @@ def prompt_pack(page: dict, section_meta: dict) -> list[tuple[str, str]]:
     return list(zip(anchors, chosen))
 
 
-def render_paragraphs(parts: Iterable[str]) -> str:
-    return "\n".join(f"              <p>{render_inline_text(part)}</p>" for part in parts if part)
+def render_paragraphs(parts: Iterable[str], labels: dict[str, str] | None = None) -> str:
+    # Apply emphasis at render time, keeping plain titles in search and quiz data.
+    rendered = []
+    for part in parts:
+        if not part:
+            continue
+        label = (labels or {}).get(part)
+        if label:
+            body = part.removeprefix(f"{label}: ")
+            content = f"<strong>{render_inline_text(label)}:</strong> {render_inline_text(body)}"
+        else:
+            content = render_inline_text(part)
+        rendered.append(f"              <p>{content}</p>")
+    return "\n".join(rendered)
 
 
 def emphasize_escaped_phrase(rendered: str, phrase: str, tag: str) -> str:
@@ -20458,12 +20470,15 @@ def source_prompt_sections(page: dict, prompts: list[str]) -> list[dict]:
         if bespoke_marker_page and detail:
             paragraphs = [clean_text(part) for part in detail.get("paragraphs", []) if clean_text(part)]
             list_items = [clean_text(item) for item in detail.get("items", []) if clean_text(item)]
+            paragraph_labels = {}
             for child in detail.get("children", []):
                 child_title = clean_text(child.get("title", "")).strip(" .:")
                 child_paragraphs = [clean_text(part) for part in child.get("paragraphs", []) if clean_text(part)]
                 if child_paragraphs:
                     if child_title:
-                        paragraphs.append(f"{child_title}: {child_paragraphs[0]}")
+                        lead = f"{child_title}: {child_paragraphs[0]}"
+                        paragraph_labels[lead] = child_title
+                        paragraphs.append(lead)
                         paragraphs.extend(child_paragraphs[1:])
                     else:
                         paragraphs.extend(child_paragraphs)
@@ -20495,6 +20510,7 @@ def source_prompt_sections(page: dict, prompts: list[str]) -> list[dict]:
                     "eyebrow": "Composite Response",
                     "heading": clean_text(section_override.get("heading") or detail.get("heading", "")) or clean_text(prompt),
                     "paragraphs": paragraphs,
+                    "paragraph_labels": paragraph_labels,
                     "list_items": list_items,
                     "comparison_tables": detail_for_section.get("tables", []),
                     "dialogue_turns": dialogue_turns,
@@ -22786,7 +22802,7 @@ def render_article_page(page: dict) -> str:
             f'              <div class="article-section__meta">\n{prompt_marker}                <p class="eyebrow">{html.escape(section["eyebrow"])}</p>\n              </div>',
             prompt_note,
             f'              <h2>{render_inline_text(section_heading)}</h2>',
-            render_paragraphs(paragraphs),
+            render_paragraphs(paragraphs, section.get("paragraph_labels")),
         ]
         if section.get("dialogue_turns"):
             speaker_reference = topic_label(page["title"]) if philosopher_profile_for_title(page["title"]) else ""

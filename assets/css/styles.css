@@ -2660,7 +2660,8 @@ body.site-search-open {
   line-height: 1.82;
 }
 
-.article-section strong {
+.article-section strong,
+.article-section .original-response summary {
   color: var(--ink-strong);
   font-weight: 800;
 }

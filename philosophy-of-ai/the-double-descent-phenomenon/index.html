@@ -128,7 +128,7 @@
 </article>
 </section><section class="article-section article-section--prompt" id="prompt-1"><div class="article-section__meta"><span aria-hidden="true" class="prompt-number article-section__number">1</span><span>Original prompt · edited responses</span></div><p class="article-section__prompt"><span>Prompt 1:</span> <span class="original-prompt-text">Describe the “double descent” phenomenon as it pertains to overfitting in AI models.</span></p><h2>Describe the “double descent” phenomenon as it pertains to overfitting in AI models.</h2><div class="original-response" data-source-column="1"><h3>ChatGPT response · editorial edition</h3>
 <h5 data-source-node="1.1.0">Double Descent Phenomenon in AI Models</h5>
-<p data-source-node="1.1.1">Double descent concerns measured prediction error, not an assurance that bigger models are better. <a href="https://arxiv.org/abs/1812.11118">Belkin and colleagues</a> describe a curve extending the familiar U-shaped picture into the regime where a model can fit its training data exactly.</p>
+<p data-source-node="1.1.1"><strong>Double descent</strong> concerns measured prediction error, not an assurance that bigger models are better. <a href="https://arxiv.org/abs/1812.11118">Belkin and colleagues</a> describe a curve extending the familiar U-shaped picture into the regime where a model can fit its training data exactly.</p>
 <h5>Traditional Understanding of Overfitting</h5>
 <p data-source-node="1.1.2">Traditionally, the relationship between model complexity and prediction error is depicted by the <strong>U-shaped curve</strong>. Here’s a brief summary of this understanding:</p>
 <ol>
@@ -189,7 +189,7 @@
 <h5 data-source-node="2.1.0">Relationship Between Overparameterization and the Double Descent Phenomenon</h5>
 <p data-source-node="2.1.1"><strong>Overparameterization</strong> plays a crucial role in the <strong>double descent</strong> phenomenon, fundamentally altering how we understand model complexity and its impact on generalization.</p>
 <h5>Overparameterization in AI Models</h5>
-<p data-source-node="2.1.2">Overparameterization means that the model has more adjustable capacity than is needed to interpolate the specified training set. More parameters than examples is a useful marker in some linear models, not a universal threshold for every architecture or task.</p>
+<p data-source-node="2.1.2"><strong>Overparameterization</strong> means that the model has more adjustable capacity than is needed to interpolate the specified training set. More parameters than examples is a useful marker in some linear models, not a universal threshold for every architecture or task.</p>
 <h5>Double Descent Explained</h5>
 <p data-source-node="2.1.3">For model-wise double descent, compare separately trained models of different sizes on the same task. Do not confuse these comparisons with successive moments in one model’s training:</p>
 <ol>
@@ -256,7 +256,7 @@
 <li data-source-node="2.2.4"><strong>Limited Parameters:</strong> If you have a simple model with just a few parameters, it’s like having a screwdriver as your only tool. You can adjust some basic things, but it’s difficult to capture intricate details. This can lead to underfitting, where the model fails to learn the underlying patterns in the data.</li>
 <li data-source-node="2.2.5"><strong>Overparameterization:</strong> A larger toolbox offers more possible constructions. It does not ensure that the chosen construction fits arbitrary data, nor that fitting the examples predicts new cases well.</li>
 </ul>
-<p data-source-node="2.2.6">Double Descent: Beyond the U-Shaped Curve</p>
+<p data-source-node="2.2.6"><strong>Double Descent:</strong> Beyond the U-Shaped Curve</p>
 <p data-source-node="2.2.7">The double descent phenomenon reveals a surprising consequence of overparameterization. Here’s how it plays out:</p>
 <ol>
 <li data-source-node="2.2.8"><strong>Low Model Complexity, High Error:</strong> Initially, as you start with a simple model (low parameter count), its performance suffers due to underfitting. The model just can’t grasp the complexities of the data, leading to high error on both the training and test data.</li>
@@ -286,7 +286,7 @@
 <p data-source-node="2.2.25">By understanding the connection between overparameterization and double descent, we gain a deeper appreciation for the complexities of training AI models. It emphasizes the importance of data, careful model design, and ongoing research to navigate the fascinating world of machine learning.</p>
 </div><div class="original-response" data-source-column="3"><h3>Copilot response · editorial edition</h3>
 <p data-source-node="2.3.0">Sure, I’d be happy to explain the relationship between overparameterization and the double descent phenomenon in machine learning.</p>
-<p data-source-node="2.3.1">Overparameterization can create multiple ways to fit the training set. The relevant question is then which solution the learning procedure selects and how it behaves away from those examples.</p>
+<p data-source-node="2.3.1"><strong>Overparameterization</strong> can create multiple ways to fit the training set. The relevant question is then which solution the learning procedure selects and how it behaves away from those examples.</p>
 <p data-source-node="2.3.2">However, the <strong>double descent phenomenon</strong> shows a different behavior. As we increase the number of parameters in a model (i.e., overparameterize it), the test error initially decreases, increases, and then, surprisingly, decreases again. This is contrary to the traditional U-shaped bias-variance tradeoff curve.</p>
 <p data-source-node="2.3.3">Here’s how they relate:</p>
 <ol>
@@ -303,7 +303,7 @@
 <h5>The Basics of Overfitting</h5>
 <p data-source-node="3.1.3">Overfitting is like learning accidental features of a practice sheet that do not help on a fresh sheet. A perfect practice score alone is not enough to diagnose it: someone may also understand the material and do well on the fresh test.</p>
 <h5>What is Overparameterization?</h5>
-<p data-source-node="3.1.4">Overparameterization means extra adjustable settings beyond what is needed to fit those training dots. That is different from extra practice time.</p>
+<p data-source-node="3.1.4"><strong>Overparameterization</strong> means extra adjustable settings beyond what is needed to fit those training dots. That is different from extra practice time.</p>
 <h5>Introducing Double Descent</h5>
 <p data-source-node="3.1.5">Now, let’s bring in the concept of <strong>double descent</strong>. Double descent is like having two chances to get better at drawing circles:</p>
 <ol>
@@ -406,7 +406,7 @@
 <li data-source-node="4.1.13">The brain doesn’t just store information but learns patterns and adapts to new experiences. Just like advanced AI models, the brain undergoes a process of training through experiences, gradually refining its neural connections to become more efficient at recognizing patterns, making decisions, and solving problems.</li>
 </ul>
 </li>
-<li data-source-node="4.1.14">Possible Biological Constraints on Learning:
+<li data-source-node="4.1.14"><strong>Possible Biological Constraints on Learning:</strong>
 <ul>
 <li data-source-node="4.1.15">Plasticity and selective strengthening or weakening of connections may constrain learning. Calling them implicit regularization is a modeling proposal, not proof that they implement the same mathematics or prevent overfitting.</li>
 </ul>
@@ -576,7 +576,7 @@
 <summary>Answer:</summary>
 <p data-source-node="5.2.15">Fine-tuning is additional training of an existing model, often for a task. It is not necessary for double descent.</p>
 </details>
-<p data-source-node="5.2.16">9: Explain the toolbox analogy and one limit of it.</p>
+<p data-source-node="5.2.16"><strong>9:</strong> Explain the toolbox analogy and one limit of it.</p>
 <details>
 <summary>Answer:</summary>
 <p data-source-node="5.2.17">Extra tools represent additional fitting choices. They do not ensure that the chosen fit predicts unseen examples well, and one large model is not automatically many independent smaller ones.</p>
@@ -636,7 +636,7 @@
 <h5 data-source-node="6.2.0">Discussion Questions on Double Descent and AI Complexity</h5>
 <ol>
 <li data-source-node="6.2.1"><strong>Beyond memorization:</strong> How can we ensure that AI models with high parameter counts are truly learning generalizable patterns and not just memorizing specifics?</li>
-<li data-source-node="6.2.2">The data dilemma: How do sample size, noise, and regularization affect model choice when data are scarce?</li>
+<li data-source-node="6.2.2"><strong>The data dilemma:</strong> How do sample size, noise, and regularization affect model choice when data are scarce?</li>
 <li data-source-node="6.2.3"><strong>Beyond the U-shaped curve:</strong> Are there other, more complex relationships between model complexity and performance waiting to be discovered?</li>
 <li data-source-node="6.2.4"><strong>Interpretability vs. Power:</strong> As models become more complex, they often become less interpretable. How can we balance the need for powerful models with the need to understand their decision-making process?</li>
 <li data-source-node="6.2.5"><strong>The human advantage:</strong> How do the biological limitations and learning processes of the human brain compare to the double descent phenomenon observed in AI models?</li>
