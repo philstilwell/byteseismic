@@ -310,7 +310,10 @@ def edited_column(original, n, c, config):
                        for child in children[:boundary])
             for child in children[:boundary]:
                 child.extract()
-            node.insert(0, config['leadingTextReplacements'][key] + '\n')
+            # Like whole-block edits, a reviewed lead can contain inline markup.
+            lead = BeautifulSoup(config['leadingTextReplacements'][key] + '\n', 'html.parser')
+            for index, child in enumerate(list(lead.contents)):
+                node.insert(index, child)
         if key in config.get('trailingTextReplacements', {}):
             # Some source examples place their explanation after a nested
             # dialogue list. Revise that explanation without losing the turns.
@@ -388,7 +391,11 @@ def edited_column(original, n, c, config):
             addition['data-source-addition'] = key
             addition.append(nested.extract())
             node.insert_after(addition)
-    for value in config.get('responseAppendices', {}).get(f'{n}.{c}', []):
+    appendices = config.get('responseAppendices', {}).get(f'{n}.{c}', [])
+    # A single HTML fragment must be parsed whole, never character by character.
+    if isinstance(appendices, str):
+        appendices = [appendices]
+    for value in appendices:
         for child in list(BeautifulSoup(value, 'html.parser').contents):
             col.append(child)
     if config.get('disclosureParagraphsAsDiv'):
@@ -496,6 +503,10 @@ def render(config):
     body = soup.select_one('.article-body')
     # Navigation is site chrome, never a source for responses.
     route = body.select_one('#reader-route').extract()
+    # Older shell revisions predate the current reading-path heading.
+    old_heading = route.find('h2', string='If the page clicked, continue here')
+    if old_heading:
+        old_heading.string = 'If the page resonated, continue here'
     future = body.select_one('#future-branches').extract()
     body.clear()
     intro = tag(soup, 'section', **{'class': 'article-section', 'id': 'source-texture'})
