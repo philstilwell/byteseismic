@@ -2563,6 +2563,11 @@ body.site-search-open {
   gap: 24px;
 }
 
+/* Native ordered lists supply the quiz number instead of a text label. */
+.original-response ol.source-quiz-questions > li::marker {
+  font-weight: 700;
+}
+
 /* Keep preserved source tables scrollable without widening the article. */
 .article-stack:has(.original-response table),
 .article-body:has(.original-response table),

@@ -8,6 +8,7 @@ import argparse
 import copy
 import hashlib
 import json
+import re
 import subprocess
 from collections import Counter
 from pathlib import Path
@@ -15,6 +16,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment
 
 from prose_punctuation import display_html, display_node, prompt_text, prose
+from quiz_formatting import format_quizzes
 from dialogue_speakers import format_speakers, verify_and_remove_speaker_formatting
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,7 +33,8 @@ def own_text(node):
     clone = copy.deepcopy(node)
     for child in clone.find_all(TAGS):
         child.decompose()
-    return text(clone)
+    # BeautifulSoup inserts a separator before a colon after </strong>.
+    return re.sub(r'^((?:Question|Answer) \d+) :', r'\1:', text(clone))
 
 
 def sections(source, config=None):
@@ -475,6 +478,7 @@ def edited_column(original, n, c, config):
         assert not col.get_text(strip=True), 'Compaction would discard untracked source text'
         col.clear()
         col.append(paragraph)
+    format_quizzes(col)
     return col
 
 
