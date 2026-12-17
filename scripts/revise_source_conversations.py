@@ -14,6 +14,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup, Comment
 
+from prose_punctuation import display_html, display_node, prompt_text, prose
 from dialogue_speakers import format_speakers, verify_and_remove_speaker_formatting
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -156,13 +157,13 @@ def original_prompt(heading, config, n):
     if str(n) in config.get('promptContinuationPreambleIndexes', {}):
         continuation = preamble_nodes(heading, config, n)[config['promptContinuationPreambleIndexes'][str(n)]]
         assert continuation.name == 'p'
-        return heading.get_text() + '\n' + continuation.get_text()
+        return prompt_text(heading) + '\n' + prompt_text(continuation)
     if str(n) in config.get('promptPreambleIndexes', {}):
         p = preamble_nodes(heading, config, n)[config['promptPreambleIndexes'][str(n)]]
-        value = p.get_text()
+        value = prompt_text(p)
         assert value.startswith('Prompt: ')
         return value[len('Prompt: '):]
-    return heading.get_text()
+    return prompt_text(heading)
 
 
 def labels_for(config, n):
@@ -546,7 +547,11 @@ def render(config):
         p.append(' ')
         p.append(tag(soup, 'span', prompt, **{'class': 'original-prompt-text'}))
         section.append(p)
-        section.append(tag(soup, 'h2', config['headings'][n-1]))
+        title = config['headings'][n-1]
+        # A copied source heading should retain the same boundaries as the prompt.
+        if title == heading.get_text():
+            title = prompt_text(heading)
+        section.append(tag(soup, 'h2', title))
         for k, original_preamble in enumerate(preamble_nodes(heading, config, n)):
             if k == config.get('promptContinuationPreambleIndexes', {}).get(str(n)):
                 continue
@@ -682,7 +687,7 @@ def render(config):
             data.update(dateModified=config['date'], description=description)
             node.string = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
     format_speakers(soup, Path(config['pageFile']).parent.name)
-    return '\n'.join(line.rstrip() for line in str(soup).splitlines()) + '\n'
+    return display_html('\n'.join(line.rstrip() for line in str(soup).splitlines()) + '\n')
 
 
 def verify(config, rendered):
@@ -693,7 +698,7 @@ def verify(config, rendered):
     soup = BeautifulSoup(rendered, 'html.parser')
     verify_and_remove_speaker_formatting(soup, Path(config['pageFile']).parent.name)
     if config.get('highlights'):
-        assert [x.get_text() for x in soup.select('.source-highlights > li')] == config['highlights']
+        assert [x.get_text() for x in soup.select('.source-highlights > li')] == [prose(v) for v in config['highlights']]
     prompts = [original_prompt(h, config, n) for n, (h, _) in enumerate(original, 1)]
     bonus = config.get('sourceBonusExchange')
     if bonus:
@@ -726,7 +731,7 @@ def verify(config, rendered):
         old_preambles = [p for k, p in enumerate(preamble_nodes(h, config, n))
                          if k != config.get('promptContinuationPreambleIndexes', {}).get(str(n))]
         new_preambles = soup.select(f'#prompt-{n} [data-source-preamble]')
-        assert [x.get_text() for x in old_preambles] == [x.get_text() for x in new_preambles]
+        assert [display_node(x).get_text() for x in old_preambles] == [x.get_text() for x in new_preambles]
         assert [a.get('href') for p in old_preambles for a in p.find_all('a')] == [a.get('href') for p in new_preambles for a in p.find_all('a')]
         for p in new_preambles:
             iframe_url = config.get('preambleIframeOrigins', {}).get(p['data-source-preamble'])
@@ -759,17 +764,20 @@ def verify(config, rendered):
     retained = changed = 0
     for n, (_, cols) in enumerate(original, 1):
         for c, col in enumerate(cols, 1):
-            expected = edited_column(col, n, c, config)
+            # Only normalize the independently reconstructed source. Compare the
+            # published markup verbatim so missing corrections still fail.
+            expected = display_node(edited_column(col, n, c, config))
             actual = soup.select_one(f'#prompt-{n} .original-response[data-source-column="{c}"]')
             embedded = config.get('embeddedPrompts', {}).get(f'{n}.{c}', [])
             if embedded:
                 assert [h.get_text() for h in col.find_all('h2')
                         if h.get_text(strip=True) or f'{n}.{c}' not in config.get('emptyEmbeddedHeadings', [])] == embedded
-                assert [h.get_text() for h in actual.select('.original-embedded-prompt')] == embedded
+                assert [h.get_text() for h in actual.select('.original-embedded-prompt')] == [
+                    h.get_text() for h in expected.select('.original-embedded-prompt')]
             actual_nodes = actual.select('[data-source-node]')
             expected_nodes = expected.select('[data-source-node]')
             assert [x['data-source-node'] for x in actual_nodes] == [x['data-source-node'] for x in expected_nodes]
-            for old, want, got in zip(readable_math(col, config).find_all(TAGS), expected_nodes, actual_nodes):
+            for old, want, got in zip(display_node(readable_math(col, config)).find_all(TAGS), expected_nodes, actual_nodes):
                 key = got['data-source-node']
                 assert str(got) == str(want), key
                 if (key in config['replacements'] or key in config.get('leadingTextReplacements', {})

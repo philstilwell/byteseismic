@@ -12,6 +12,7 @@ import subprocess
 from collections import Counter
 from pathlib import Path
 from bs4 import BeautifulSoup, Comment
+from prose_punctuation import display_html
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'quality/original-source-revisions'
@@ -104,6 +105,9 @@ def render(config):
         assert len(notice.find_all('li')) == len(config['synthesisNotices'])
         for node, value in zip(notice.find_all('li'), config['synthesisNotices']):
             fragment(node, value)
+    questions = synthesis.find('ol', recursive=False)
+    if questions:
+        questions.replace_with(BeautifulSoup(display_html(str(questions)), 'html.parser').ol)
     body.append(synthesis)
     questions = quiz.select('.quiz-item')
     assert len(questions) == len(config['quiz']) == 8
@@ -157,7 +161,7 @@ def verify(config, rendered):
         assert [x.get_text(' ',strip=True) for x in sec.find_all('p',recursive=False)[1:]] == [BeautifulSoup(x,'html.parser').get_text(' ',strip=True) for x in revision['paragraphs']]
         assert len(sec.find('ol',recursive=False).find_all('li',recursive=False)) == len(source.select_one(f'#prompt-{n}').find('ol',recursive=False).find_all('li',recursive=False))
         assert [x.get_text() for x in sec.select('[data-baseline-item]')] == [BeautifulSoup(x,'html.parser').get_text() for x in revision['listItems']]
-    assert str(source.select_one('#synthesis > ol')) == str(soup.select_one('#synthesis > ol')), 'Original follow-up questions changed'
+    assert display_html(str(source.select_one('#synthesis > ol'))) == str(soup.select_one('#synthesis > ol')), 'Original follow-up questions changed'
     assert len(soup.select('.quiz-item')) == 8
     for node,q in zip(soup.select('.quiz-item'),config['quiz']):
         assert node.select_one('.quiz-reset').get_text() == q['question']

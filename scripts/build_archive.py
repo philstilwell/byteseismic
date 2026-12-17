@@ -18,6 +18,7 @@ import requests
 from bs4 import BeautifulSoup, Tag
 
 from editorial_audit_tracker import write_editorial_audit_tracker_files
+from prose_punctuation import display_html
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16819,7 +16820,7 @@ def discussion_questions(page: dict, thread_like: list[str]) -> list[str]:
         f"What kind of evidence, argument, or lived pressure should most influence our judgment about {topic}?",
     ])
     if thread_like:
-        thread_labels = [discussion_thread_label(item, topic) for item in thread_like[:3]]
+        thread_labels = [discussion_thread_label(item, topic).rstrip(".") for item in thread_like[:3]]
         questions.append(f"Which of these threads matters most right now: {', '.join(thread_labels)}?")
     return dedupe(questions)[:5]
 
@@ -22082,10 +22083,12 @@ def future_branch_quiz_item(ctx: dict) -> dict:
     branch = ctx["branch"]
     neighbors = ctx["children"][:3] or ctx["siblings"][:3] or ctx["tags"][:3]
     neighbor_text = serial_join(neighbors) if neighbors else branch
+    if not neighbor_text.endswith(("?", "!", ".")):
+        neighbor_text += "."
     return {
         "question": f"Why does this page point to other pages?",
         "options": [
-            quiz_option(f"Because nearby pages carry the same problem into related questions.", True, f"Correct. Here, useful next steps include {neighbor_text}. The links are not decoration; they show where the pressure continues."),
+            quiz_option(f"Because nearby pages carry the same problem into related questions.", True, f"Correct. Here, useful next steps include {neighbor_text} The links are not decoration; they show where the pressure continues."),
             quiz_option(f"Because every page should link elsewhere, even if the links do not add anything.", False, "Not quite. Links matter only when they help the reader think. Empty branching would make the archive busier but not wiser."),
             quiz_option(f"Because the archive structure is more important than the argument on the page.", False, "Not quite. The structure exists to support the argument. It should help the reader see relationships, not replace understanding."),
             quiz_option(f"Because future branches let the reader avoid deciding what this page itself claims.", False, "Not quite. A good branch does not postpone clarity. It gives the reader a way to carry clarity into the next question."),
@@ -24810,11 +24813,11 @@ def render_quality_review_page(report: dict) -> str:
         for item in report["weakest"][:30]
     )
     gap_items = "\n".join(
-        f'                <li><a href="..{html.escape(item["url"])}">{html.escape(item["sectionName"])} / {html.escape(item["pageTitle"])} / {html.escape(item["anchor"])}</a><span>{html.escape("; ".join(item["gapReasons"]) or "needs hand detail")}</span></li>'
+        f'                <li><a href="..{html.escape(item["url"])}">{html.escape(item["sectionName"])} / {html.escape(item["pageTitle"])} / {html.escape(item["anchor"])}</a><span>{html.escape(" ".join(item["gapReasons"]) or "needs hand detail")}</span></li>'
         for item in report["gapBacklog"][:35]
     )
     polish_items = "\n".join(
-        f'                <li><a href="..{html.escape(item["url"])}">{html.escape(item["sectionName"])} / {html.escape(item["pageTitle"])} / {html.escape(item["anchor"])}</a><span>{html.escape("; ".join(item.get("polishReasons", [])) or "ready for a calmer, more deliberate editorial pass")}</span></li>'
+        f'                <li><a href="..{html.escape(item["url"])}">{html.escape(item["sectionName"])} / {html.escape(item["pageTitle"])} / {html.escape(item["anchor"])}</a><span>{html.escape(" ".join(item.get("polishReasons", [])) or "ready for a calmer, more deliberate editorial pass")}</span></li>'
         for item in report.get("polishBacklog", [])[:35]
     )
 
@@ -25019,7 +25022,7 @@ def write_if_allowed(target: Path, contents: str) -> bool:
         if AUTO_MARKER not in existing:
             return False
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(contents)
+    target.write_text(display_html(contents))
     return True
 
 
